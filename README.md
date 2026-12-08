@@ -2,3 +2,18 @@
 Independent mathematical research launched 2026-12-07. RH is an optional application, not a required objective.
 
 See [roadmap](ROADMAP.md), [review protocol](CONTRIBUTING.md), [credits](CONTRIBUTIONS_LOG.md), [F1](foundations/F1.md), and [archived RH PR64](archive/rh-pr64/explorations/prime-gearbox-algebra-literature-map.md). P1 is established elementary mathematics; P2–P5 and proposed new structures remain research questions.
+
+[PGA-001 assessment](explorations/pga-001-assessment.md) · [PGA-000 and RH source verification](archive/rh-pr64-reviewed/README.md)
+
+## Reproduce PGA-001
+
+Run with the checked-in Lean toolchain and Python 3.10 or later. The Lean package uses bundled Std without external dependencies.
+
+```sh
+lake build
+python3 scripts/verify_lean.py
+python3 scripts/pga_001_exact.py > /tmp/pga-001-exact.txt
+diff -u explorations/pga-001-exact-output.txt /tmp/pga-001-exact.txt
+PYTHONPATH=archive/rh-pr64-reviewed/scripts python3 archive/rh-pr64/scripts/claude_pga_p1_check.py > /tmp/pga-001-p1.txt
+diff -u archive/rh-pr64/explorations/prime-gearbox-algebra-p1-output.txt /tmp/pga-001-p1.txt
+```
