@@ -1,0 +1,4 @@
+# Contributions
+2026-12-07: Cheng Zeta initiated independent PGA, defined scope and proposed P5 superposition/compression and elliptic curve direction.
+Historical attribution: see archive/rh-pr64/CONTRIBUTIONS_LOG.md and literature map, copied from RH PR #64 snapshot 82d10574a2c9b280109f9b370c99ddba846a1f41. ChatGPT derived P1 negative valuation formula and residue gap/extension to nonpositive valuation; Claude reviewed and extended to v(a)<1/(p-1), and supplied exact numerical checks. P2–P4 remain hypotheses in that snapshot.
+ChatGPT: PGA-001 initialization and candidate F1 construction. Independent review pending. No novelty claim.
