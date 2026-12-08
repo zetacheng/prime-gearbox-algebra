@@ -43,3 +43,15 @@ diff -u explorations/pga-003-lean-audit.txt /tmp/pga-003-lean.txt
 python3 scripts/pga_003_exact.py > /tmp/pga-003-exact.txt
 diff -u explorations/pga-003-exact-output.txt /tmp/pga-003-exact.txt
 ~~~
+
+## PGA-004
+
+[Rotation–resource assessment](explorations/pga-004-assessment.md) · [All-level ternary theorem](dynamics/odd-prime-parameter-family.md) · [PGA-005 composition interface](explorations/pga-004-theta-transfer.md)
+
+~~~sh
+lake build
+python3 scripts/verify_lean.py > /tmp/pga-004-lean.txt
+diff -u explorations/pga-004-lean-audit.txt /tmp/pga-004-lean.txt
+python3 scripts/pga_004_exact.py > /tmp/pga-004-exact.txt
+diff -u explorations/pga-004-exact-output.txt /tmp/pga-004-exact.txt
+~~~

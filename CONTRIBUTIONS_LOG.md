@@ -11,3 +11,7 @@ Cheng Zeta directed the abstraction of collisions and resource savings from RH i
 ## PGA-003
 
 Cheng Zeta directed the independent investigation of arithmetic interference and how the resource laws meet the original uniform family. ChatGPT supplied the initial P1 proof and review feedback. Claude extended P1 to its corrected threshold, provided the critical cancellation control and authored the archived RH collision and cross-layer notes. The Round 142 normal-form derivation retains attribution in the RH history. Codex derived the full-family initial-residue reduction, the scoped exact valuation and symmetry results, and the digit-state algorithm. Codex authored the new Lean arithmetic infrastructure and exact verification. Independent review is pending.
+
+## PGA-004
+
+Cheng Zeta set the rotation–resource research priority and approved the PGA-007 and PGA-008 directions recorded in PR #7. The archived P1 work by ChatGPT and Claude, the RH normalization and scope, and the earlier collision studies keep their original attribution. Codex rechecked the PGA-003 certificates, derived the ternary all-level theorem and the exceptional Hensel construction, and authored the larger-prime obstruction, orbit-selection and quotient-DP arguments, Lean arithmetic development and exact experiments. No later independent review is recorded yet.
