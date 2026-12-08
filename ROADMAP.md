@@ -14,8 +14,8 @@ PGA is an independent mathematics programme. Its historical RH treatment, includ
 
 | Round | Direction |
 | --- | --- |
-| PGA-003 | Arithmetic Interference. Start with inherited equal-coefficient constrained fibers, least-term multiplicities and leading residues. Preserve the P1 critical boundary controls. |
-| PGA-004 | Rotation–Resource Coupling. Analyze when orbit compression retains the integer feasible set and exact optimum. |
+| PGA-003 | [Arithmetic Interference](explorations/pga-003-assessment.md). Initial-residue reduction, exact odd-prime and dyadic symmetry witnesses, and a constrained digit DP. |
+| PGA-004 | Rotation–Resource Coupling. Determine when target and resource stabilizers control the optimizing orbits and their valuation gaps. Extend the odd-prime certificate to a parameter family. |
 | PGA-005 | Arithmetic Superposition and Computational Compression. Study intermediate compatibility, exact extraction and comparable complexity benchmarks. |
 | PGA-006 | Elliptic Curve Applications. Assess formal groups, endomorphisms and the relationship with standard elliptic-curve arithmetic and defensive cryptography. |
 

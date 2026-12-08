@@ -31,3 +31,15 @@ diff -u explorations/pga-002-exact-output.txt /tmp/pga-002-exact.txt
 python3 scripts/verify_rh_collision_archive.py > /tmp/pga-002-rh.txt
 diff -u explorations/pga-002-rh-reproduction.txt /tmp/pga-002-rh.txt
 ```
+
+## PGA-003
+
+[Arithmetic interference and theorem inventory](explorations/pga-003-assessment.md) · [Rotation cancellation examples](dynamics/symmetry-induced-cancellation.md)
+
+~~~sh
+lake build
+python3 scripts/verify_lean.py > /tmp/pga-003-lean.txt
+diff -u explorations/pga-003-lean-audit.txt /tmp/pga-003-lean.txt
+python3 scripts/pga_003_exact.py > /tmp/pga-003-exact.txt
+diff -u explorations/pga-003-exact-output.txt /tmp/pga-003-exact.txt
+~~~

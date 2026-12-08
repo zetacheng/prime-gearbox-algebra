@@ -7,3 +7,7 @@ PGA-000 is the initialization PR #1 and its candidate F1, irrespective of its or
 ## PGA-002
 
 Cheng Zeta directed the abstraction of collisions and resource savings from RH into PGA and proposed the five-pillar research organization. The Prime Circles, Prime Gear System and Prime Gearbox remain attributed to him. Claude authored the original T1.14–T1.18 research, proofs, controls and exact code. ChatGPT proposed or reviewed relevant absorption, T1.14 and T1.16 steps, as recorded in the pinned RH notes. Codex checked the source pins, reproduced the archived computations, derived the resource theorems and counterexamples, and authored the new Lean package, exact experiments and assessment. [Historical rows and review evidence](archive/rh-collision/README.md)
+
+## PGA-003
+
+Cheng Zeta directed the independent investigation of arithmetic interference and how the resource laws meet the original uniform family. ChatGPT supplied the initial P1 proof and review feedback. Claude extended P1 to its corrected threshold, provided the critical cancellation control and authored the archived RH collision and cross-layer notes. The Round 142 normal-form derivation retains attribution in the RH history. Codex derived the full-family initial-residue reduction, the scoped exact valuation and symmetry results, and the digit-state algorithm. Codex authored the new Lean arithmetic infrastructure and exact verification. Independent review is pending.
