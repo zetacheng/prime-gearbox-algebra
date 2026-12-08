@@ -16,7 +16,7 @@ PGA is an independent mathematics programme. Its historical RH treatment, includ
 | --- | --- |
 | PGA-003 | [Arithmetic Interference](explorations/pga-003-assessment.md). Initial-residue reduction, exact odd-prime and dyadic symmetry witnesses, and a constrained digit DP. |
 | PGA-004 | [Rotation–Resource Coupling](explorations/pga-004-assessment.md). All-level ternary parameter theorem, exceptional higher depth, and optimizer orbit certificates. |
-| PGA-005 | Arithmetic Superposition and Computational Compression. Start from the [composition interface](explorations/pga-004-theta-transfer.md). Track intermediate compatibility, orbit jets, exact extraction and comparable benchmarks. |
+| PGA-005 | [Arithmetic Superposition and Computational Compression](explorations/pga-005-assessment.md). Exact compatible composition, fixed-parameter composite cancellation and higher-precision digit jets. |
 | PGA-006 | Elliptic Curve Applications. Assess formal groups, endomorphisms and the relationship with standard elliptic-curve arithmetic and defensive cryptography. |
 | PGA-007 | [Inverse Gearbox Problems and Integer Factorization](https://github.com/zetacheng/prime-gearbox-algebra/issues/5). Inverse evaluation, modular collisions, factor recovery and separate discrete-log investigations; compare complexity with classical algorithms. |
 | PGA-008 | [Multi-Prime Gearbox Dynamics and Amicable Numbers](https://github.com/zetacheng/prime-gearbox-algebra/issues/6). Prime coupling via divisor sums, valuation and residue laws for aliquot maps, perfect numbers, amicable pairs and sociable cycles. |

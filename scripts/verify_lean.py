@@ -18,7 +18,7 @@ def main():
         code = source.read_text()
         assert not re.search(r"\b(sorry|admit)\b|^\s*axiom\b", code, re.M), source
         declarations.extend(
-            re.findall(r"^(?:theorem|def|abbrev|inductive) (\w+)\b", code, re.M)
+            re.findall(r"^(?:theorem|def|abbrev|inductive|structure) (\w+)\b", code, re.M)
         )
     with tempfile.TemporaryDirectory() as directory:
         audit = Path(directory) / "Audit.lean"

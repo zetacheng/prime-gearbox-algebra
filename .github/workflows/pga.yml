@@ -30,7 +30,7 @@ jobs:
           lean --version
           lake build
           python3 scripts/verify_lean.py > "$RUNNER_TEMP/pga-lean-audit.txt"
-          diff -u explorations/pga-004-lean-audit.txt "$RUNNER_TEMP/pga-lean-audit.txt"
+          diff -u explorations/pga-005-lean-audit.txt "$RUNNER_TEMP/pga-lean-audit.txt"
       - name: Reproduce exact checks
         run: |
           python3 scripts/pga_001_exact.py > "$RUNNER_TEMP/pga-exact.txt"
@@ -45,3 +45,5 @@ jobs:
           diff -u explorations/pga-003-exact-output.txt "$RUNNER_TEMP/pga-003-exact.txt"
           python3 scripts/pga_004_exact.py > "$RUNNER_TEMP/pga-004-exact.txt"
           diff -u explorations/pga-004-exact-output.txt "$RUNNER_TEMP/pga-004-exact.txt"
+          python3 scripts/pga_005_exact.py > "$RUNNER_TEMP/pga-005-exact.txt"
+          diff -u explorations/pga-005-exact-output.txt "$RUNNER_TEMP/pga-005-exact.txt"

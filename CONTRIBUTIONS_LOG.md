@@ -15,3 +15,7 @@ Cheng Zeta directed the independent investigation of arithmetic interference and
 ## PGA-004
 
 Cheng Zeta set the rotation–resource research priority and approved the PGA-007 and PGA-008 directions recorded in PR #7. The archived P1 work by ChatGPT and Claude, the RH normalization and scope, and the earlier collision studies keep their original attribution. Codex rechecked the PGA-003 certificates, derived the ternary all-level theorem and the exceptional Hensel construction, and authored the larger-prime obstruction, orbit-selection and quotient-DP arguments, Lean arithmetic development and exact experiments. No later independent review is recorded yet.
+
+## PGA-005
+
+Cheng Zeta proposed P5, specified the arithmetic superposition priorities and requested the post-PGA-004 Hensel and theta-obstruction audit. The archived RH tensor proof, its independent ChatGPT and Claude reviews, and Claude's cross-layer source studies retain their original attribution. Codex rechecked the inherited interfaces, developed the fixed-parameter composite theorem, higher-precision digit automaton and exact benchmarks, and authored the new Lean statements, source audit and regression certificates. Independent review of PGA-005 is pending.

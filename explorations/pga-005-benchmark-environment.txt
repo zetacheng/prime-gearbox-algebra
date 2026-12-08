@@ -1,0 +1,46 @@
+Python 3.12.16 x86_64 Linux; repeats=3
+Each method returns least order, normalized jet modulo 2^h, and minimum count.
+a=1 in both full dyadic f_a layers, z degree 3*n, explicit one-level subfamily.
+Times: median microseconds; peak: Python-traced bytes from a separate invocation.
+n=31, h=1, cap=None, target_bits=5
+  fused_sparse_single_coefficient: us=114, bytes=5040, fiber_terms_or_transition_attempts=32, peak_layer_states=-
+  modular_binomial_dot: us=47, bytes=176, fiber_terms_or_transition_attempts=32, peak_layer_states=-
+  digit_jet: us=167, bytes=6600, fiber_terms_or_transition_attempts=20, peak_layer_states=(1,)
+  quotient_digit_jet: us=102, bytes=6600, fiber_terms_or_transition_attempts=20, peak_layer_states=(1,)
+  PGA-003_digit_DP: us=79, bytes=4000, fiber_terms_or_transition_attempts=20, peak_layer_states=-
+  order=-26, residue=0, minima=32
+n=1023, h=1, cap=None, target_bits=10
+  fused_sparse_single_coefficient: us=5291, bytes=149928, fiber_terms_or_transition_attempts=1024, peak_layer_states=-
+  modular_binomial_dot: us=1745, bytes=400, fiber_terms_or_transition_attempts=1024, peak_layer_states=-
+  digit_jet: us=133, bytes=10088, fiber_terms_or_transition_attempts=40, peak_layer_states=(1,)
+  quotient_digit_jet: us=183, bytes=10088, fiber_terms_or_transition_attempts=40, peak_layer_states=(1,)
+  PGA-003_digit_DP: us=93, bytes=5968, fiber_terms_or_transition_attempts=40, peak_layer_states=-
+  order=-1013, residue=0, minima=1024
+n=16383, h=1, cap=None, target_bits=14
+  fused_sparse_single_coefficient: us=107782, bytes=3536304, fiber_terms_or_transition_attempts=16384, peak_layer_states=-
+  modular_binomial_dot: us=26117, bytes=400, fiber_terms_or_transition_attempts=16384, peak_layer_states=-
+  digit_jet: us=262, bytes=8688, fiber_terms_or_transition_attempts=56, peak_layer_states=(1,)
+  quotient_digit_jet: us=194, bytes=4328, fiber_terms_or_transition_attempts=56, peak_layer_states=(1,)
+  PGA-003_digit_DP: us=194, bytes=3024, fiber_terms_or_transition_attempts=56, peak_layer_states=-
+  order=-16369, residue=0, minima=16384
+n=31, h=3, cap=10, target_bits=5
+  fused_sparse_single_coefficient: us=84, bytes=5040, fiber_terms_or_transition_attempts=11, peak_layer_states=-
+  modular_binomial_dot: us=40, bytes=176, fiber_terms_or_transition_attempts=11, peak_layer_states=-
+  digit_jet: us=605, bytes=19328, fiber_terms_or_transition_attempts=248, peak_layer_states=(32,)
+  order=-26, residue=1, minima=11
+n=1023, h=3, cap=341, target_bits=10
+  fused_sparse_single_coefficient: us=4366, bytes=135448, fiber_terms_or_transition_attempts=342, peak_layer_states=-
+  modular_binomial_dot: us=1390, bytes=432, fiber_terms_or_transition_attempts=342, peak_layer_states=-
+  digit_jet: us=5873, bytes=54784, fiber_terms_or_transition_attempts=2888, peak_layer_states=(80,)
+  order=-1013, residue=4, minima=342
+n=16383, h=3, cap=5461, target_bits=14
+  fused_sparse_single_coefficient: us=76430, bytes=3000968, fiber_terms_or_transition_attempts=5462, peak_layer_states=-
+  modular_binomial_dot: us=23197, bytes=432, fiber_terms_or_transition_attempts=5462, peak_layer_states=-
+  digit_jet: us=10686, bytes=54816, fiber_terms_or_transition_attempts=5448, peak_layer_states=(80,)
+  order=-16369, residue=4, minima=5462
+n=31, h=5, cap=None, target_bits=5
+  fused_sparse_single_coefficient: us=246, bytes=5040, fiber_terms_or_transition_attempts=32, peak_layer_states=-
+  modular_binomial_dot: us=314, bytes=208, fiber_terms_or_transition_attempts=32, peak_layer_states=-
+  digit_jet: us=757, bytes=25232, fiber_terms_or_transition_attempts=124, peak_layer_states=(32,)
+  quotient_digit_jet: us=384, bytes=14584, fiber_terms_or_transition_attempts=64, peak_layer_states=(16,)
+  order=-26, residue=0, minima=32

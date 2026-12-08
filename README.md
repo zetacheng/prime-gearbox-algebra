@@ -55,3 +55,16 @@ diff -u explorations/pga-004-lean-audit.txt /tmp/pga-004-lean.txt
 python3 scripts/pga_004_exact.py > /tmp/pga-004-exact.txt
 diff -u explorations/pga-004-exact-output.txt /tmp/pga-004-exact.txt
 ~~~
+
+## PGA-005
+
+[Arithmetic superposition assessment](explorations/pga-005-assessment.md) · [Higher-precision digit automaton](computation/compressed-representations.md) · [Comparable benchmarks](computation/benchmark-results.md)
+
+~~~sh
+lake build
+python3 scripts/verify_lean.py > /tmp/pga-005-lean.txt
+diff -u explorations/pga-005-lean-audit.txt /tmp/pga-005-lean.txt
+python3 scripts/pga_005_exact.py > /tmp/pga-005-exact.txt
+diff -u explorations/pga-005-exact-output.txt /tmp/pga-005-exact.txt
+python3 scripts/pga_005_benchmark.py
+~~~
