@@ -72,3 +72,5 @@ python3 scripts/pga_005_benchmark.py
 PGA-006 connects normalized scalar action to actual elliptic formal groups and proves a sharp divisibility and leading-residue law at the breakpoints of iterated multiplication. It also records a ramified counterexample, exact elliptic logarithm queries and the limitations of transferring earlier gearbox cancellation. [PGA-006 assessment](explorations/pga-006-assessment.md)
 
 PGA-007 formalizes inverse fibers, proves bounded resource and modular reconstruction criteria, and implements exact fixed-parameter inverse counting and witness recovery. The multi-prime divisor-sum interface prepares PGA-008. [PGA-007 assessment](explorations/pga-007-assessment.md)
+
+PGA-008 develops exact multi-prime aliquot transitions, simultaneous fixed-support cancellation depths, explicit fixed-template common-core search bounds and finite-cycle certificates. [PGA-008 assessment](explorations/pga-008-assessment.md)

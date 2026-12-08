@@ -33,3 +33,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Earlier independent reviews retained in the historical archives. No PGA-007 review recorded.
 - **Claude:** Earlier independent reviews retained in the historical archives. No PGA-007 review recorded.
 - **Codex:** Developed the finite observation and resource certificates, proved and implemented the signed carry reconstruction, ran same-output comparisons and local divisor-sum verification, and added the Lean and CI checks.
+
+## PGA-008 — Multi-Prime Gearbox Dynamics and Amicable Numbers
+
+- **Cheng Zeta:** Authorized the aliquot, cycle, and common-core direction and the retained PGA-009–011 programme.
+- **ChatGPT:** Earlier independent review records remain in the historical archives. No PGA-008 review recorded.
+- **Claude:** Earlier independent review records remain in the historical archives. No PGA-008 review recorded.
+- **Codex:** Derived the simultaneous depth and prefix-bound proofs, implemented the exact cycle and construction oracles and comparisons, and added the finite Lean algebra and reproducible CI.

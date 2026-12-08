@@ -1,0 +1,5 @@
+# Cyclotomic structure
+
+**[K]** Factoring \(p^n-1\) gives \(S_p(n-1)=\prod_{d\mid n,d>1}\Phi_d(p)\). Summing valuations over the factors recovers the coupling. A prime primitive for \(p^n-1\) occurs first at exponent \(n\), so its order is \(n\), it divides \(\Phi_n(p)\) and is \(1\bmod n\). By Zsigmondy, at \(n>1\) one exists except when \(n=2\) and \(p+1\) is a power of two, or when \((p,n)=(2,6)\). These are the specialization to base pair \((p,1)\); the \(n=1\) case has no factor in the geometric product.
+
+**[V]** A primitive prime forces a divisor-sum support requirement. In an all-prime certificate for a perfect number it must be 2 or already in the input support. In an aliquot transition, if absent from the input then it is necessarily absent from the successor even though it divides the divisor sum. If present, use its actual coupling valuation and normalized residues. This distinction limits using primitive divisors as growth certificates for arbitrary aliquot iterations. The exact regression decomposes the cyclotomic values recursively by divisors and compares all their valuations to LTE.
