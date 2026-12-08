@@ -1,0 +1,5 @@
+# Historical contribution rows
+
+| Entry | Contributor | Contribution | Scope |
+| --- | --- | --- | --- |
+| 618 | Claude | [T1.18: cross-layer arithmetic superposition and joint divisibility](explorations/claude-t1-18-cross-layer.md) (builds on PRs #61–#70; minimum valuations only, no spectrum inference). Proved that the best diagonal gauge of the intermediate basis equals the tropical bound min_α(L_r + R). Proved a structural, dimension-free two-layer bound in which carries and teeth are incompatible on the intermediate index; its gain over the plain-chain mechanism equals the whole coupling deduction D_pga when N(p−1) ≥ max(A,B), and stays bounded for fixed N (computed). Toy composites (3,1), (5,1), (3,2): torus gauges give 0; the tropical gain is 15, 183/4, 84; cross-index cancellation adds 43.5 at (3,2). Transfer needs a non-torus junction gauge or a two-stage raises lemma (absent at the pin); at pinned weights the bounded regime is expected. | Exploratory; no Count, M3, v50, Lean or RH change |

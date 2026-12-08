@@ -1,0 +1,53 @@
+Part 1. Combinatorial model of marking (pinned structure):
+   q0=7 q1=28 p=5: ord(-p mod q1) = 6, o0 = 3; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=7 q1=28 p=13: ord(-p mod q1) = 2, o0 = 1; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [1, 3]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=7 q1=56 p=3: ord(-p mod q1) = 6, o0 = 3; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=7 q1=56 p=5: ord(-p mod q1) = 6, o0 = 3; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=7 q1=112 p=3: ord(-p mod q1) = 12, o0 = 3; a-places 8, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 4; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=7 q1=112 p=5: ord(-p mod q1) = 12, o0 = 3; a-places 8, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 4; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=7 q1=224 p=3: ord(-p mod q1) = 24, o0 = 3; a-places 16, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 8; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=7 q1=224 p=5: ord(-p mod q1) = 24, o0 = 3; a-places 16, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 8; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=9 q1=36 p=5: ord(-p mod q1) = 6, o0 = 3; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=9 q1=36 p=17: ord(-p mod q1) = 2, o0 = 1; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [1, 3]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=9 q1=72 p=5: ord(-p mod q1) = 6, o0 = 3; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=9 q1=72 p=11: ord(-p mod q1) = 6, o0 = 3; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=9 q1=144 p=5: ord(-p mod q1) = 12, o0 = 3; a-places 8, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 4; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=9 q1=144 p=11: ord(-p mod q1) = 12, o0 = 3; a-places 8, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 4; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=9 q1=288 p=5: ord(-p mod q1) = 24, o0 = 3; a-places 16, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 8; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=9 q1=288 p=11: ord(-p mod q1) = 24, o0 = 3; a-places 16, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 8; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=13 q1=52 p=17: ord(-p mod q1) = 6, o0 = 3; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=13 q1=52 p=101: ord(-p mod q1) = 6, o0 = 3; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=13 q1=104 p=17: ord(-p mod q1) = 6, o0 = 3; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=13 q1=104 p=43: ord(-p mod q1) = 6, o0 = 3; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=13 q1=208 p=17: ord(-p mod q1) = 6, o0 = 3; a-places 8, conjugate pairs 4, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 4 kills all collisions; every proper sub-mark leaves collisions
+   q0=13 q1=208 p=23: ord(-p mod q1) = 6, o0 = 3; a-places 8, conjugate pairs 4, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 4 kills all collisions; every proper sub-mark leaves collisions
+   q0=13 q1=416 p=17: ord(-p mod q1) = 6, o0 = 3; a-places 16, conjugate pairs 8, collision exponents (mod 2 ord) [3, 9]...; each a-place: out = in = 2; full mark size 8 kills all collisions; every proper sub-mark leaves collisions
+   q0=13 q1=416 p=23: ord(-p mod q1) = 12, o0 = 3; a-places 16, conjugate pairs 4, collision exponents (mod 2 ord) [3, 9, 15, 21]...; each a-place: out = in = 4; full mark size 4 kills all collisions; every proper sub-mark leaves collisions
+   q0=19 q1=76 p=13: ord(-p mod q1) = 18, o0 = 9; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [9, 27]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=19 q1=76 p=29: ord(-p mod q1) = 18, o0 = 9; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [9, 27]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=19 q1=152 p=3: ord(-p mod q1) = 18, o0 = 9; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [9, 27]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=19 q1=152 p=13: ord(-p mod q1) = 18, o0 = 9; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [9, 27]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=19 q1=304 p=3: ord(-p mod q1) = 36, o0 = 9; a-places 8, conjugate pairs 2, collision exponents (mod 2 ord) [9, 27, 45, 63]...; each a-place: out = in = 4; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=19 q1=304 p=13: ord(-p mod q1) = 36, o0 = 9; a-places 8, conjugate pairs 2, collision exponents (mod 2 ord) [9, 27, 45, 63]...; each a-place: out = in = 4; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=19 q1=608 p=3: ord(-p mod q1) = 72, o0 = 9; a-places 16, conjugate pairs 2, collision exponents (mod 2 ord) [9, 27, 45, 63]...; each a-place: out = in = 8; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=19 q1=608 p=13: ord(-p mod q1) = 72, o0 = 9; a-places 16, conjugate pairs 2, collision exponents (mod 2 ord) [9, 27, 45, 63]...; each a-place: out = in = 8; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=31 q1=124 p=13: ord(-p mod q1) = 30, o0 = 15; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [15, 45]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=31 q1=124 p=17: ord(-p mod q1) = 30, o0 = 15; a-places 2, conjugate pairs 1, collision exponents (mod 2 ord) [15, 45]...; each a-place: out = in = 2; full mark size 1 kills all collisions; every proper sub-mark leaves collisions
+   q0=31 q1=248 p=3: ord(-p mod q1) = 30, o0 = 15; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [15, 45]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=31 q1=248 p=11: ord(-p mod q1) = 30, o0 = 15; a-places 4, conjugate pairs 2, collision exponents (mod 2 ord) [15, 45]...; each a-place: out = in = 2; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=31 q1=496 p=3: ord(-p mod q1) = 60, o0 = 15; a-places 8, conjugate pairs 2, collision exponents (mod 2 ord) [15, 45, 75, 105]...; each a-place: out = in = 4; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=31 q1=496 p=11: ord(-p mod q1) = 60, o0 = 15; a-places 8, conjugate pairs 2, collision exponents (mod 2 ord) [15, 45, 75, 105]...; each a-place: out = in = 4; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=31 q1=992 p=3: ord(-p mod q1) = 120, o0 = 15; a-places 16, conjugate pairs 2, collision exponents (mod 2 ord) [15, 45, 75, 105]...; each a-place: out = in = 8; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   q0=31 q1=992 p=11: ord(-p mod q1) = 120, o0 = 15; a-places 16, conjugate pairs 2, collision exponents (mod 2 ord) [15, 45, 75, 105]...; each a-place: out = in = 8; full mark size 2 kills all collisions; every proper sub-mark leaves collisions
+   40 models checked
+Part 2. Per a-place, marking vs leaving the collision (hybrid charge), illustrative sizes (NOT pinned sizes,
+        which are far more extreme: x1 = floor(exp W), b > exp(W^6)):
+   p=3 o0=1 r=2 x1=1e+06 a=1e+12 poly=1e+04: marking <= 1.010e+06, leaving >= 2.500e+11 -> mark (ratio 4.0e-06)
+   p=3 o0=1 r=2 x1=1e+09 a=1e+20 poly=1e+06: marking <= 1.000e+11, leaving >= 2.500e+19 -> mark (ratio 4.0e-09)
+   p=3 o0=3 r=4 x1=1e+06 a=1e+12 poly=1e+04: marking <= 1.103e+07, leaving >= 3.571e+10 -> mark (ratio 3.1e-04)
+   p=3 o0=3 r=4 x1=1e+09 a=1e+20 poly=1e+06: marking <= 1.100e+12, leaving >= 3.571e+18 -> mark (ratio 3.1e-07)
+   p=5 o0=1 r=2 x1=1e+06 a=1e+12 poly=1e+04: marking <= 1.010e+06, leaving >= 1.667e+11 -> mark (ratio 6.1e-06)
+   p=5 o0=1 r=2 x1=1e+09 a=1e+20 poly=1e+06: marking <= 1.000e+11, leaving >= 1.667e+19 -> mark (ratio 6.0e-09)
+   p=101 o0=1 r=1 x1=1e+06 a=1e+12 poly=1e+04: marking <= 1.000e+04, leaving >= 9.804e+09 -> mark (ratio 1.0e-06)
+   p=101 o0=1 r=1 x1=1e+09 a=1e+20 poly=1e+06: marking <= 1.000e+06, leaving >= 9.804e+17 -> mark (ratio 1.0e-12)
+All checks passed.

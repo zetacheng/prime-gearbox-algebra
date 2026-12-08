@@ -1,0 +1,66 @@
+A. M_p(c,h) = s_p(c) + (p-1) K_max(c,h) with the closed formula and the digit DP: 4880 cases checked (p = 2,3,5,7; h <= 5) against brute force over compositions
+   p=3, K_max(c,h) for c = 1..30:
+     h=2: 0 0 1 1 0 1 1 0 2 2 1 2 2 1 2 2 0 2 2 1 2 2 1 2 2 0 3 3 2 3
+     h=3: 0 0 1 1 1 2 1 1 3 2 2 3 2 2 3 2 2 4 3 3 4 3 3 4 2 2 5 4 4 5
+B. Theorem B' on a height-2 toy (n = 2 directions, n' = 3 rows, two places swapped, y = identity):
+   p=3 place0: 3x height2 + 0x height1, place1: 0x height2 + 1x height1 (B_tot 7): fillings 30; D_orbit 1/2 vs pinned D_trunc 4/3; worst S0 -7/8 | pinned deduction + Thm A -53/24 | Thm B' -11/8 | predicted 5380840/4782969 | S3 -148.5; rows where Thm B' beats the pinned deduction 30/30
+   p=3 place0: 3x height2 + 0x height1, place1: 0x height2 + 2x height1 (B_tot 8): fillings 60; D_orbit 1 vs pinned D_trunc 5/3; worst S0 -1 | pinned deduction + Thm A -8/3 | Thm B' -2 | predicted 5380840/4782969 | S3 -155.1; rows where Thm B' beats the pinned deduction 60/60
+   p=3 place0: 3x height2 + 0x height1, place1: 0x height2 + 3x height1 (B_tot 9): fillings 100; D_orbit 1 vs pinned D_trunc 2; worst S0 -9/8 | pinned deduction + Thm A -25/8 | Thm B' -17/8 | predicted 5380840/4782969 | S3 -160.9; rows where Thm B' beats the pinned deduction 100/100
+   p=3 place0: 3x height2 + 0x height1, place1: 0x height2 + 4x height1 (B_tot 10): fillings 150; D_orbit 1 vs pinned D_trunc 7/3; worst S0 -5/4 | pinned deduction + Thm A -43/12 | Thm B' -9/4 | predicted 5380840/4782969 | S3 -166.1; rows where Thm B' beats the pinned deduction 150/150
+   p=3 place0: 2x height2 + 3x height1, place1: 0x height2 + 1x height1 (B_tot 8): fillings 126; D_orbit 1/2 vs pinned D_trunc 2; worst S0 -1 | pinned deduction + Thm A -3 | Thm B' -3/2 | predicted 10761680/14348907 | S3 -155.5; rows where Thm B' beats the pinned deduction 126/126
+   p=3 place0: 2x height2 + 3x height1, place1: 0x height2 + 2x height1 (B_tot 9): fillings 252; D_orbit 1 vs pinned D_trunc 7/3; worst S0 -9/8 | pinned deduction + Thm A -83/24 | Thm B' -17/8 | predicted 10761680/14348907 | S3 -161.3; rows where Thm B' beats the pinned deduction 252/252
+   p=3 place0: 3x height2 + 3x height1, place1: 0x height2 + 1x height1 (B_tot 10): fillings 192; D_orbit 1/2 vs pinned D_trunc 7/3; worst S0 -5/4 | pinned deduction + Thm A -43/12 | Thm B' -7/4 | predicted 5380840/4782969 | S3 -166.1; rows where Thm B' beats the pinned deduction 192/192
+   p=3 place0: 0x height2 + 4x height1, place1: 0x height2 + 1x height1 (B_tot 5): fillings 45; D_orbit 1/2 vs pinned D_trunc 4/3; worst S0 -5/8 | pinned deduction + Thm A -47/24 | Thm B' -9/8 | predicted 1/3 | S3 -132.8; rows where Thm B' beats the pinned deduction 45/45
+   p=5 place0: 5x height2 + 0x height1, place1: 0x height2 + 1x height1 (B_tot 11): fillings 63; D_orbit 3/4 vs pinned D_trunc 6/5; worst S0 -11/24 | pinned deduction + Thm A -199/120 | Thm B' -29/24 | predicted 6357828776/6103515625 | S3 -133.4; rows where Thm B' beats the pinned deduction 63/63
+   p=3 place0: 3x height2 + 0x height1, place1: 3x height2 + 0x height1 (B_tot 12): fillings 100; D_orbit 1 vs pinned D_trunc 6; worst S0 -3/2 | pinned deduction + Thm A -15/2 | Thm B' -5/2 | predicted -10761680/4782969 | S3 -178.4; rows where Thm B' beats the pinned deduction 100/100
+   p=3 place0: 2x height2 + 0x height1, place1: 2x height2 + 1x height1 (B_tot 9): fillings 90; D_orbit 1 vs pinned D_trunc 13/3; worst S0 -9/8 | pinned deduction + Thm A -131/24 | Thm B' -17/8 | predicted -21523360/14348907 | S3 -163.5; rows where Thm B' beats the pinned deduction 90/90
+   Structural comparison (no matrices), place 0: r columns of height 2, place 1: B columns of height 1, two places:
+     p=3 r=3: B=1: D_orbit 0.50 / pinned 1.33; B=2: D_orbit 1.00 / pinned 1.67; B=3: D_orbit 1.00 / pinned 2.00; B=9: D_orbit 2.50 / pinned 4.00
+     p=3 r=9: B=1: D_orbit 0.50 / pinned 3.33; B=6: D_orbit 5.00 / pinned 5.00; B=9: D_orbit 5.00 / pinned 6.67; B=27: D_orbit 8.50 / pinned 13.33
+     p=3 r=27: B=1: D_orbit 0.50 / pinned 10.37; B=18: D_orbit 17.00 / pinned 16.67 (pinned smaller); B=27: D_orbit 17.00 / pinned 20.00; B=81: D_orbit 30.50 / pinned 40.00
+     p=3 r=45: B=1: D_orbit 0.50 / pinned 17.04; B=30: D_orbit 29.00 / pinned 27.78 (pinned smaller); B=45: D_orbit 31.50 / pinned 33.33; B=135: D_orbit 52.00 / pinned 66.67
+     p=3 r=90: B=1: D_orbit 0.50 / pinned 33.70; B=60: D_orbit 58.00 / pinned 55.56 (pinned smaller); B=90: D_orbit 64.00 / pinned 67.41; B=270: D_orbit 107.00 / pinned 134.81
+     p=5 r=3: B=1: D_orbit 0.75 / pinned 0.80; B=3: D_orbit 0.75 / pinned 1.20; B=9: D_orbit 1.50 / pinned 2.40
+     p=5 r=9: B=1: D_orbit 0.75 / pinned 2.00; B=3: D_orbit 2.25 / pinned 2.40; B=9: D_orbit 3.00 / pinned 3.60; B=27: D_orbit 6.25 / pinned 7.20
+     p=5 r=27: B=1: D_orbit 0.75 / pinned 5.60; B=10: D_orbit 9.50 / pinned 7.40 (pinned smaller); B=27: D_orbit 11.75 / pinned 10.80 (pinned smaller); B=81: D_orbit 19.75 / pinned 22.46
+     p=5 r=45: B=1: D_orbit 0.75 / pinned 9.20; B=18: D_orbit 16.50 / pinned 12.60 (pinned smaller); B=45: D_orbit 20.50 / pinned 18.72 (pinned smaller); B=135: D_orbit 34.25 / pinned 37.44
+     p=5 r=90: B=1: D_orbit 0.75 / pinned 18.93; B=36: D_orbit 35.00 / pinned 26.21 (pinned smaller); B=90: D_orbit 42.00 / pinned 37.44 (pinned smaller); B=270: D_orbit 71.50 / pinned 74.88
+   Large-n remark: M_p(c, n) = c whenever n >= c (all parts 1), so in z-variables with many input directions the
+   worst monomial is squarefree and min v(mu!) can be 0; checked: True
+   Sym family: D_orbit = D_pga of T1.14 whenever no e >= 3 edge fits (checked)
+C. Asymptotics on the balanced line A = pB (Sym family, n = 1, n' = 2, two places, both directions):
+   p=3 B=1 A=3: worst S0 -1/2 | Thm B bound -1 | B/(p-1) 1/2 | predicted 0 | D_trunc 4/3 vs D_pga 1/2 (gain 5/6) | S3 -36.2
+   p=3 B=2 A=6: worst S0 -1/2 | Thm B bound -1 | B/(p-1) 1 | predicted 0 | D_trunc 8/3 vs D_pga 1 (gain 5/3) | S3 -46.3
+   p=3 B=3 A=9: worst S0 -1/2 | Thm B bound -2 | B/(p-1) 3/2 | predicted 0 | D_trunc 4 vs D_pga 5/2 (gain 3/2) | S3 -52.2
+   p=3 B=4 A=12: worst S0 -1/2 | Thm B bound -2 | B/(p-1) 2 | predicted 0 | D_trunc 16/3 vs D_pga 3 (gain 7/3) | S3 -56.4
+   p=3 B=5 A=15: worst S0 1/2 | Thm B bound -1 | B/(p-1) 5/2 | predicted 0 | D_trunc 20/3 vs D_pga 7/2 (gain 19/6) | S3 -59.6
+   p=3 B=6 A=18: worst S0 1/2 | Thm B bound -1 | B/(p-1) 3 | predicted 0 | D_trunc 8 vs D_pga 5 (gain 3) | S3 -62.3
+   p=3 B=7 A=21: worst S0 1/2 | Thm B bound -1 | B/(p-1) 7/2 | predicted 0 | D_trunc 280/27 vs D_pga 11/2 (gain 263/54) | S3 -64.5
+   p=3 B=8 A=24: worst S0 3/2 | Thm B bound 0 | B/(p-1) 4 | predicted 0 | D_trunc 320/27 vs D_pga 6 (gain 158/27) | S3 -66.5
+   p=3 B=9 A=27: worst S0 3/2 | Thm B bound -1 | B/(p-1) 9/2 | predicted 0 | D_trunc 40/3 vs D_pga 17/2 (gain 29/6) | S3 -68.2
+   p=3 B=10 A=30: worst S0 3/2 | Thm B bound -1 | B/(p-1) 5 | predicted 0 | D_trunc 400/27 vs D_pga 9 (gain 157/27) | S3 -69.7
+   p=5 B=1 A=5: worst S0 -1/4 | Thm B bound -1 | B/(p-1) 1/4 | predicted 0 | D_trunc 6/5 vs D_pga 3/4 (gain 9/20) | S3 -33.8
+   p=5 B=2 A=10: worst S0 -1/4 | Thm B bound -1 | B/(p-1) 1/2 | predicted 0 | D_trunc 12/5 vs D_pga 3/2 (gain 9/10) | S3 -40.7
+   p=5 B=3 A=15: worst S0 -1/4 | Thm B bound -1 | B/(p-1) 3/4 | predicted 0 | D_trunc 18/5 vs D_pga 9/4 (gain 27/20) | S3 -44.7
+   p=5 B=4 A=20: worst S0 -1/4 | Thm B bound -1 | B/(p-1) 1 | predicted 0 | D_trunc 24/5 vs D_pga 3 (gain 9/5) | S3 -47.6
+   p=5 B=5 A=25: worst S0 -1/4 | Thm B bound -2 | B/(p-1) 5/4 | predicted 0 | D_trunc 6 vs D_pga 19/4 (gain 5/4) | S3 -49.8
+   closed-form Theorem B bound on A = pB for large B (worst row; predictedDivisibility = 0 on this line):
+     p=3: bound > 0 for all B in [14, 214); B=10: -1.0 (B/(p-1) = 5.0); B=100: 39.0 (B/(p-1) = 50.0); B=1000: 485.0 (B/(p-1) = 500.0); B=10000: 4979.0 (B/(p-1) = 5000.0)
+     p=5: bound > 0 for all B in [19, 219); B=10: -1.0 (B/(p-1) = 2.5); B=100: 19.0 (B/(p-1) = 25.0); B=1000: 240.0 (B/(p-1) = 250.0); B=10000: 2488.0 (B/(p-1) = 2500.0)
+     p=7: bound > 0 for all B in [27, 227); B=10: -2.0 (B/(p-1) = 1.7); B=100: 11.0 (B/(p-1) = 16.7); B=1000: 158.0 (B/(p-1) = 166.7); B=10000: 1656.0 (B/(p-1) = 1666.7)
+D. Theorem A at the pinned column multiplicities (Data.columnCount; structural, no matrices).
+   Pinned error f N^3 (1 + log_p B) vs the Theorem-A bound sum_{tau, present h < N} N (h floor(log_p kappa_h) + 1).
+   Placeholders (assumptions, not pinned values): every place is an a-place, a = weight = r^8, f = 4.
+   p=3 r=10 m=10 j=0: N=52, present heights 1, boxes B~4.00e+08; pinned error 1.070e+07, present-heights crude 3.952e+03, Thm A bound 3.536e+03 (ratio to pinned 3.30e-04); pinned error / (gamma_p B) = 7.14e-02
+   p=3 r=10 m=10 j=9: N=511, present heights 10, boxes B~1.84e+12; pinned error 1.425e+10, present-heights crude 1.225e+08, Thm A bound 8.011e+07 (ratio to pinned 5.62e-03); pinned error / (gamma_p B) = 2.06e-02
+   p=3 r=100 m=100 j=0: N=502, present heights 1, boxes B~4.00e+16; pinned error 1.811e+10, present-heights crude 7.028e+04, Thm A bound 6.827e+04 (ratio to pinned 3.77e-06); pinned error / (gamma_p B) = 1.21e-06
+   p=3 r=100 m=100 j=99: N=50101, present heights 100, boxes B~1.98e+23; pinned error 2.507e+16, present-heights crude 2.435e+13, Thm A bound 1.690e+13 (ratio to pinned 6.74e-04); pinned error / (gamma_p B) = 3.37e-07
+   p=3 r=1000 m=1000 j=0: N=5002, present heights 1, boxes B~4.00e+24; pinned error 2.631e+13, present-heights crude 1.040e+06, Thm A bound 1.020e+06 (ratio to pinned 3.88e-08); pinned error / (gamma_p B) = 1.75e-11
+   p=3 r=1000 m=1000 j=999: N=5001001, present heights 1000, boxes B~2.00e+34; pinned error 3.647e+22, present-heights crude 3.598e+18, Thm A bound 2.499e+18 (ratio to pinned 6.85e-05); pinned error / (gamma_p B) = 4.87e-12
+   p=101 r=10 m=10 j=0: N=52, present heights 1, boxes B~4.00e+08; pinned error 2.976e+06, present-heights crude 1.040e+03, Thm A bound 8.320e+02 (ratio to pinned 2.80e-04); pinned error / (gamma_p B) = 7.51e-01
+   p=101 r=10 m=10 j=9: N=511, present heights 10, boxes B~1.84e+12; pinned error 3.800e+09, present-heights crude 3.298e+07, Thm A bound 1.886e+07 (ratio to pinned 4.96e-03); pinned error / (gamma_p B) = 2.08e-01
+   p=101 r=100 m=100 j=0: N=502, present heights 1, boxes B~4.00e+16; pinned error 4.697e+09, present-heights crude 1.807e+04, Thm A bound 1.606e+04 (ratio to pinned 3.42e-06); pinned error / (gamma_p B) = 1.19e-05
+   p=101 r=100 m=100 j=99: N=50101, present heights 100, boxes B~1.98e+23; pinned error 6.350e+15, present-heights crude 5.964e+12, Thm A bound 3.976e+12 (ratio to pinned 6.26e-04); pinned error / (gamma_p B) = 3.23e-06
+   p=101 r=1000 m=1000 j=0: N=5002, present heights 1, boxes B~4.00e+24; pinned error 6.645e+12, present-heights crude 2.601e+05, Thm A bound 2.401e+05 (ratio to pinned 3.61e-08); pinned error / (gamma_p B) = 1.68e-10
+   p=101 r=1000 m=1000 j=999: N=5001001, present heights 1000, boxes B~2.00e+34; pinned error 9.062e+21, present-heights crude 8.995e+17, Thm A bound 5.996e+17 (ratio to pinned 6.62e-05); pinned error / (gamma_p B) = 4.58e-11
+All checks passed.
