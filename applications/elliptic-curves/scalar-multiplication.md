@@ -1,0 +1,7 @@
+# Scalar multiplication
+
+**[K]** Binary double-and-add, fixed windows, sliding windows, NAF and width-$w$ NAF are signed or unsigned addition schedules. Including identity work only where appropriate, a left-to-right binary evaluation with bit length $b$ and nonzero scalar uses $b-1$ doublings and Hamming weight minus one additions. Width-$w$ NAF replaces additions by nonzero signed digits separated by at least $w$ positions and builds odd multiples of $P$. Fixed-window and sliding-window methods choose adjacent bit blocks instead. A minimal addition chain for a scalar is a different optimization question from minimizing the digit weight.
+
+GLV uses a curve endomorphism that acts as multiplication by a scalar eigenvalue on a specified cyclic subgroup, and a lattice relation to form short joint scalar coefficients. GLS uses efficiently computable extension-field endomorphisms with the same need to certify the relevant subgroup and identity. Koblitz methods use a Frobenius-adic base and its characteristic relation. A normalization at the integer radix $p$ reproduces the standard base-$p$ schedule and supplies no weaker problem than these methods. In the synthetic benchmark we use classical NAF and window NAF as baselines. No GLV or GLS implementation is compared, and no improvement over them is asserted.
+
+[Resource model](resource-optimization.md) · [Benchmarks](benchmark-results.md)

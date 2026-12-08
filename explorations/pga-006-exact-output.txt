@@ -1,0 +1,85 @@
+PGA-006 exact; all model/prime pairs; degree 9 bivariate, degree 49 univariate
+CM(-4) j 1728 discriminant 64 log[2..6] ['0', '0', '0', '-2/5', '0'] F terms 12
+ p 2 bad model
+ p 3 #E 4 trace 0 height 2 unit 2
+ p 5 #E 8 trace -2 height 1 unit 3
+ p 7 #E 8 trace 0 height 2 unit 6
+ p 11 #E 12 trace 0 height 2 unit None
+ p 13 #E 8 trace 6 height 1 unit 6
+ p 17 #E 16 trace 2 height 1 unit 2
+ p 19 #E 20 trace 0 height 2 unit None
+ p 23 #E 24 trace 0 height 2 unit None
+ p 31 #E 32 trace 0 height 2 unit None
+CM(-3) j 0 discriminant -432 log[2..6] ['0', '0', '0', '0', '0'] F terms 8
+ p 2 bad model
+ p 3 bad model
+ p 5 #E 6 trace 0 height 2 unit 4
+ p 7 #E 12 trace -4 height 1 unit 3
+ p 11 #E 12 trace 0 height 2 unit None
+ p 13 #E 12 trace 2 height 1 unit 2
+ p 17 #E 18 trace 0 height 2 unit None
+ p 19 #E 12 trace 8 height 1 unit 8
+ p 23 #E 24 trace 0 height 2 unit None
+ p 31 #E 36 trace -4 height 1 unit 27
+non-CM 1 j 6912/31 discriminant -496 log[2..6] ['0', '0', '0', '2/5', '0'] F terms 18
+ p 2 bad model
+ p 3 #E 4 trace 0 height 2 unit 2
+ p 5 #E 9 trace -3 height 1 unit 2
+ p 7 #E 5 trace 3 height 1 unit 3
+ p 11 #E 14 trace -2 height 1 unit 9
+ p 13 #E 18 trace -4 height 1 unit 9
+ p 17 #E 18 trace 0 height 2 unit None
+ p 19 #E 21 trace -1 height 1 unit 18
+ p 23 #E 28 trace -4 height 1 unit 19
+ p 31 bad model
+non-CM 2 j -6912/23 discriminant -368 log[2..6] ['0', '0', '0', '-2/5', '0'] F terms 18
+ p 2 bad model
+ p 3 #E 7 trace -3 height 2 unit 2
+ p 5 #E 8 trace -2 height 1 unit 3
+ p 7 #E 12 trace -4 height 1 unit 3
+ p 11 #E 10 trace 2 height 1 unit 2
+ p 13 #E 19 trace -5 height 1 unit 8
+ p 17 #E 14 trace 4 height 1 unit 4
+ p 19 #E 22 trace -2 height 1 unit 17
+ p 23 bad model
+ p 31 #E 35 trace -3 height 1 unit 28
+11a1 j -122023936/161051 discriminant -161051 log[2..6] ['0', '-1/3', '1/2', '-19/5', '-1'] F terms 33
+ p 2 #E 5 trace -2 height 2 unit 1
+ p 3 #E 5 trace -1 height 1 unit 2
+ p 5 #E 5 trace 1 height 1 unit 1
+ p 7 #E 10 trace -2 height 1 unit 5
+ p 11 bad model
+ p 13 #E 10 trace 4 height 1 unit 4
+ p 17 #E 20 trace -2 height 1 unit 15
+ p 19 #E 20 trace 0 height 2 unit None
+ p 23 #E 25 trace -1 height 1 unit 22
+ p 31 #E 25 trace 7 height 1 unit 7
+char2 supersingular lift j 0 discriminant -27 log[2..6] ['0', '0', '1/2', '0', '0'] F terms 9
+ p 2 #E 3 trace 0 height 2 unit 1
+ p 3 bad model
+ p 5 #E 6 trace 0 height 2 unit 4
+ p 7 #E 9 trace -1 height 1 unit 6
+ p 11 #E 12 trace 0 height 2 unit None
+ p 13 #E 9 trace 5 height 1 unit 5
+ p 17 #E 18 trace 0 height 2 unit None
+ p 19 #E 27 trace -7 height 1 unit 12
+ p 23 #E 24 trace 0 height 2 unit None
+ p 31 #E 36 trace -4 height 1 unit 27
+CM(-7) j -3375 discriminant -1404928 log[2..6] ['0', '0', '0', '-14', '0'] F terms 18
+ p 2 bad model
+ p 3 #E 4 trace 0 height 2 unit 2
+ p 5 #E 6 trace 0 height 2 unit 4
+ p 7 bad model
+ p 11 #E 8 trace 4 height 1 unit 4
+ p 13 #E 14 trace 0 height 2 unit None
+ p 17 #E 18 trace 0 height 2 unit None
+ p 19 #E 20 trace 0 height 2 unit None
+ p 23 #E 16 trace 8 height 1 unit 8
+ p 31 #E 32 trace 0 height 2 unit None
+Noncommuting CM/Frobenius witness over F9: ((2, 2), (2, 2))
+Strict chart coefficient at degree 2: 0 6
+Actual elliptic coordinate composition, degree-two contributions: [3, 6, -9]
+Twist over F9: for y^2=x^3+i*x+1, relative Frobenius sends i to -i.
+At precision 3^4, 0 and 3^4 coincide; exact valuations are infinity and 4.
+Elliptic torsion Hensel lift modulo alpha^15, alpha^8=3: [4, 0, 0, 0, 1, 0, 0, 0]
+Verified CM order-three endomorphism and its quadratic relation over F7.

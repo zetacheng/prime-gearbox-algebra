@@ -1,0 +1,16 @@
+# Audited RH elliptic sources
+
+The upstream geometry pin is [leanprover-community/riemann-hypothesis 5b395ff](https://github.com/leanprover-community/riemann-hypothesis/tree/5b395ffb49b628e2f373f664a8160f4fbfb7e88c). The copies in this directory come from the **merged** [RH Round 128 tree f1176f3](https://github.com/zetacheng/riemann-zeros-angles-radii/tree/f1176f3a3d610e0e751cf4b981bb76acbe6befb3). The independent Claude review at 3a8f2d7 is included verbatim. Some historical relative links refer to other files in the original tree. The later merged snapshot retains the correction that the $d=7$, $p=13$ example is distinct from the unsampled $d=230999$ chart. The original notes, failed theta transfer, coordinate corrections, secondary sparse model and numerical checks are preserved. The imported Lean file is a source artifact from the upstream project with its own dependencies. It is outside the PGA build.
+
+| Source | Status and scope |
+| --- | --- |
+| [RH #18](https://github.com/zetacheng/riemann-zeros-angles-radii/pull/18) | Merged f1176f3. Claude PASS for restricted formal parameter; rejected proposed general theta transfer. Includes exact $d=7$ recurrence and tests. |
+| [RH #30](https://github.com/zetacheng/riemann-zeros-angles-radii/pull/30) | Merged 9a3daee. Covariance in synchronized admitted charts. Distinguish a transported chart from return to an independently fixed chart. |
+| [RH #40](https://github.com/zetacheng/riemann-zeros-angles-radii/pull/40) and [#42](https://github.com/zetacheng/riemann-zeros-angles-radii/pull/42) | Merged c5190f6 and f5e485f. Upstream Lean files PeriodUnit and CMUnits record the restricted norm argument and inert joint-unit theorem. The compatible Galois pair and original source chart assumptions still govern the interpretation. |
+| [RH #44](https://github.com/zetacheng/riemann-zeros-angles-radii/pull/44) | Merged a940933. The signed-generator tensor law and integral spanning for the fixed two-row schema are archived in [PGA-005](../rh-superposition/README.md). These do not certify the needed valuation of a theta remainder. |
+| [RH #45](https://github.com/zetacheng/riemann-zeros-angles-radii/pull/45) and [#46](https://github.com/zetacheng/riemann-zeros-angles-radii/pull/46) | Merged 1076b03 and a540469. Collision conditions and marked versus unmarked assumptions are retained. |
+| [RH #64](https://github.com/zetacheng/riemann-zeros-angles-radii/pull/64) | Open, head 6dbd4e34794913da8a0ce87de139a9a7567d43b2 at inspection. Original and reviewed revisions are documented in the separate [PGA archives](../rh-pr64-reviewed/README.md). |
+
+PGA-006 replays the original exact CM script unchanged with its pinned Python dependency. The existing PGA-001–005 CI separately checks the inherited marked collisions, Hensel and fixed-composite examples. No original repository files or branches were changed.
+
+Historical attribution follows the original records. Cheng Zeta authored the Prime Gearbox programme and authorized the roadmap, Codex produced the earlier Round 128 proofs and Lean recurrences, Claude supplied the independent Round 128 review and calculations, and ChatGPT and Claude supplied the independent earlier tensor reviews cited in the PGA-005 archive. No independent review of PGA-006 is recorded yet.

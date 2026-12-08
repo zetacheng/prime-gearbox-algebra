@@ -19,3 +19,10 @@ Cheng Zeta set the rotation–resource research priority and approved the PGA-00
 ## PGA-005
 
 Cheng Zeta proposed P5, specified the arithmetic superposition priorities and requested the post-PGA-004 Hensel and theta-obstruction audit. The archived RH tensor proof, its independent ChatGPT and Claude reviews, and Claude's cross-layer source studies retain their original attribution. Codex rechecked the inherited interfaces, developed the fixed-parameter composite theorem, higher-precision digit automaton and exact benchmarks, and authored the new Lean statements, source audit and regression certificates. Independent review of PGA-005 is pending.
+
+## PGA-006 — Elliptic Curve Applications and Formal Group Arithmetic
+
+- **Cheng Zeta:** Research direction, actual elliptic arithmetic priority, independent-review requirements, and approved PGA-007/008 continuity.
+- **ChatGPT:** Earlier independent tensor-law assessment, as recorded in the existing RH superposition archive. No PGA-006 review recorded.
+- **Claude:** Independent Round 128 proof and exact CM coefficient review, with the theta-transfer obstruction retained. Earlier tensor review preserved. No PGA-006 review recorded.
+- **Codex:** Audited the pinned CM and Galois interfaces, established the coefficient breakpoint proof and ramification control, implemented exact elliptic/formal arithmetic experiments, scoped the fixed-precision log algorithm, and extended the Lean and CI regressions.

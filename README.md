@@ -68,3 +68,5 @@ python3 scripts/pga_005_exact.py > /tmp/pga-005-exact.txt
 diff -u explorations/pga-005-exact-output.txt /tmp/pga-005-exact.txt
 python3 scripts/pga_005_benchmark.py
 ~~~
+
+PGA-006 connects normalized scalar action to actual elliptic formal groups and proves a sharp divisibility and leading-residue law at the breakpoints of iterated multiplication. It also records a ramified counterexample, exact elliptic logarithm queries and the limitations of transferring earlier gearbox cancellation. [PGA-006 assessment](explorations/pga-006-assessment.md)

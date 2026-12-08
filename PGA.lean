@@ -6,3 +6,4 @@ import PGA.FactorialUnits
 import PGA.Interference
 import PGA.RotationResources
 import PGA.Superposition
+import PGA.FormalGroupArithmetic

@@ -1,0 +1,2 @@
+Exact normalized j=1728 log jets against full binomial: 1302
+Binary degree with j=10^100+7, p=3, h=4: (94, 7)
