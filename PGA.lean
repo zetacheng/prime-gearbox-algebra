@@ -7,3 +7,4 @@ import PGA.Interference
 import PGA.RotationResources
 import PGA.Superposition
 import PGA.FormalGroupArithmetic
+import PGA.Inverse

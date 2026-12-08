@@ -20,6 +20,11 @@ PGA is an independent mathematics programme. Its historical RH treatment, includ
 | PGA-006 | [Elliptic Curve Applications and Formal Group Arithmetic](explorations/pga-006-assessment.md). Good-reduction breakpoint residues, CM source replay, height and ramification boundaries, and normalized logarithm queries. |
 | PGA-007 | [Inverse Gearbox Problems and Integer Factorization](https://github.com/zetacheng/prime-gearbox-algebra/issues/5). Inverse evaluation, modular collisions, factor recovery and separate discrete-log investigations; compare complexity with classical algorithms. |
 | PGA-008 | [Multi-Prime Gearbox Dynamics and Amicable Numbers](https://github.com/zetacheng/prime-gearbox-algebra/issues/6). Prime coupling via divisor sums, valuation and residue laws for aliquot maps, perfect numbers, amicable pairs and sociable cycles. |
+| PGA-009 | [Elliptic Formal Group Valuation Spectrum](https://github.com/zetacheng/prime-gearbox-algebra/issues/11). Extend breakpoint residues to intermediate coefficients, ramification and coordinate dependence; seek sharp bounds and exact algorithms. |
+| PGA-010 | [Noncommutative Prime Gearbox Algebra](https://github.com/zetacheng/prime-gearbox-algebra/issues/12). Ordered composition, normalization, collisions and resource laws; supersingular quaternion endomorphism models. |
+| PGA-011 | [Local-to-Global Arithmetic](https://github.com/zetacheng/prime-gearbox-algebra/issues/13). Formal groups, local heights, Selmer groups, p-adic L-functions and BSD-related interfaces. |
+
+PGA-009–011 were approved by the project owner on 2026-12-08. Preserve PGA-007 and PGA-008; PGA-009 is the direct elliptic follow-up to PGA-006. Require exact proofs, literature comparison, reproducible experiments, Lean where feasible and independent review. No full valuation spectrum, noncommutative speedup or BSD breakthrough is assumed.
 
 PGA-007 and PGA-008 were approved by the project owner on 2026-12-08. Their numbering is provisional and does not change the priorities of PGA-004–006. Require exact experiments, proof, literature comparison, Lean where feasible and independent review. Neither improved factoring complexity nor infinitude of amicable pairs is an assumed result.
 

@@ -26,3 +26,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Earlier independent tensor-law assessment, as recorded in the existing RH superposition archive. No PGA-006 review recorded.
 - **Claude:** Independent Round 128 proof and exact CM coefficient review, with the theta-transfer obstruction retained. Earlier tensor review preserved. No PGA-006 review recorded.
 - **Codex:** Audited the pinned CM and Galois interfaces, established the coefficient breakpoint proof and ramification control, implemented exact elliptic/formal arithmetic experiments, scoped the fixed-precision log algorithm, and extended the Lean and CI regressions.
+
+## PGA-007 — Inverse Gearbox Problems and Integer Factorization
+
+- **Cheng Zeta:** Approved the inverse and multi-prime research directions and the numbered PGA-009–011 roadmap.
+- **ChatGPT:** Earlier independent reviews retained in the historical archives. No PGA-007 review recorded.
+- **Claude:** Earlier independent reviews retained in the historical archives. No PGA-007 review recorded.
+- **Codex:** Developed the finite observation and resource certificates, proved and implemented the signed carry reconstruction, ran same-output comparisons and local divisor-sum verification, and added the Lean and CI checks.
