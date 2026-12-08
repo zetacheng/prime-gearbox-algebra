@@ -19,4 +19,9 @@ PGA is an independent mathematics programme. Its historical RH treatment, includ
 | PGA-005 | Arithmetic Superposition and Computational Compression. Study intermediate compatibility, exact extraction and comparable complexity benchmarks. |
 | PGA-006 | Elliptic Curve Applications. Assess formal groups, endomorphisms and the relationship with standard elliptic-curve arithmetic and defensive cryptography. |
 
+| PGA-007 | [Inverse Gearbox Problems and Integer Factorization](https://github.com/zetacheng/prime-gearbox-algebra/issues/5). Inverse evaluation, modular collisions, factor recovery and separate discrete-log investigations; compare complexity with classical algorithms. |
+| PGA-008 | [Multi-Prime Gearbox Dynamics and Amicable Numbers](https://github.com/zetacheng/prime-gearbox-algebra/issues/6). Prime coupling via divisor sums, valuation and residue laws for aliquot maps, perfect numbers, amicable pairs and sociable cycles. |
+
+PGA-007 and PGA-008 were approved by the project owner on 2026-12-08. Their numbering is provisional and does not change the priorities of PGA-004–006. Require exact experiments, proof, literature comparison, Lean where feasible and independent review. Neither improved factoring complexity nor infinitude of amicable pairs is an assumed result.
+
 Application areas include elliptic curves, formal groups, cryptography and RH. The proof and review gates for each application are independent.
