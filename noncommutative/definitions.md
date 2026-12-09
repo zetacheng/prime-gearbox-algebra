@@ -1,0 +1,5 @@
+# Ordered gearbox model
+
+**[K,V]** An instance specifies an alphabet \(G\), the free monoid \(G^*\) with empty identity, a representation into a typed operator monoid (or compatible paths in an operator category), and admissible resource and observation maps. Product \(AB\) means apply \(B\) first in operator examples. Words store their actual written order. A path may be read in execution order provided the evaluation convention is reversed explicitly.
+
+For a commutative ring \(R\) acting centrally, the free associative algebra \(R\langle G\rangle=R[G^*]\) has finitely supported word coefficients and concatenation multiplication. Impose relations by the generated two-sided ideal. A monoid quotient imposes word equalities without sums; a group algebra instead starts with a group and invertible letters. An endomorphism algebra can have noninvertible letters, and its representation kernel is a separate ideal. A filtered completion must specify the filtration and convergence and is not part of the default free algebra.

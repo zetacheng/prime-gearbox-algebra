@@ -47,3 +47,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Earlier independent reviews remain in the source archives; no PGA-009 review recorded.
 - **Claude:** Earlier independent CM and related review records are retained; no PGA-009 review recorded.
 - **Codex:** Reconstructed the breakpoint induction, proved the first-band and fixed-degree cancellation laws, constructed and verified the elliptic chart examples, and added exact spectra, experiments, Lean checks and CI.
+
+## PGA-010 — Noncommutative Prime Gearbox Algebra
+
+- **Cheng Zeta:** Authorized the ordered algebra and supersingular endomorphism programme and the retained PGA-011 direction.
+- **ChatGPT:** Earlier independent review records remain in their original archives. No PGA-010 review recorded.
+- **Claude:** Earlier CM and tensor reviews remain attributed in their archives. No PGA-010 review recorded.
+- **Codex:** Proved the fixed-generator commutator law and formal-degree interface, determined the explicit generator orders and their enlargements, and added inverse, resource, Lean and CI controls.

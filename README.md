@@ -76,3 +76,5 @@ PGA-007 formalizes inverse fibers, proves bounded resource and modular reconstru
 PGA-008 develops exact multi-prime aliquot transitions, simultaneous fixed-support cancellation depths, explicit fixed-template common-core search bounds and finite-cycle certificates. [PGA-008 assessment](explorations/pga-008-assessment.md)
 
 PGA-009 reconstructs the elliptic breakpoint law, gives exact fixed-degree and weighted ramified laws, and proves growing finite cancellation at fixed degree in a fixed elliptic parameter. [PGA-009 assessment](explorations/pga-009-assessment.md)
+
+PGA-010 extends the ordered framework to explicit supersingular quaternionic endomorphisms, with complete normalization in two letters, exact local commutator depths and the corresponding lowest formal degrees. [PGA-010 assessment](explorations/pga-010-assessment.md)

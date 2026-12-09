@@ -1,0 +1,5 @@
+# Filtration and associated graded cancellation
+
+**[K,V]** A separated multiplicative filtration satisfies \(F^aF^b\subseteq F^{a+b}\). With a discrete attained level for each nonzero element it gives \(v(XY)\ge v(X)+v(Y)\) and \(v(X+Y)\ge\min(v(X),v(Y))\). Equality in the product for nonzero factors occurs precisely when their initial forms have nonzero product. In a division algebra with multiplicative valuation there is no product loss. The minimum of matrix entry valuations is submultiplicative and may be strict, even with product zero; \(E_{11}E_{22}=0\) is a control. Determinant order instead adds for nonzero determinants and is not the matrix-entry order.
+
+For a finite ordered sum with minimum \(m\), its class in \(F^m/F^{>m}\) is the sum of the initial-form classes at level \(m\). The order is exactly \(m\) iff that class is nonzero. This is the additive leading-residue test without a commutativity assumption. A representation may kill a whole expression before or after reduction; the valuation then refers to the chosen target. In a matrix ring the class has multiple entries; passing to the trace or determinant changes the observation.
