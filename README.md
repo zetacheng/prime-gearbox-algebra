@@ -74,3 +74,5 @@ PGA-006 connects normalized scalar action to actual elliptic formal groups and p
 PGA-007 formalizes inverse fibers, proves bounded resource and modular reconstruction criteria, and implements exact fixed-parameter inverse counting and witness recovery. The multi-prime divisor-sum interface prepares PGA-008. [PGA-007 assessment](explorations/pga-007-assessment.md)
 
 PGA-008 develops exact multi-prime aliquot transitions, simultaneous fixed-support cancellation depths, explicit fixed-template common-core search bounds and finite-cycle certificates. [PGA-008 assessment](explorations/pga-008-assessment.md)
+
+PGA-009 reconstructs the elliptic breakpoint law, gives exact fixed-degree and weighted ramified laws, and proves growing finite cancellation at fixed degree in a fixed elliptic parameter. [PGA-009 assessment](explorations/pga-009-assessment.md)

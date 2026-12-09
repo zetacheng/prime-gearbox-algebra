@@ -40,3 +40,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Earlier independent review records remain in the historical archives. No PGA-008 review recorded.
 - **Claude:** Earlier independent review records remain in the historical archives. No PGA-008 review recorded.
 - **Codex:** Derived the simultaneous depth and prefix-bound proofs, implemented the exact cycle and construction oracles and comparisons, and added the finite Lean algebra and reproducible CI.
+
+## PGA-009 — Elliptic Formal Group Valuation Spectrum
+
+- **Cheng Zeta:** Authorized the fixed-structure valuation and cancellation questions and the PGA-010–011 roadmap.
+- **ChatGPT:** Earlier independent reviews remain in the source archives; no PGA-009 review recorded.
+- **Claude:** Earlier independent CM and related review records are retained; no PGA-009 review recorded.
+- **Codex:** Reconstructed the breakpoint induction, proved the first-band and fixed-degree cancellation laws, constructed and verified the elliptic chart examples, and added exact spectra, experiments, Lean checks and CI.
