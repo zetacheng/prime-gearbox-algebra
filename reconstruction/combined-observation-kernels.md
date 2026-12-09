@@ -1,0 +1,3 @@
+# Joint kernel and index
+
+**[V]** For complete \(m\)-torsion and precision \(r\), the kernel is \(mO\cap K_J=mK_J\), because \(m\) is a central unit at \(p\). The global CRT identifies the quotient with \(O/mO\times O/K_J\); the two ideals are comaximal since a central \(p\)-power lies in \(K_J\) and is prime to \(m\). In particular \([O:mK_J]=m^4p^{2r}\). Additive torsion rows and extracted formal congruences describe exactly one affine coset whenever the observations come from a compatible local class. Arbitrary contradictory repeated rows are detected by the integer congruence solver. The index is information capacity, not observation complexity or evidence of existence within a small degree ball.

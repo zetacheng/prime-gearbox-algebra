@@ -1,0 +1,7 @@
+median microseconds, traced bytes
+compact 16 9 box 3969 nodes 5 exhaustive (1415.58, 1792) affine (43.66, 4168) feasibility (1082.03, 10688) direct centered CRT (certified feasible and separated) (20.69, 1616)
+compact 64 17 box 48841 nodes 5 exhaustive (20675.37, 2080) affine (45.46, 4176) feasibility (1047.21, 10880) direct centered CRT (certified feasible and separated) (19.99, 1616)
+compact 256 33 box 765625 nodes 5 exhaustive (352627.61, 4160) affine (48.33, 4168) feasibility (1016.59, 10976) direct centered CRT (certified feasible and separated) (20.82, 1616)
+geometry 11 False 2 3 jet_degree 11 queries 2 point_images 2 setup_us 4951.64 test_oracle_full_jet (574.9, 3480) lift (1327.0, 4568) torsion_us 27587.18 affine (146.99, 2988) feasibility (1076.18, 6952) nodes 5
+geometry 5 True 2 2 jet_degree 5 queries 2 point_images 2 setup_us 595.92 test_oracle_full_jet (83.59, 1384) lift (349.75, 2216) torsion_us 1704.55 affine (132.31, 2728) feasibility (1086.54, 6728) nodes 5
+geometry 3 False 3 1 jet_degree 9 queries 3 point_images 0 setup_us 2581.13 test_oracle_full_jet (478.77, 2784) lift (1053.24, 3368) torsion_us 1.07 affine (69.08, 2504) feasibility (1040.57, 6824) nodes 5

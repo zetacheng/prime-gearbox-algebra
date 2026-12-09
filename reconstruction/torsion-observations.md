@@ -1,0 +1,5 @@
+# Full torsion action and kernel
+
+**[K,V]** Fix a basis of the geometric étale module \(E[m](\bar k)\), \((m,p)=1\). Addition of endomorphisms gives pointwise elliptic addition, hence \(M(\sum x_i e_i)=\sum x_iM(e_i)\bmod m\), with composition given by matrix multiplication. If a map kills \(E[m]\), it factors through the separable quotient with this kernel, namely \([m]\), giving kernel \(mO\) for the full geometric order. Conversely a multiple of \([m]\) vanishes there. The domain and target both have \(m^4\) elements, so \(O/mO\to M_2(\mathbb Z/m)\) is an isomorphism. This applies to composite \(m\) as well. The assertion need not apply to an order of base-field endomorphisms or to a smaller generated order: on a suborder the kernel is its intersection with \(mO\).
+
+For actual point experiments an explicit finite field containing the torsion, two points giving a basis, and the action of every basis morphism are supplied or found by exhaustive search over a small field. That precomputation is neither free nor efficient uniformly in \(m\).

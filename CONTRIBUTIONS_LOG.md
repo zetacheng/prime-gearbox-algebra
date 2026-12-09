@@ -61,3 +61,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Earlier independent review contributions remain attributed in the source records. No PGA-011 review recorded.
 - **Claude:** Earlier independent CM and tensor reviews and upstream exploratory notes remain attributed in their original places. No PGA-011 review recorded.
 - **Codex:** Proved the mixed sharp separation criterion and its geometric certificates, implemented embedded lattice/order reconstruction, verified the restricted descent and added explicit arithmetic limits, tests and CI.
+
+## PGA-012 — Effective Endomorphism Reconstruction
+
+- **Cheng Zeta:** Authorized the effective-reconstruction round and retained the second-stage directions as proposals.
+- **ChatGPT:** Earlier review attributions are preserved; no PGA-012 review is recorded.
+- **Claude:** Earlier CM and upstream review attributions are preserved; no PGA-012 review is recorded.
+- **Codex:** Proved the calibrated sparse extraction and joint threshold results, implemented actual CM observations and exact affine feasibility, and supplied benchmark, Lean and CI certificates.
