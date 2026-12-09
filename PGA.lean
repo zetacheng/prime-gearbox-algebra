@@ -11,3 +11,4 @@ import PGA.Inverse
 import PGA.Aliquot
 import PGA.ValuationSpectrum
 import PGA.Ordered
+import PGA.LocalGlobal

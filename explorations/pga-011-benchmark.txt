@@ -1,0 +1,6 @@
+median microseconds, traced bytes; identical canonical row lattice
+2 [2] rows 3 residue candidates 4 HNF (8.64, 1848) enumeration (16.97, 2720)
+2 [4, 3] rows 4 residue candidates 144 HNF (11.86, 2048) enumeration (162.38, 14576)
+3 [4, 3] rows 5 residue candidates 1728 HNF (16.66, 2344) enumeration (1251.65, 5848)
+4 [4, 3] rows 7 residue candidates 20736 HNF (20.77, 2736) enumeration (15059.78, 16080)
+ordinary fixed CRT, iterative/direct (2.01, 224) (1.39, 592)

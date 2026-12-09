@@ -54,3 +54,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Earlier independent review records remain in their original archives. No PGA-010 review recorded.
 - **Claude:** Earlier CM and tensor reviews remain attributed in their archives. No PGA-010 review recorded.
 - **Codex:** Proved the fixed-generator commutator law and formal-degree interface, determined the explicit generator orders and their enlargements, and added inverse, resource, Lean and CI controls.
+
+## PGA-011 — Local-to-Global Arithmetic
+
+- **Cheng Zeta:** Authorized the local-to-global research direction and preserved historical programme.
+- **ChatGPT:** Earlier independent review contributions remain attributed in the source records. No PGA-011 review recorded.
+- **Claude:** Earlier independent CM and tensor reviews and upstream exploratory notes remain attributed in their original places. No PGA-011 review recorded.
+- **Codex:** Proved the mixed sharp separation criterion and its geometric certificates, implemented embedded lattice/order reconstruction, verified the restricted descent and added explicit arithmetic limits, tests and CI.

@@ -78,3 +78,5 @@ PGA-008 develops exact multi-prime aliquot transitions, simultaneous fixed-suppo
 PGA-009 reconstructs the elliptic breakpoint law, gives exact fixed-degree and weighted ramified laws, and proves growing finite cancellation at fixed degree in a fixed elliptic parameter. [PGA-009 assessment](explorations/pga-009-assessment.md)
 
 PGA-010 extends the ordered framework to explicit supersingular quaternionic endomorphisms, with complete normalization in two letters, exact local commutator depths and the corresponding lowest formal degrees. [PGA-010 assessment](explorations/pga-010-assessment.md)
+
+PGA-011 proves effective embedded-lattice and order gluing with supplied local input, sharp finite jet and torsion separation for actual supersingular endomorphisms, and exact restricted descent certificates. [PGA-011 assessment](explorations/pga-011-assessment.md) · [Consolidated theorem inventory](explorations/pga-001-to-011-consolidated-theorem-inventory.md)
