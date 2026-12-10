@@ -24,6 +24,7 @@ PGA is an independent mathematics programme. Its historical RH treatment, includ
 | PGA-010 | [Noncommutative Prime Gearbox Algebra](https://github.com/zetacheng/prime-gearbox-algebra/issues/12). Ordered composition, normalization, collisions and resource laws; supersingular quaternion endomorphism models. [PGA-010 assessment](explorations/pga-010-assessment.md) |
 | PGA-011 | [Local-to-Global Arithmetic](https://github.com/zetacheng/prime-gearbox-algebra/issues/13). Formal groups, local heights, Selmer groups, p-adic L-functions and BSD-related interfaces. [PGA-011 assessment](explorations/pga-011-assessment.md) |
 | PGA-012 | [Effective Endomorphism Reconstruction](explorations/pga-012-assessment.md). Owner-authorized known-order inverse problem, sparse observation and exact collision thresholds. |
+| PGA-019 | [Arithmetic Tensor Networks and Contraction Theory](explorations/pga-019-assessment.md). Owner-authorized independent direction with exact finite representations, valuation–residue contraction and scoped compression bounds. |
 
 PGA-009–011 were approved by the project owner on 2026-12-08. Preserve PGA-007 and PGA-008; PGA-009 is the direct elliptic follow-up to PGA-006. Require exact proofs, literature comparison, reproducible experiments, Lean where feasible and independent review. No full valuation spectrum, noncommutative speedup or BSD breakthrough is assumed.
 

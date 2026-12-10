@@ -1,0 +1,5 @@
+# Leading residue and cancellation depth
+
+Modulo π only the minimum terms remain after normalization. Therefore v(Z)=m precisely when the sum of their normalized units is nonzero modulo π. A tie can retain the minimum; for instance 1+1 at p=3 has value zero in the valuation scale. At p=2 it raises the valuation by one. The pairs (1,−1) and (1,2^H−1) produce the same normalized residue at precision H and respectively have exact depth ∞ and finite depth H.
+
+For disjoint scalar components with finite anchors, both anchors add, hence finite cancellation depths add and exact zero gives infinite depth. Nonzero scalar multiplication shifts both valuations by the same amount and preserves depth. For a boundary contraction, sum the contributions aligned at the least anchor across all competing intermediate labels. Boundary sections can cancel each other and can have different anchors. Thus scalar additivity of depth does not apply to composition or convolution. This is the network form of the PGA-005 neighboring-fiber obstruction.

@@ -1,0 +1,9 @@
+# Normalized valuation contraction
+
+**Theorem III.** Over a discretely valued field K with valuation ring O and uniformizer π, group the monomials by fully specified assignments. Ignore exactly zero monomials. Fix h≥1. The label of a finite multiset of contributions is empty when they are all zero, and otherwise (m,u) with m the minimum valuation and u=π^(-m)Σ W mod π^h. Finite m and u=0 carry information.
+
+Addition of labels merges two multisets. For m≤n, the result is (m,u+π^(n−m)v); the shift vanishes for n−m≥h. Multiplication corresponds to all pairwise products and gives (m+n,uv), since the minimum is additive for the multiset of products. The empty label is zero and (0,1) is the identity. These rules also define a commutative semiring on the full space of pairs with arbitrary u. Associativity of addition follows by aligning all three contributions to the smallest anchor. Distributivity follows because multiplying by a fixed label shifts each competing anchor by the same amount and multiplies each aligned residue by the same scalar. This argument works for arbitrary u, including zero.
+
+Thus label contraction computes m and the h normalized residue layers in any valid commutative elimination order. Any valuation inferred from nonzero u below the threshold is exact. Zero u certifies v(Z)≥m+h. If all weights lift exactly and no nonzero term exists, the empty label certifies exact zero. Alternatively one can compute the minimum alone using tropical operations. When the minimum is attained once the first residue is a unit. Otherwise it can vanish.
+
+The same formula works in a ramified DVR with integer uniformizer valuation. For example in Q₃(π), π²=3, the sum of 1,−1,π³ has depth three on that scale, or 3/2 for v₃(3)=1. The implemented dyadic and odd-prime jets use rational inputs and retain exact-zero flags for their entries.

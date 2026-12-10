@@ -82,3 +82,7 @@ PGA-010 extends the ordered framework to explicit supersingular quaternionic end
 PGA-011 proves effective embedded-lattice and order gluing with supplied local input, sharp finite jet and torsion separation for actual supersingular endomorphisms, and exact restricted descent certificates. [PGA-011 assessment](explorations/pga-011-assessment.md) · [Consolidated theorem inventory](explorations/pga-001-to-011-consolidated-theorem-inventory.md)
 
 PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion orders, using exact full observation kernels, sparse calibrated formal coefficients, and affine norm feasibility. [PGA-012 assessment](explorations/pga-012-assessment.md)
+
+## Arithmetic tensor networks
+
+[PGA-019](explorations/pga-019-assessment.md) gives finite weighted PGA contractions, a normalized residue semiring, exact orbit transfer and a conditional interface to a dyadic Boolean-edge theorem. [Definitions](tensor-networks/definitions.md) · [Benchmark](tensor-networks/benchmark-results.md) · [Source and novelty review](explorations/pga-019-literature-review.md)

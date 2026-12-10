@@ -1,0 +1,5 @@
+# Orbit sums and quotient transfer
+
+**Theorem IV.** Let a finite group act on assignments, preserve feasibility and weight, and fix the selected boundary fiber setwise. The contraction is the sum of |G/Stab(x)|W(x) over orbit representatives. A nonzero equal-weight orbit contributes its representative valuation plus the valuation of its integer size. For semilinear transport the orbit sum is the sum of the actual transported coefficients. For example conjugate elements i and −i sum to zero despite both being units at odd primes in an unramified quadratic local field.
+
+A layered transfer admits quotienting when each boundary total test is constant on orbits and simultaneous action preserves the transition T. If M(O)=Σ_{x∈O} mass(x), then M'(P)=Σ_O M(O)Σ_{y∈P}T(x_O,y). The inner sum is independent of x_O by permutation of P. This is a weighted lumping identity, and it already counts incoming states through M. Multiplying by |O| again is incorrect. If a boundary fixes individual strand bits, the original simultaneous symmetry may fail. For two strands the assignments 01 and 10 coalesce by population but fixing the first bit distinguishes them.

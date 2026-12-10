@@ -13,3 +13,4 @@ import PGA.ValuationSpectrum
 import PGA.Ordered
 import PGA.LocalGlobal
 import PGA.Reconstruction
+import PGA.TensorNetworks
