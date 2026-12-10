@@ -1,0 +1,5 @@
+# Resource constraints in exponent families
+
+In the one-exponent unit setting the coupling is an affine congruence system. Shared divisors of the periods identify redundant or conflicting requirements. Exact pairwise compatibility and merging already settle this layer of the problem. PGA's language describes a feasible inverse fiber, with the bound n≤N as a resource and the least positive residue as its optimum. For u>1 the height in the fixed model is nondecreasing in n. Hence bounding height gives a prefix of exponents and can be combined directly with the class. With negative u handle each parity separately because the signs of the two summands can change.
+
+The pure return family realizes independently prescribed exact depths at active primes once the baseline floor is met. See the minimum-height theorem. This controls finite local observations but does not enforce any restriction on the unknown primes outside that set. The elementary height bound alone can reject insufficient height without solving local constraints, while congruence obstructions can reject at every height.

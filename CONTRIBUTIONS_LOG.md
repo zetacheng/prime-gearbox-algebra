@@ -68,3 +68,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Earlier review attributions are preserved; no PGA-012 review is recorded.
 - **Claude:** Earlier CM and upstream review attributions are preserved; no PGA-012 review is recorded.
 - **Codex:** Proved the calibrated sparse extraction and joint threshold results, implemented actual CM observations and exact affine feasibility, and supplied benchmark, Lean and CI certificates.
+
+## PGA-013 — Global Height, Arithmetic Interference and the ABC Interface
+
+- **Cheng Zeta:** Authorized this round and set its height, interference and ABC scope.
+- **ChatGPT:** Historical mathematical and independent review attributions are preserved. PGA-013 independent review is pending.
+- **Claude:** Historical source proofs, exact controls and independent review attributions are preserved. PGA-013 independent review is pending.
+- **Codex:** Developed the projective identities, exponent-lifting and minimum-height analysis, radical-growth and squarefree-neighbor arguments, Lean certificates, exact search and benchmarks.

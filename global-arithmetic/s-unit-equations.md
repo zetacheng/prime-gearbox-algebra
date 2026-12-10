@@ -1,0 +1,7 @@
+# S-units and effective limits
+
+Over Q a rational S-unit is a sign times ∏_{p∈S} p^e_p with e_p∈Z. The exponent vector supplies all finite-place valuations for this support, and remains distinct from the sign and exact residue calculations. The map from pairs of signed exponent vectors to x+y has a fiber at one. Passing to primitive a+b=c produces an S-smooth product abc and conversely. For one variable x with specified valuations and sign, unique factorization determines x exactly. An exponent cap gives a finite box whose order grows exponentially in |S| at fixed cap.
+
+Classical S-unit finiteness holds for x+y=1 over a fixed finitely generated group. Effective work uses logarithmic forms and lattice reduction in explicit settings. Higher-dimensional Subspace Theorem results often use nondegeneracy conditions excluding vanishing subsums. These results do not give uniform ABC when S varies. Requiring only x,y to be positive integer powers with fixed support is not equivalent to the three-term S-unit condition on the corresponding primitive triple. Comparing both formulations exposes the missing output-support condition.
+
+For u^n−1 in a fixed target support the primitive-divisor cutoff is an explicit restricted search bound. The unit lifting algorithm controls divisible outputs without needing output factorization, but a full S-unit proof for a proposed output requires checking every unaccounted cofactor. No improvement over general effective S-unit bounds is established.

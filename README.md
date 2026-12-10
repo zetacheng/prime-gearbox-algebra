@@ -82,3 +82,7 @@ PGA-010 extends the ordered framework to explicit supersingular quaternionic end
 PGA-011 proves effective embedded-lattice and order gluing with supplied local input, sharp finite jet and torsion separation for actual supersingular endomorphisms, and exact restricted descent certificates. [PGA-011 assessment](explorations/pga-011-assessment.md) · [Consolidated theorem inventory](explorations/pga-001-to-011-consolidated-theorem-inventory.md)
 
 PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion orders, using exact full observation kernels, sparse calibrated formal coefficients, and affine norm feasibility. [PGA-012 assessment](explorations/pga-012-assessment.md)
+
+## Global arithmetic interference
+
+[PGA-013](explorations/pga-013-assessment.md) gives exact local-to-global interference identities, sharp exponent return costs, forced prime support in return families and a restricted ABC-type inequality. [Definitions](global-arithmetic/definitions.md) · [Minimum height](global-arithmetic/minimum-height-cost.md) · [Benchmark](global-arithmetic/benchmark-results.md)
