@@ -1,0 +1,9 @@
+# Sharp forward and reverse moment windows
+
+Measurements here are individual raw binomial moments modulo \(p^k\) of arbitrary bounded integral measures. The mass vector is the image of the Amice series modulo \(p^k,\omega_{n_1},\ldots,\omega_{n_d}\).
+
+A set of moments recovers all masses exactly when its indices contain the [surviving support](augmentation-ideals.md) \(S\). Sum the measured coefficients times their monomial images over \(S\). Continuity and nilpotence kill the tail. To prove necessity, an omitted surviving index \(\alpha\) gives the two series \(0,T^\alpha\) with identical measurements and distinct masses. The second is realized by a finite signed Dirac sum by expanding \(\prod_i(\gamma_i-1)^{\alpha_i}\). For deterministic adaptive queries the same witness applies to any omission on the all-zero reply path.
+
+The minimal exclusive rectangular cutoffs are \(B_i=q_i+(k-1)e_i\). The least inclusive total-degree and positive weighted-degree cutoffs are \(D_1\) and \(D_w\) from the content theorem. These are sharp within their respective window models.
+
+In the reverse direction put \(A_i=p^{\max(0,n_i-k+1)}\). A moment at \(\alpha\) is determined by masses exactly when every \(\alpha_i<A_i\). The first coefficient of \(\omega_{n_i}\) surviving modulo \(p^k\) has degree \(A_i\), by the binomial valuation law including the \(n_i=0\) relation \(T_i\). Every generator multiple of the mass kernel vanishes throughout this box. For \(\alpha_i\ge A_i\), the series \(T^{\alpha-A_i\mathbf e_i}\omega_{n_i}\) has zero masses and a nonzero coefficient at \(\alpha\), where \(\mathbf e_i\) is the coordinate unit vector. Safe moments can be computed from any lift, such as the Dirac combination at the canonical representatives. The safe weighted forward prefix has cutoff strictly less than \(\min_i w_i A_i\).

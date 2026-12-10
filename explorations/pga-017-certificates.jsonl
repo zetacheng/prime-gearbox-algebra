@@ -1,0 +1,11 @@
+{"arbitrary_moments": 4, "k": 3, "levels": [0, 1], "measures": 2, "p": 2, "test": "measure", "total_cutoff": 3}
+{"arbitrary_moments": 19, "k": 4, "levels": [1, 1], "measures": 4, "p": 2, "test": "measure", "total_cutoff": 5}
+{"arbitrary_moments": 26, "k": 3, "levels": [1, 2], "measures": 8, "p": 2, "test": "measure", "total_cutoff": 8}
+{"arbitrary_moments": 80, "k": 2, "levels": [2, 2, 1], "measures": 32, "p": 2, "test": "measure", "total_cutoff": 9}
+{"arbitrary_moments": 37, "k": 3, "levels": [1, 1], "measures": 9, "p": 3, "test": "measure", "total_cutoff": 8}
+{"arbitrary_moments": 63, "k": 2, "levels": [1, 2], "measures": 27, "p": 3, "test": "measure", "total_cutoff": 16}
+{"arbitrary_moments": 81, "k": 2, "levels": [1, 1, 1], "measures": 27, "p": 3, "test": "measure", "total_cutoff": 8}
+{"arbitrary_moments": 121, "k": 3, "levels": [1, 1], "measures": 25, "p": 5, "test": "measure", "total_cutoff": 16}
+{"interpolation_dimensions": [2, 3], "mixed_group_checks": 54, "pseudo_null_kernel_lengths": [4, 16, 27], "test": "growth"}
+{"cancellation_depths": 8, "coupled_formal_kernel_sizes": [4, 9, 25, 49], "genus_two_odd_moduli": [3, 5, 7, 9], "resource_cases": 729, "test": "resources_and_abelian"}
+{"axes_swap_full_recovery": [2, 3], "joint_identity_controls": 20, "test": "observations"}

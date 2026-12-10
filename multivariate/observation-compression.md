@@ -1,0 +1,7 @@
+# Stable multivariate observation quotients
+
+Let \(M\) be a finitely generated \(\Lambda_d\)-module, \(L_i:M\to N_i\) observations, and \(T_j\) admitted \(\Lambda_d\)-linear endomorphisms. The smallest quotient of \(M\) preserving all observations after every word \(w\) is \(M/K\) where \(K=\bigcap_{i,w}\ker L_i T_w\). The intersection is stable since appending another admitted operation remains admissible. Every valid quotient has its kernel contained in \(K\), proving minimality.
+
+For finitely many finitely generated targets, combine them into \(N\). The future maps span a submodule of \(\operatorname{Hom}_{\Lambda_d}(M,N)\), which embeds into \(N^r\) by evaluating on \(r\) generators of \(M\). Noetherianity gives a finite spanning set extracted from future maps and thus finite stabilization when maps are collected by length. It supplies no round bound uniform in the presentation. Semilinear actions can use an appropriate typed observation system, with care over which maps retain linearity.
+
+For finite measurements on \(M/IM\), if using the reduced infinite list, \(Q/IQ\) maps onto the actual observed image. Its kernel consists of classes invisible modulo \(I\) in all observed targets. When a finite combined observation embeds \(Q\) in a finitely generated \(N\), that loss is \((Q\cap IN)/IQ\). A finite comparison cokernel yields a bounded loss. A pseudo-null cokernel need not.

@@ -1,0 +1,3 @@
+# Rational slopes and integral information
+
+After inverting \(p\) and passing to the appropriate perfect base, an isocrystal splits by Newton slopes. Integral finite observations still depend on the chosen \(F,V\)-stable lattice and its maps. As an algebraic control, two lattices in a two-dimensional vector space with identity Frobenius have equal rational slope data. For \(\mathbf Z_p e_1\oplus\mathbf Z_p e_2\) versus \(p\mathbf Z_p e_1\oplus\mathbf Z_p e_2\), the same ambient projection to the first coordinate modulo \(p\) has image size \(p\) versus one. Thus rational slopes alone fail to determine even the indicated finite observation on stable lattices. [Demazure, classification chapters](https://doi.org/10.1007/BFb0060741)

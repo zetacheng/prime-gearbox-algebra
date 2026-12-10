@@ -98,3 +98,7 @@ PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion ord
 ## Compatible Iwasawa observations
 
 [PGA-016](explorations/pga-016-assessment.md) proves finite-to-infinite observation criteria, a controlled size law for minimal observation modules and sharp moment windows for bounded cyclotomic measures. [Information growth](iwasawa/information-growth.md) · [Measure thresholds](iwasawa/amice-transform.md) · [Benchmarks](iwasawa/benchmark-results.md)
+
+## Multivariate arithmetic
+
+[PGA-017](explorations/pga-017-assessment.md) gives exact mixed-moment thresholds and minimal raw measurement sets, anisotropic quotient lengths, and sharp finite torsion separation on a known genus-two endomorphism lattice. [Moment reconstruction](multivariate/moment-reconstruction.md) · [Finite quotient lengths](iwasawa/anisotropic-finite-quotients.md) · [Polarized separation](applications/abelian-varieties/finite-observation-separation.md)

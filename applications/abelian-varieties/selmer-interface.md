@@ -1,0 +1,3 @@
+# Abelian variety descent interface
+
+Over a number field, multiplication by \(m\) gives the Kummer sequence and local connecting maps. Intersecting the global cohomology classes with the inverse images of local Kummer images yields the Selmer group. Its quotient by \(A(K)/mA(K)\) is \(\Sha(A/K)[m]\) by exactness. Observability applies to a supplied finite linear descent model only after its arithmetic identifications are proved. A polarization relates \(A\) and its dual in pairings. Alternation and nondegeneracy statements require the relevant hypotheses and an appropriate treatment of divisible parts.

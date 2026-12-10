@@ -17,3 +17,4 @@ import PGA.GlobalInterference
 import PGA.QuotientDynamics
 import PGA.SelmerObservations
 import PGA.IwasawaTowers
+import PGA.Multivariate

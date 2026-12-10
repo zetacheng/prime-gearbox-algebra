@@ -1,0 +1,5 @@
+# When additional observations remove compression
+
+At a common resolution \(q>1\), take integral residue mass arrays supported on the two axes of \((\mathbf Z/q)^2\), over \(\mathbf Z/p^k\). The slice entries away from the origin are recovered individually from the two margins. The origin follows by subtracting the nonzero-axis totals from the overall mass. The underlying array space has \(2q-1\) free coordinates. A single margin has \(q\), and adding coordinate-swap as an admitted operation makes that first margin recover the full array. Any representation preserving future observations needs at least \(p^{k(2q-1)}\) states. With both axes observation directions yet arbitrary support, [mixed signed measures](measures.md) still lie in the joint kernel. This example uses the natural swap of the finite measure model and does not require a \(\Lambda_d\)-linear swap.
+
+More generally finite state preservation requires distinct states for distinct joint or future-observation images. An injective observation on a finite domain forces a quotient of full size. This is an encoding lower bound, independent of the time complexity of evaluation.

@@ -96,3 +96,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Historical contributions remain credited. PGA-016 independent review is pending.
 - **Claude:** Historical contributions remain credited. PGA-016 independent review is pending.
 - **Codex:** Developed the finite comparison, growth and measure thresholds, local norm analysis, exact tests, Lean components and benchmarks.
+
+## PGA-017 — Higher-Dimensional Arithmetic and Multivariate Gearbox Systems
+
+- **Cheng Zeta:** Authorized the round and set its coupled arithmetic, measure reconstruction and abelian variety objectives.
+- **ChatGPT:** Historical contributions remain credited. Independent PGA-017 review is pending.
+- **Claude:** Historical contributions remain credited. Independent PGA-017 review is pending.
+- **Codex:** Developed the multivariate content and observation proofs, exact anisotropic models, genus-two separation application, Lean components, regression certificates and comparative benchmark.

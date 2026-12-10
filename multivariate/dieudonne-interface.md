@@ -1,0 +1,3 @@
+# Dieudonné interface
+
+Over a perfect field of characteristic \(p\), use the contravariant Dieudonné convention with Witt Frobenius \(\sigma\). The module has a \(\sigma\)-linear \(F\) and \(\sigma^{-1}\)-linear \(V\), with \(FV=VF=p\). The height of a \(p\)-divisible group is the Witt rank. In the usual contravariant normalization the étale part has slope zero and the multiplicative part slope one. The finite arithmetic computations must supply the actual matrices and the semilinearity. For example \((A\sigma)^r=A\sigma(A)\cdots\sigma^{r-1}(A)\sigma^r\). Arithmetic digit rotations alone supply no map to these data. [Demazure, Lectures on p-Divisible Groups](https://doi.org/10.1007/BFb0060741)

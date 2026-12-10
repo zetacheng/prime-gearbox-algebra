@@ -28,6 +28,7 @@ PGA is an independent mathematics programme. Its historical RH treatment, includ
 | PGA-014 | [Noncommutative Quotient Dynamics, Arithmetic Compression and Information Preservation](explorations/pga-014-assessment.md). Owner-authorized independent direction with local quaternion quotient and observation separation theorems. |
 | PGA-015 | [Selmer Reconstruction, Local-to-Global Arithmetic and Global Obstruction Theory](explorations/pga-015-assessment.md). Owner-authorized work on exact observation fibers, split descent and certified obstruction detection. |
 | PGA-016 | [Formal Groups, Iwasawa Theory, p-adic Arithmetic and Infinite-Level Reconstruction](explorations/pga-016-assessment.md). Owner-authorized work on compatible observations, two-axis finite growth and bounded measures. |
+| PGA-017 | [Higher-Dimensional Arithmetic Structures, Abelian Varieties and Multivariate Gearbox Systems](explorations/pga-017-assessment.md). Owner-authorized stacked round on anisotropic growth, sharp mixed moment windows and polarized endomorphism observations. |
 
 PGA-009–011 were approved by the project owner on 2026-12-08. Preserve PGA-007 and PGA-008; PGA-009 is the direct elliptic follow-up to PGA-006. Require exact proofs, literature comparison, reproducible experiments, Lean where feasible and independent review. No full valuation spectrum, noncommutative speedup or BSD breakthrough is assumed.
 

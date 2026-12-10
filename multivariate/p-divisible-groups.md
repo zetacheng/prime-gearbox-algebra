@@ -1,0 +1,5 @@
+# Formal torsion and p-divisible groups
+
+A \(p\)-divisible group of height \(h\) has finite locally free layers of rank \(p^{nh}\), with the exact multiplication structure at successive levels. Its dimension is the tangent dimension of the connected formal part in the standard suitable base setting. For an abelian variety of dimension \(g\) in characteristic \(p\), its full \(p\)-divisible group has height \(2g\), including any étale part. For an ordinary elliptic product the connected heights add one per factor, while a supersingular elliptic factor contributes two to the connected height. Formal multiplication describes the connected formal part under the usual connected formal group equivalence. It does not recover missing étale torsion.
+
+Ranks multiply for products and heights add. Torsion rank as a group scheme differs from geometric point count in characteristic \(p\). Characteristic-zero torsion computations require an appropriate field extension even when finite flat ranks are known. [Tate, p-Divisible Groups](https://doi.org/10.1007/978-3-642-87942-5_12)

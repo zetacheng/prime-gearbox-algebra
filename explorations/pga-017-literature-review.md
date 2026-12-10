@@ -1,0 +1,15 @@
+# PGA-017 literature and priority
+
+| Source | Scope and use in this round |
+| --- | --- |
+| [Clark–Schauz, Functional Degrees and Arithmetic Applications I](https://arxiv.org/abs/2201.02763), §§4.3–4.5 | Exact augmentation ideal index for the finite abelian \(p\)-group over \(\mathbf Z/p^k\). The total-degree threshold is its consequence. The content/support proof gives a direct comparison. |
+| [Mahler, An Interpolation Series, 1958](https://ems.press/books/dms/252/4989) | Uniform binomial basis on one variable. Iteration gives the basis used here. Group-ring Fourier evaluation is classical and uses denominators for inversion. |
+| [Cuoco–Monsky, Class numbers in \((\mathbf Z_p)^d\)-extensions](https://doi.org/10.1007/BF01450674) | Diagonal growth and module methods in arithmetic towers. The round instead evaluates elementary modules with separately specified coefficient and directional levels. |
+| [Tate, p-Divisible Groups](https://doi.org/10.1007/978-3-642-87942-5_12); [Demazure, Lectures](https://doi.org/10.1007/BFb0060741) | Group schemes, connected formal groups, classification, isocrystals and slopes. This round invokes the structure theory and supplies a mixed torus model. |
+| [Hazewinkel, Formal Groups and Applications](https://www.sciencedirect.com/book/9780123351502/formal-groups-and-applications) | Characteristic-zero formal logarithms and integral/height questions. The initial-form composition argument here is an associated-graded calculation for an explicit DVR weight filtration. |
+| [Milne, Abelian Varieties](https://www.jmilne.org/math/CourseNotes/AV.pdf), §14 | Rosati positivity and trace form. Used with full prime-to-characteristic torsion and a known embedded lattice. |
+| [Howe–Leprévost–Poonen, split Jacobians](https://arxiv.org/abs/math/9809210) | Classical constructions with elliptic factors. The specific equations and collision bound in this round are checked directly. |
+| [Kalman, Mathematical Description of Linear Dynamical Systems](https://doi.org/10.1137/0301010) | Classical all-future observability and minimal realization. The module argument uses finite generation of the dual span when its targets are finitely generated. |
+| [Stanley, Enumerative Combinatorics](https://math.mit.edu/~rstan/ec/), Vol. 1 | Partial sums and elementary counting. The sparse count is a positive-composition identity once the p-content has been established. |
+
+[K] includes CRT, toric binomial fibers, weighted initial-form arithmetic, augmentation nilpotence, rank and length identities, standard observability kernels, group-ring and Smith reduction, and Rosati positivity. The explicit all-indices moment survival formula, associated sparse minimal measurement count and directional reconstruction consequences are a synthesis worth reviewing against functional-degree, finite-difference and multivariate moment literature [N?]. The sharp polarized genus-two example is a restricted derived case [V]. Novelty of either proof or formulation requires an independent priority search. No new general Hilbert–Samuel, Cuoco–Monsky or arithmetic control theorem is claimed.
