@@ -1,0 +1,7 @@
+# p-adic BSD, heights and exceptional zeros
+
+A p-adic BSD formula uses an analytic p-adic leading coefficient matched to a chosen p-adic regulator, canonical periods, local Euler and Tamagawa factors, torsion and p-primary Sha data. In the split multiplicative case Greenberg–Stevens' exceptional-zero theorem relates the first p-adic derivative to an L-invariant from the Tate parameter and a complex value with its proper normalization. In other reduction types the relevant leading-term conjecture and theorem have different hypotheses. Formal log isometries alone neither compute regulators nor identify analytic leading coefficients.
+
+The local theorem here gives exact deep norm images and distance scaling. These can certify a local calculation in the specified models. They have not been used to verify an arithmetic control map, the p-adic regulator of a global Mordell–Weil basis, Tamagawa comparisons or p-adic BSD. The verified finite 2-primary information about E₁₇ and E₃₃₇ is arithmetic input only. Complex zeta functions, p-adic zeta functions and elliptic L-functions remain distinct, and no implication to the original RH programme is derived.
+
+A future PGA-017, if authorized, may examine several-variable Iwasawa ideals, higher-dimensional formal group valuations, trace lattices and information bounds with multiple generators. One-variable preparation and slope arguments would need separately stated replacements.

@@ -94,3 +94,7 @@ PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion ord
 ## Selmer reconstruction
 
 [PGA-015](explorations/pga-015-assessment.md) records exact Selmer-label reconstruction from selected local bits, the contrast between two first Cassels pairings, and height-bounded rational reconstruction. [Descent certificates](local-global/selmer/descent-matrices.md) · [Global obstructions](local-global/selmer/cassels-tate-pairing.md)
+
+## Compatible Iwasawa observations
+
+[PGA-016](explorations/pga-016-assessment.md) proves finite-to-infinite observation criteria, a controlled size law for minimal observation modules and sharp moment windows for bounded cyclotomic measures. [Information growth](iwasawa/information-growth.md) · [Measure thresholds](iwasawa/amice-transform.md) · [Benchmarks](iwasawa/benchmark-results.md)

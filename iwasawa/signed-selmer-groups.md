@@ -1,0 +1,5 @@
+# Signed supersingular setting
+
+In Kobayashi's setting E/Q, p odd and good supersingular a_p=0, one imposes alternating even/odd trace conditions on local points in the cyclotomic tower. At a finite layer, require the trace down to the next field above a level of the selected parity to lie in the lower formal-point group. These plus/minus local conditions yield signed Selmer groups whose duals admit torsion and control statements in their specified scope. Pollack's plus/minus logarithms similarly separate bounded power series from nonbounded analytic interpolants. The sign conventions depend on which characters or trace levels have given parity, so identify the convention before comparing characteristic ideals.
+
+Formal coefficient valuations or trace estimates from this round do not establish the signed local generators, control, or a characteristic-ideal identity. Supersingular a_p≠0 requires other signed formulations, and p=2 is outside the named odd-prime theorem. The inherited E₁₇ and E₃₃₇ 2-descent phenomena say nothing by themselves about odd-prime signed theory.

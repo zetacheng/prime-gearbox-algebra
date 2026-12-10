@@ -1,0 +1,7 @@
+{"case": "binomial_rows", "p": 2, "n": 4, "outputs": 16, "valuation_formula_ms_peak": [0.0034, 168], "exact_binomial_ms_peak": [0.0054, 232]}
+{"case": "binomial_rows", "p": 3, "n": 5, "outputs": 243, "valuation_formula_ms_peak": [0.0238, 2184], "exact_binomial_ms_peak": [0.3688, 2248]}
+{"case": "binomial_rows", "p": 2, "n": 10, "outputs": 1024, "valuation_formula_ms_peak": [0.1206, 8904], "exact_binomial_ms_peak": [18.256, 9148]}
+{"case": "distinguished_length", "p": 3, "n": 3, "k": 2, "degree": 4, "certificate_ms_peak": [0.0026, 488], "matrix_ms_peak": [0.0967, 520], "log_p_cardinality": 8}
+{"case": "distinguished_length", "p": 3, "n": 8, "k": 4, "degree": 15, "certificate_ms_peak": [0.0017, 576], "matrix_ms_peak": [0.8293, 4264], "log_p_cardinality": 60}
+{"case": "distinguished_length", "p": 2, "n": 24, "k": 14, "degree": 28, "certificate_ms_peak": [0.0024, 680], "matrix_ms_peak": [3.3053, 14408], "log_p_cardinality": 392}
+{"case": "rank_one_negative_control", "p": 3, "n": 3, "k": 4, "integer_modular_ms_peak": [0.0015, 32], "dense_ms_peak": [0.0098, 1392]}

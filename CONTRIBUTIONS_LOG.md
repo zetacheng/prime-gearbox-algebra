@@ -89,3 +89,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Prior project and review contributions remain credited. Independent review of PGA-015 is pending.
 - **Claude:** Prior project and review contributions remain credited. Independent review of PGA-015 is pending.
 - **Codex:** Developed the finite observation theorem and exact Cassels and Tunnell comparisons, wrote the arithmetic and Lean proofs, and implemented the exact tests and benchmark.
+
+## PGA-016 — Formal Groups, Iwasawa Theory, p-adic Arithmetic and Infinite-Level Reconstruction
+
+- **Cheng Zeta:** Authorized the round and set the priorities of arithmetic towers, higher obstructions and measurable information growth.
+- **ChatGPT:** Historical contributions remain credited. PGA-016 independent review is pending.
+- **Claude:** Historical contributions remain credited. PGA-016 independent review is pending.
+- **Codex:** Developed the finite comparison, growth and measure thresholds, local norm analysis, exact tests, Lean components and benchmarks.

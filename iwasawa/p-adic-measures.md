@@ -1,0 +1,5 @@
+# Bounded measures and finite quotient data
+
+A Z_p-valued bounded measure on Z_p is a continuous Z_p-linear functional on continuous Z_p-valued functions, with the supremum topology. It is equivalently a compatible sequence of coset masses on Z/p^n, where a coarse mass is the sum of its fine masses. For each test function the step-function approximations converge uniformly, and boundedness makes the limits of integrals well-defined. The pairing is bilinear and takes integral values on integral functions. A more general distribution on a finer topology need not satisfy this boundedness or yield a Z_p[[T]] coefficient sequence.
+
+Mahler's basis binomial(x,j) gives the expansion of each continuous function with coefficients tending to zero. Therefore moments determine the measure; any integral moment sequence gives a bounded functional by the convergent sum against Mahler coefficients. Finite coset masses modulo p^k are exactly the dual coordinates of locally constant tests at that resolution. The finite ring on masses is the group ring, with convolution and Dirac mass at zero as its identity.
