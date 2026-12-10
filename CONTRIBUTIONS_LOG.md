@@ -75,3 +75,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Historical mathematical and independent review attributions are preserved. PGA-013 independent review is pending.
 - **Claude:** Historical source proofs, exact controls and independent review attributions are preserved. PGA-013 independent review is pending.
 - **Codex:** Developed the projective identities, exponent-lifting and minimum-height analysis, radical-growth and squarefree-neighbor arguments, Lean certificates, exact search and benchmarks.
+
+## PGA-014 — Noncommutative Quotient Dynamics
+
+- **Cheng Zeta:** Authorized the round and framed information preservation, local quaternion dynamics and compression.
+- **ChatGPT:** Historical mathematical and independent review attributions remain recorded. Independent PGA-014 review is pending.
+- **Claude:** Historical source proofs and reviews remain recorded. Independent PGA-014 review is pending.
+- **Codex:** Developed the structured quotient count dichotomy, orbit-lift and commutator proofs, geometric replay, exact computation, Lean formalization and benchmarks.

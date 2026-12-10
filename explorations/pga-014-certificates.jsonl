@@ -1,0 +1,38 @@
+{"center": 4, "commuting_pairs": null, "p": 2, "r": 1, "size": 4, "test": "structure"}
+{"center": 2, "commuting_pairs": 112, "p": 2, "r": 2, "size": 16, "test": "structure"}
+{"center": 8, "commuting_pairs": null, "p": 2, "r": 3, "size": 64, "test": "structure"}
+{"center": 9, "commuting_pairs": null, "p": 3, "r": 1, "size": 9, "test": "structure"}
+{"center": 3, "commuting_pairs": 1377, "p": 3, "r": 2, "size": 81, "test": "structure"}
+{"center": 27, "commuting_pairs": null, "p": 3, "r": 3, "size": 729, "test": "structure"}
+{"center": 9, "commuting_pairs": null, "p": 3, "r": 4, "size": 6561, "test": "structure"}
+{"center": 5, "commuting_pairs": null, "p": 5, "r": 2, "size": 625, "test": "structure"}
+{"center": 125, "commuting_pairs": null, "p": 5, "r": 3, "size": 15625, "test": "structure"}
+{"center": 7, "commuting_pairs": null, "p": 7, "r": 2, "size": 2401, "test": "structure"}
+{"center": 11, "commuting_pairs": null, "p": 11, "r": 2, "size": 14641, "test": "structure"}
+{"conjugation": 1, "multiple_actions": 1, "p": 2, "r": 1, "rounds": 0, "test": "observations", "unit_period": 1}
+{"conjugation": 8, "multiple_actions": 16, "p": 2, "r": 2, "rounds": 1, "test": "observations", "unit_period": 2}
+{"conjugation": 8, "multiple_actions": 16, "p": 2, "r": 3, "rounds": 1, "test": "observations", "unit_period": 4}
+{"conjugation": 27, "multiple_actions": 81, "p": 3, "r": 2, "rounds": 1, "test": "observations", "unit_period": 3}
+{"conjugation": 27, "multiple_actions": 81, "p": 3, "r": 3, "rounds": 1, "test": "observations", "unit_period": 3}
+{"conjugation": 729, "multiple_actions": 6561, "p": 3, "r": 4, "rounds": 1, "test": "observations", "unit_period": 3}
+{"conjugation": 125, "multiple_actions": 625, "p": 5, "r": 2, "rounds": 1, "test": "observations", "unit_period": 5}
+{"commutator_families": 36, "exceptional_p2_and_p3": true, "random_products": 120, "test": "arithmetic"}
+{"conjugate_fixed": [1, 9], "nilpotent_tail": 2, "r": 1, "test": "orbit_lifting"}
+{"conjugate_fixed": [9, 9], "nilpotent_tail": 3, "r": 2, "test": "orbit_lifting"}
+{"conjugate_fixed": [1, 9], "nilpotent_tail": 4, "r": 3, "test": "orbit_lifting"}
+{"cycle_length": 3, "fiber_cycles": 3, "p": 3, "quotient_depth": 2, "test": "translation_return"}
+{"global_distinct": 2, "length": 1, "quotient_distinct": 2, "raw": 2, "test": "words"}
+{"global_distinct": 4, "length": 2, "quotient_distinct": 4, "raw": 4, "test": "words"}
+{"global_distinct": 6, "length": 3, "quotient_distinct": 6, "raw": 8, "test": "words"}
+{"global_distinct": 8, "length": 4, "quotient_distinct": 6, "raw": 16, "test": "words"}
+{"global_distinct": 10, "length": 5, "quotient_distinct": 6, "raw": 32, "test": "words"}
+{"global_distinct": 12, "length": 6, "quotient_distinct": 6, "raw": 64, "test": "words"}
+{"global_distinct": 14, "length": 7, "quotient_distinct": 6, "raw": 128, "test": "words"}
+{"global_distinct": 16, "length": 8, "quotient_distinct": 6, "raw": 256, "test": "words"}
+{"dense_entries": 6561, "nonzero": 10, "states": 81, "test": "tensor_count", "words": 16}
+{"bounded_states": 13, "cubic": false, "depth": 2, "empty_coset": true, "p": 3, "test": "geometric", "unique_norm_one": [0, 1, 0, 0]}
+{"cubic": false, "p": 3, "r": 1, "test": "collision_threshold", "threshold": 1, "witness": [[-1, 0, 1, 0], [1, 0, 0, 0]]}
+{"bounded_states": 5, "cubic": false, "depth": 2, "empty_coset": true, "p": 7, "test": "geometric", "unique_norm_one": [0, 1, 0, 0]}
+{"bounded_states": 7, "cubic": true, "depth": 2, "empty_coset": true, "p": 5, "test": "geometric", "unique_norm_one": [0, 1, 0, 0]}
+{"cubic": true, "p": 5, "r": 1, "test": "collision_threshold", "threshold": 2, "witness": [[0, 0, 0, -1], [2, 1, -1, 2]]}
+{"bounded_states": 7, "cubic": true, "depth": 2, "empty_coset": true, "p": 11, "test": "geometric", "unique_norm_one": [0, 1, 0, 0]}

@@ -86,3 +86,7 @@ PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion ord
 ## Global arithmetic interference
 
 [PGA-013](explorations/pga-013-assessment.md) gives exact local-to-global interference identities, sharp exponent return costs, forced prime support in return families and a restricted ABC-type inequality. [Definitions](global-arithmetic/definitions.md) · [Minimum height](global-arithmetic/minimum-height-cost.md) · [Benchmark](global-arithmetic/benchmark-results.md)
+
+## Noncommutative quotient dynamics
+
+[PGA-014](explorations/pga-014-assessment.md) proves optimal finite quaternion observation quotients for specified action families, with exact local structure, orbit lifts, bounded-height separation and order-preserving contraction. [Definitions](noncommutative/quotient-dynamics/definitions.md) · [Compression theorem](noncommutative/quotient-dynamics/arithmetic-compression.md) · [Benchmarks](noncommutative/quotient-dynamics/benchmark-results.md)

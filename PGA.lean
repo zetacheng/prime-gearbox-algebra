@@ -14,3 +14,4 @@ import PGA.Ordered
 import PGA.LocalGlobal
 import PGA.Reconstruction
 import PGA.GlobalInterference
+import PGA.QuotientDynamics

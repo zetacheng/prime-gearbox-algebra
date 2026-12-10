@@ -25,9 +25,12 @@ PGA is an independent mathematics programme. Its historical RH treatment, includ
 | PGA-011 | [Local-to-Global Arithmetic](https://github.com/zetacheng/prime-gearbox-algebra/issues/13). Formal groups, local heights, Selmer groups, p-adic L-functions and BSD-related interfaces. [PGA-011 assessment](explorations/pga-011-assessment.md) |
 | PGA-012 | [Effective Endomorphism Reconstruction](explorations/pga-012-assessment.md). Owner-authorized known-order inverse problem, sparse observation and exact collision thresholds. |
 | PGA-013 | [Global Height, Arithmetic Interference and the ABC Interface](explorations/pga-013-assessment.md). Owner-authorized second-stage direction. Exact return costs, radical constraints and restricted arithmetic families. |
+| PGA-014 | [Noncommutative Quotient Dynamics, Arithmetic Compression and Information Preservation](explorations/pga-014-assessment.md). Owner-authorized independent direction with local quaternion quotient and observation separation theorems. |
 
 PGA-009–011 were approved by the project owner on 2026-12-08. Preserve PGA-007 and PGA-008; PGA-009 is the direct elliptic follow-up to PGA-006. Require exact proofs, literature comparison, reproducible experiments, Lean where feasible and independent review. No full valuation spectrum, noncommutative speedup or BSD breakthrough is assumed.
 
 PGA-007 and PGA-008 were approved by the project owner on 2026-12-08. Their numbering is provisional and does not change the priorities of PGA-004–006. Require exact experiments, proof, literature comparison, Lean where feasible and independent review. Neither improved factoring complexity nor infinitude of amicable pairs is an assumed result.
 
 Application areas include elliptic curves, formal groups, cryptography and RH. The proof and review gates for each application are independent.
+
+[PGA-019](https://github.com/zetacheng/prime-gearbox-algebra/pull/21) remains a separate tensor-contraction direction and is not a dependency of PGA-014.
