@@ -1,0 +1,7 @@
+# Fibers, exactness and realizability
+
+**Theorem I [K,V].** For observation homomorphisms O_v on an abelian group X, the joint fiber is either empty or x+⋂_v ker O_v. It exists iff the tuple is in the joint image. Equivalently the obstruction to existence for any tuple in the ambient product is its class in the cokernel. With a height or other nonlinear restriction take the intersection of this coset with the feasible domain; a coset description alone does not count it. For arbitrary maps one has the inverse fibers of PGA-007 without the coset claim.
+
+Examples distinguish the quantifiers. The residues 1 mod 3 and 2 mod 5 have the integral solution 7 and infinitely many others 7+15Z. Under 0≤n≤14 the same data give exactly 7. Exact values 0 in Q₂ and 1 in Q₃ are replaced by congruences at any finite precision via CRT, but the pair of exact values cannot come from one rational number by injectivity of either embedding. Thus existence of arbitrary approximations differs from exact localization. This example concerns exact prescriptions and does not violate weak approximation. The Reichardt–Lind curve is instead a Hasse failure for existence on the curve itself.
+
+For linear maps over a finite field the joint image, affine kernel, count and unique candidate are decided by elimination. The arithmetic cost of constructing those maps can exceed the finite linear work. Cohomology exact sequences identify meaningful obstructions more precisely than the unrestricted product cokernel. [Selmer exact sequence](selmer-exact-sequence.md)

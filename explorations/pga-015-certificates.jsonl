@@ -1,0 +1,15 @@
+{"basis": [], "case": "monsky", "kernel_count": 1, "n": 1, "rank_lower": 0, "rank_upper": 0, "rational_torsion_order": 4, "rows": [], "selected_bits": []}
+{"basis": [3], "case": "monsky", "kernel_count": 2, "n": 5, "rank_lower": 1, "rank_upper": 1, "rational_torsion_order": 4, "rows": [3, 3], "selected_bits": [0]}
+{"basis": [3], "case": "monsky", "kernel_count": 2, "n": 6, "rank_lower": 1, "rank_upper": 1, "rational_torsion_order": 4, "rows": [3, 3], "selected_bits": [0]}
+{"basis": [2], "case": "monsky", "kernel_count": 2, "n": 7, "rank_lower": 1, "rank_upper": 1, "rational_torsion_order": 4, "rows": [1, 0], "selected_bits": [1]}
+{"basis": [3], "case": "monsky", "kernel_count": 2, "n": 13, "rank_lower": 1, "rank_upper": 1, "rational_torsion_order": 4, "rows": [3, 3], "selected_bits": [0]}
+{"basis": [1, 2], "case": "monsky", "kernel_count": 4, "n": 17, "rank_lower": 0, "rank_upper": 2, "rational_torsion_order": 4, "rows": [0, 0], "selected_bits": [0, 1]}
+{"basis": [1, 2], "case": "monsky", "kernel_count": 4, "n": 34, "rank_lower": 2, "rank_upper": 2, "rational_torsion_order": 4, "rows": [0, 0], "selected_bits": [0, 1]}
+{"basis": [9, 6], "case": "monsky", "kernel_count": 4, "n": 65, "rank_lower": 0, "rank_upper": 2, "rational_torsion_order": 4, "rows": [6, 9, 9, 6], "selected_bits": [0, 1]}
+{"basis": [1, 2], "case": "monsky", "kernel_count": 4, "n": 113, "rank_lower": 0, "rank_upper": 2, "rational_torsion_order": 4, "rows": [0, 0], "selected_bits": [0, 1]}
+{"basis": [1, 2], "case": "monsky", "kernel_count": 4, "n": 337, "rank_lower": 0, "rank_upper": 2, "rational_torsion_order": 4, "rows": [0, 0], "selected_bits": [0, 1]}
+{"case": "cassels", "dyadic_odd_part_mod4": 3, "dyadic_roots_mod64": [15, 7], "gram": [[0, 1], [1, 0]], "n": 17, "tunnell": [4, 16]}
+{"case": "cassels", "dyadic_odd_part_mod4": 1, "dyadic_roots_mod64": [17, 7], "gram": [[0, 0], [0, 0]], "n": 337, "tunnell": [24, 32]}
+{"case": "reichardt_lind", "dyadic_square": -7, "p17_y": 3, "sqrt2": 6, "sqrt2_nonsquare": true}
+{"case": "stable_observations", "independent_enumerations": 32, "rank_chain": [1, 2, 3, 4, 5, 6]}
+{"case": "bounded_reconstruction", "collision_mod2": [-1, 1], "negative_height_search": true, "residues": 286}

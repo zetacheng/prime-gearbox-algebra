@@ -90,3 +90,7 @@ PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion ord
 ## Noncommutative quotient dynamics
 
 [PGA-014](explorations/pga-014-assessment.md) proves optimal finite quaternion observation quotients for specified action families, with exact local structure, orbit lifts, bounded-height separation and order-preserving contraction. [Definitions](noncommutative/quotient-dynamics/definitions.md) · [Compression theorem](noncommutative/quotient-dynamics/arithmetic-compression.md) · [Benchmarks](noncommutative/quotient-dynamics/benchmark-results.md)
+
+## Selmer reconstruction
+
+[PGA-015](explorations/pga-015-assessment.md) records exact Selmer-label reconstruction from selected local bits, the contrast between two first Cassels pairings, and height-bounded rational reconstruction. [Descent certificates](local-global/selmer/descent-matrices.md) · [Global obstructions](local-global/selmer/cassels-tate-pairing.md)

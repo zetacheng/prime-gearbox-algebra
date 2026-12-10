@@ -1,0 +1,5 @@
+# Global domains and arithmetic observations
+
+Fix a number field K, an elliptic curve E/K, an integer m≥2, and completions K_v. Four different global objects are used: a rational point, its class in E(K)/mE(K), a class in H¹(K,E[m]), and the image torsor in H¹(K,E). Localization of cohomology and quotient local Kummer maps are group homomorphisms. A coordinate residue of a point is a set map on the specified integral or affine domain. A pointwise height bound is a predicate, not a homomorphism. Selmer locality requires membership in a local image for every place; giving a tuple of particular local classes is a different reconstruction problem.
+
+The joint observation can be restricted to finitely many places or taken over all places. An adelic point imposes the usual integral behavior almost everywhere for a chosen model. Cohomological local triviality is the diagonal restriction of an already specified global class, not an unrestricted local prescription. Distinguish an exact completion value from any finite precision specification. [Fibers](reconstruction-fibers.md) · [Kummer](kummer-sequence.md)

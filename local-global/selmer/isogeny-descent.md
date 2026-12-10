@@ -1,0 +1,7 @@
+# Isogeny descent
+
+For a rational separable isogeny φ:E→E′ over a number field, replace E[m] by E[φ] and the target by E′ in the module sequence. The global connecting homomorphism has source E′(K)/φE(K). The local images define Sel^φ, and exactly the same diagram gives the obstruction Sha(E/K)[φ]=ker(Sha(E/K)→Sha(E′/K)). The dual isogeny has the reverse orientation and the two compositions are multiplication by the degree on their respective curves.
+
+For E_n:y²=x³−n²x and E′_n:y²=x³+4n²x, use the degree-two pair with kernel at (0,0) on each model. For a rational point use the x-coordinate squareclass on the target, calibrated at (0,0) by the coefficient of x and at infinity by 1. The associated homogeneous quartic for y²=x³+a x²+b x and squareclass u is w²=u s⁴+a s²t²+(b/u)t⁴. This follows by substituting x=u(s/t)². It is meaningful over a completion only with the correct squareclass and compatible denominators.
+
+The point-image sizes on the two targets multiply to |E_n(Q)/2E_n(Q)| in these split examples, because the map E_n[2](Q)→E′_n[dual](Q) is surjective. This does not identify the product of two isogeny **Selmer** sizes with the full 2-Selmer size without the appropriate lifting and obstruction comparison. The inherited [complete isogeny calculation for n=1,5](../../applications/elliptic-curves/exact-descent.md) agrees with the two full-descent rank certificates here. General isogeny descent is not modeled as a linear endomorphism of one fixed Selmer space.

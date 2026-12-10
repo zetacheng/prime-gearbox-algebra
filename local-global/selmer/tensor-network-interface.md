@@ -1,0 +1,5 @@
+# Optional finite tensor interface
+
+A finite nonlinear constraint system can be encoded as a sum of products of local indicator tensors after supplying the state alphabets, factors and compatibility equations. A linear F₂ selector can also be so encoded, but elimination already decides its affine fiber and count using polynomial field operations. For a single high-arity row constraint an explicit dense tensor can require exponentially more entries than the bit-packed row. Splitting it into a parity chain preserves the output while still doing regular linear arithmetic.
+
+No fast external contraction theorem is invoked and no result in PGA-019 is a dependency. The implemented sparse syndrome chain contracts one uniformly generated shift transfer per column, with initial and final syndrome zero. It computes the exact same count as elimination. The tested dynamic state count reaches 2^rank; this can be exponentially larger than the packed matrix. The exhaustive routine is a separate control. A future genuinely nonlinear case would need a separate size, precision and entry-evaluation comparison.

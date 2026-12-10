@@ -82,3 +82,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Historical mathematical and independent review attributions remain recorded. Independent PGA-014 review is pending.
 - **Claude:** Historical source proofs and reviews remain recorded. Independent PGA-014 review is pending.
 - **Codex:** Developed the structured quotient count dichotomy, orbit-lift and commutator proofs, geometric replay, exact computation, Lean formalization and benchmarks.
+
+## PGA-015 — Selmer Reconstruction
+
+- **Cheng Zeta:** Authorized this round and framed the local-to-global reconstruction and arithmetic obstruction priorities.
+- **ChatGPT:** Prior project and review contributions remain credited. Independent review of PGA-015 is pending.
+- **Claude:** Prior project and review contributions remain credited. Independent review of PGA-015 is pending.
+- **Codex:** Developed the finite observation theorem and exact Cassels and Tunnell comparisons, wrote the arithmetic and Lean proofs, and implemented the exact tests and benchmark.
