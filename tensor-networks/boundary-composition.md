@@ -1,0 +1,7 @@
+# Boundary composition
+
+For disjoint scopes the product of two tensors is their tensor product. Gluing matched boundary ports means identifying their indices and then summing exactly those declared internal. Marginalization sums selected boundaries, projection fixes specified boundary indices, and an observation O can be retained by multiplying by the indicator of O(x)=y on an extra port y. Finite distributivity gives associativity of successive gluing for compatible domains. A diagonal factor restricts to equality without a summation if the common index is still retained.
+
+Two networks are equivalent relative to the declared boundary when their whole boundary tensors agree. An internal permutation of labels or decomposition of a factor into a contracted product preserves that tensor. In a ring, insertion of G and G⁻¹ on an internal interface of equal rank preserves it by matrix multiplication. Equality of the fully summed scalar is weaker, as boundary tensors (1,0) and (0,1) both sum to one.
+
+For finite states any specified function S is represented by the kernel 1[y=S(x)]. Gluing gives exact composition of functions. More generally a linear map between finite free modules uses its matrix, with composition represented by gluing. Thus the PGA product (Q,S)(R,T)=(Q+S(R),S∘T) has a network representation on a finite carrier closed under the displayed operations. Infinite formal substitution requires a separately justified finite truncation and closure.

@@ -30,7 +30,11 @@ jobs:
           lean --version
           lake build
           python3 scripts/verify_lean.py > "$RUNNER_TEMP/pga-lean-audit.txt"
-          diff -u explorations/pga-consolidation-lean-audit.txt "$RUNNER_TEMP/pga-lean-audit.txt"
+          diff -u explorations/pga-final-integration-lean-audit.txt "$RUNNER_TEMP/pga-lean-audit.txt"
+          python3 scripts/verify_integrated_audit.py "$RUNNER_TEMP/pga-lean-audit.txt" "$RUNNER_TEMP" \
+            explorations/pga-consolidation-lean-audit.txt explorations/pga-019-lean-audit.txt
+          diff -u explorations/pga-consolidation-lean-audit.txt "$RUNNER_TEMP/pga-consolidation-lean-audit.txt"
+          diff -u explorations/pga-019-lean-audit.txt "$RUNNER_TEMP/pga-019-lean-audit.txt"
       - name: Reproduce exact checks
         run: |
           python3 scripts/pga_001_exact.py > "$RUNNER_TEMP/pga-exact.txt"
@@ -77,3 +81,5 @@ jobs:
           diff -u explorations/pga-017-certificates.jsonl "$RUNNER_TEMP/pga-017-certificates.jsonl"
           python3 scripts/pga_018_verify.py > "$RUNNER_TEMP/pga-018-certificates.jsonl"
           diff -u explorations/pga-018-certificates.jsonl "$RUNNER_TEMP/pga-018-certificates.jsonl"
+          python3 scripts/pga_019_exact.py > "$RUNNER_TEMP/pga-019-certificates.jsonl"
+          diff -u explorations/pga-019-certificates.jsonl "$RUNNER_TEMP/pga-019-certificates.jsonl"

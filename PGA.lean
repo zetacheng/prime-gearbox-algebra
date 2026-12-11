@@ -19,3 +19,4 @@ import PGA.SelmerObservations
 import PGA.IwasawaTowers
 import PGA.Multivariate
 import PGA.InterferenceComputing
+import PGA.TensorNetworks

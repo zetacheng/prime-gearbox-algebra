@@ -1,6 +1,6 @@
 # Independent review correction ledger
 
-The ordinary PR comment and inline-thread queries returned zero findings. The five issue comment streams (#5, #6, #11, #12, #13) also returned zero comments. The 22 submitted review records are all `COMMENTED`. A reviewer disposition in a comment is evidence at its reviewed SHA and confers no GitHub approval or merge authorization. The filing account and the attribution in the body are separate. The ChatGPT audit remains in progress.
+The ordinary PR comment and inline-thread queries returned zero findings. The five issue comment streams (#5, #6, #11, #12, #13) also returned zero comments. The 22 first-round reviews and five second-round reviews are all `COMMENTED`. A reviewer disposition in a comment is evidence at its reviewed SHA and confers no GitHub approval or merge authorization. The filing account and the attribution in the body are separate. The independent evidence here is the 27 GitHub review records by Claude. The new integrated head awaits independent review.
 
 | PR / review source | Exact reviewed head | Reviewer disposition | Severity | Correction or preservation requirement | Downstream |
 | --- | --- | --- | --- | --- | --- |
@@ -27,4 +27,26 @@ The ordinary PR comment and inline-thread queries returned zero findings. The fi
 | [#26](https://github.com/zetacheng/prime-gearbox-algebra/pull/26) | `44394675fd48adaf047b5b4bbddf056a2012668e` | CONDITIONAL PASS | Major, priority open | Keep finite-difference/group-ring support priority unresolved before publication; no novelty claim | 018 |
 | [#27](https://github.com/zetacheng/prime-gearbox-algebra/pull/27) | `d02dfe08f109c764d79db9ea1cbfd6a204edf9b6` | CONDITIONAL PASS | Major, literature; Minor, formalization | Classify established denominator and cyclotomic ingredients [K]; distinguish precise finite tests without novelty assertion; label integer Hadamard identity | Publication, optional 019 integration |
 
-The PGA-019 critical finding is tracked against the separate #21 correction branch. PGA-010 and PGA-017 retain open priority gates. The PGA-004 ternary priority gate also remains open. These gates govern publication claims, and the underlying written or computed evidence retains its own status. Corrections require independent re-review.
+## Second-round resolutions
+
+| PR | Exact reviewed head | Comment disposition and verification |
+| --- | --- | --- |
+| [#20](https://github.com/zetacheng/prime-gearbox-algebra/pull/20) | ac981c62d5702371c5b3dd1831544e1e078c46db | CONDITIONAL PASS at its own head. Independent quaternion and order reconstruction and two threshold methods confirm all eight collision thresholds, both strict improvements and the non-rational Legendre witness. The exact replay includes five geometric parameter sets, 33 rows and 60 affine oracles. The L3 labelling requirement is resolved downstream by #29. Computed thresholds remain finite certificates. |
+| [#21](https://github.com/zetacheng/prime-gearbox-algebra/pull/21) | e3ecdb3a7eb6714a5e8ab054c2f928dad02c4242 | CHANGES REQUESTED remains the original head disposition. The correction is reviewed as PASS at #28. Five shared integration conflicts were reproduced; the external complexity claim retains its conditional scope. |
+| [#27](https://github.com/zetacheng/prime-gearbox-algebra/pull/27) | d02dfe08f109c764d79db9ea1cbfd6a204edf9b6 | CONDITIONAL PASS remains the original head disposition. The Lean and literature corrections are reviewed as PASS at #29. |
+| [#28](https://github.com/zetacheng/prime-gearbox-algebra/pull/28) | 005fa410a593c12f2179a184252b40cbcec603c9 | Final PASS for the correction. Independent two-profile lift 200/200; Lean audit 198 declarations and 15 isolated tests; exact certificate replay byte-identical; 38/38 independent CI commands. |
+| [#29](https://github.com/zetacheng/prime-gearbox-algebra/pull/29) | 24479ba39ba72b5dbbe5beedd11d0053355476ea | Final PASS for the correction. Independent audit matched byte-for-byte at 260 declarations and 20 isolated tests. The temporary integration rehearsal found 273 declarations and 21 regression files. |
+
+## Cyclotomic precision correction
+
+Claude withdrew the first-round identification of raw lambda-depth with least denominator exponent. For a nonzero numerator a=(√2)^h α, let λ=1−ζ₈ and v=v_λ(a). In the nonnegative Giles–Selinger convention, lde(α)=max(0,h−⌊v/2⌋), since √2 is a unit times λ². At h=2, depths 0 and 1 both give lde=2. The original depth depends on the chosen numerator and retains finer information at fixed h. The reviewer confirmed the formula on 425 exact amplitudes. The classical ingredients retain [K]. The packaged finite zero and probability-one tests retain unresolved exact-formulation priority with no novelty claim.
+
+## Outstanding publication gates
+
+- **PGA-004:** Ternary cancellation and higher-depth Hensel results still require a focused priority check.
+- **PGA-010 and PGA-014:** The exact quaternionic observational counts, affine conjugation lifts and compression dichotomies require comparison with Nerode/Myhill minimization and weighted-automaton behavioral equivalence in the local-order setting.
+- **PGA-012:** Sparse formal coefficient extraction with separately costed acquisition, and the exact joint threshold formulation, still require priority comparison with existing torsion-action and classical lattice methods. Numerical thresholds and their strict-improvement cases are certificates.
+- **PGA-017:** Minimal raw-moment measurement and mixed support need comparison with finite differences and related minimal-moment recovery of multivariate discrete observations. Those models have different input domains.
+- **PGA-018:** Exact phrasing of the finite residue tests has unresolved priority. Classical exact-synthesis ingredients and norm bounds are credited, with the verified implementation and its scope recorded separately. The reviewer recommends treating the packaged tests as folklore-level consequences for publication.
+
+The [Lean register](formalization-coverage.md) retains the validated L0–L4 assignments, and the [integration validation](integration-verification.md) records full-candidate verification. Priority questions govern publication claims independently of correctness and merge authorization.

@@ -110,3 +110,7 @@ PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion ord
 ## Independent review consolidation
 
 The [correction ledger](consolidation/correction-ledger.md) records the exact reviewed heads and open findings. The [theorem inventory](consolidation/theorem-inventory.md) and [Lean coverage register](consolidation/formalization-coverage.md) distinguish full finite-model proofs, formal interfaces, tested arithmetic and written proofs. See the [dependency and conflict plan](consolidation/merge-plan.md) before integration.
+
+## Arithmetic tensor networks
+
+[PGA-019](explorations/pga-019-assessment.md) gives finite weighted PGA contractions, a normalized residue semiring, exact orbit transfer and a conditional interface to a dyadic Boolean-edge theorem. [Definitions](tensor-networks/definitions.md) · [Benchmark](tensor-networks/benchmark-results.md) · [Source and novelty review](explorations/pga-019-literature-review.md)

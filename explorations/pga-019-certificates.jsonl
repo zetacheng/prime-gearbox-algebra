@@ -1,0 +1,7 @@
+{"bounded_instances": 48, "fixed_precision_checks": 432, "group": "collision", "inherited_digit_dp": "agree", "weighted_domain": "Q"}
+{"exact_zero_anchor": [0, 0], "finite_depths": [1, 2, 7, 33], "group": "precision", "ramified_order": 3}
+{"fast_external_solver_executed": false, "group": "cost_polynomials", "instances": 60}
+{"characteristic_dividing_orbit": true, "group": "symmetry", "independent_enumeration": 5490, "random_checks": 36}
+{"carry_bond": 5, "cases": 22, "digit_bundle_bonds": [4, 9], "group": "digits"}
+{"exact_scalar": 50752, "group": "geometry", "primal_widths": [1, 6], "variables": 7}
+{"crt_representative": 7, "group": "applications", "multiplicative_formal_group_4": [0, 4, 6, 4, 1], "partitions_of_four": 5, "split_quaternion_products": [[[-1, 0], [0, 1]], [[1, 0], [0, -1]]]}

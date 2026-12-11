@@ -4,17 +4,19 @@ This is a review and integration plan during the research freeze. Authorization 
 
 The live chain is #1 → #2 → #3 → #4 → #8 → #9 → #10 → #15 → #16 → #17 → #18 → #19 → #20 → #22 → #23 → #24 → #25 → #26 → #27. PGA-019 #21 forks at #20 (the exact PGA-012 head ac981c62d5702371c5b3dd1831544e1e078c46db). The two corrections each follow their respective reviewed heads. #21 is optional for #22–#27.
 
-When both independent audits and owner authorization are available, retain the PR commits while landing each verified base before its dependent head. Before retargeting a nested PR to main, check that the pinned old base is an ancestor of the target and that the resulting diff contains only the intended round. If squash or rebase removes those ancestors, rebuild the dependency stack deliberately, record each old/new SHA and re-run CI and re-review on changed heads. The publication-facing consolidation corrections follow #27. Integrate the reviewed #21 branch and its corrective delta with the completed linear stack only after the five conflict resolutions below have been checked. A possible alternative is an owner-authorized integration PR from both corrected tips, subject to the same resolved-tree validation.
+Preferred landing after review of the exact integration candidate and explicit owner authorization: merge the final integration PR into main with an ancestry-preserving merge or a verified fast-forward of the candidate. Its two ordered integration parents are #29 and #28, so the linear chain through #27 and the separate #21/28 chain already appear in dependency order. Re-check that main remains an ancestor at authorization, and match the post-merge tree against the approved candidate. A squash or rebase would lose pinned parent reachability and requires a separate ancestry plan and re-verification.
 
-Roadmap PRs #7 and #14 should be offered for closure as superseded after owner disposition. Their roadmap rows and approval paragraphs already occur at the #27 head. Cherry-picking those diffs would duplicate those records.
+If the owner instead chooses to land the stack one PR at a time, land #1, #2, #3, #4, #8, #9, #10, #15–#20, then #22–#27 and #29. The independent #21 → #28 lane is based on #20 and should enter through the already resolved integration commit once both lane tips are reachable. Before retargeting any nested PR, check its pinned base ancestry and exact diff. Avoid landing each lane anew after the final aggregate PR is merged; reconcile the historical PRs by comparing reachable heads.
+
+Roadmap PRs #7 and #14 are superseded. Both rows and approval paragraphs were found in the integration candidate, with the existing assessment links. Leave both records open during independent review; following owner disposition, close them as superseded without cherry-picking their changes.
 
 ## Five tested conflict paths
 
-A Git merge-tree dry-run between the exact reviewed #27 and #21 tips found these five conflicted paths and no other conflicted paths. The dry-run did not update a branch or apply a merge.
+A Git merge-tree dry-run between the exact reviewed #29 and #28 tips found these five conflicted paths and no other conflicted paths. The dry-run did not update a branch or apply a merge.
 
 | Path | Resolution invariant |
 | --- | --- |
-| .github/workflows/pga.yml | Maintain the SHA256-pinned Lean 4.19.0 setup and every inherited exact run/diff. Include both lanes’ commands exactly once. Generate one full merged audit golden from the resolved sources and preserve historical audits. |
+| .github/workflows/pga.yml | Maintain the SHA256-pinned Lean 4.19.0 setup and every inherited exact run/diff. Include both lanes’ commands exactly once. Generate one full integrated audit golden. Project the live audit onto each exact parent inventory and retain both parent golden comparisons. |
 | CONTRIBUTIONS_LOG.md | Keep round attribution and archival/transparency entries from both branches. |
 | PGA.lean | Union the imports. Retain the linear-stack order and add the independent TensorNetworks import. |
 | README.md | Include both scoped descriptions and the consolidation inventory, with unconditional arithmetic and the conditional external claim stated separately. |
