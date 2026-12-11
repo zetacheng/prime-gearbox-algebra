@@ -39,8 +39,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("integrated", type=Path)
     parser.add_argument("output_dir", type=Path)
-    parser.add_argument("parents", type=Path, nargs=2)
+    parser.add_argument("parents", type=Path, nargs="+")
     args = parser.parse_args()
+
+    if len(args.parents) < 2:
+        parser.error("at least two inventory reports are required")
 
     integrated = read_report(args.integrated)
     parents = [read_report(path) for path in args.parents]
