@@ -20,3 +20,4 @@ import PGA.IwasawaTowers
 import PGA.Multivariate
 import PGA.InterferenceComputing
 import PGA.TensorNetworks
+import PGA.SparseFormalJet

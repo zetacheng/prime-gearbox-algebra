@@ -1,0 +1,9 @@
+'PGA.selectRadixTerms' does not depend on any axioms
+'PGA.shiftExponents' does not depend on any axioms
+'PGA.select_radix_shift' depends on axioms: [propext, Quot.sound]
+'PGA.repeatRadixDigit' does not depend on any axioms
+'PGA.repeat_radix_odd_identity' depends on axioms: [propext, Quot.sound]
+'PGA.repeat_radix_tail' depends on axioms: [propext]
+'PGA.frobenius_exponent_index' depends on axioms: [propext, Quot.sound]
+PASS tests/SparseFormalJet.lean
+7 declarations audited and 1 isolated Lean files passed

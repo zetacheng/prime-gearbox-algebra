@@ -39,3 +39,7 @@ PGA-007 and PGA-008 were approved by the project owner on 2026-12-08. Their numb
 Application areas include elliptic curves, formal groups, cryptography and RH. The proof and review gates for each application are independent.
 
 [PGA-019](https://github.com/zetacheng/prime-gearbox-algebra/pull/21) remains a separate tensor-contraction direction and is not a dependency of PGA-014.
+
+## Phase II
+
+[PGA-020](explorations/pga-020-assessment.md) is authorized by [Issue #31](https://github.com/zetacheng/prime-gearbox-algebra/issues/31) and based on the final Phase I merge. The explicit-map and Frobenius cases are documented with review pending. General compact representations remain a separate open question within this round.

@@ -114,3 +114,7 @@ The [correction ledger](consolidation/correction-ledger.md) records the exact re
 ## Arithmetic tensor networks
 
 [PGA-019](explorations/pga-019-assessment.md) gives finite weighted PGA contractions, a normalized residue semiring, exact orbit transfer and a conditional interface to a dyadic Boolean-edge theorem. [Definitions](tensor-networks/definitions.md) · [Benchmark](tensor-networks/benchmark-results.md) · [Source and novelty review](explorations/pga-019-literature-review.md)
+
+## PGA-020
+
+[Sparse formal jets](explorations/pga-020-assessment.md) gives a direct finite-field coefficient algorithm for explicit endomorphism maps in the two CM test models. It records exact controls, chart dependence and conversion limits. Independent review is pending.

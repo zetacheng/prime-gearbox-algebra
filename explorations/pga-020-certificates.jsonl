@@ -1,0 +1,6 @@
+{"independent_weierstrass_and_implicit_series": true, "map_cases": 45, "test": "geometry"}
+{"cubic": false, "denominator_degree": 4, "full_jet_bits": 1584, "nonzero_queries": 1000, "numerator_degree": 4, "p": 3, "query_count": 1000, "right_frobenius_shift": 963, "test": "large"}
+{"cubic": false, "denominator_degree": 8, "full_jet_bits": 2805, "nonzero_queries": 1000, "numerator_degree": 8, "p": 7, "query_count": 1000, "right_frobenius_shift": 963, "test": "large"}
+{"cubic": true, "denominator_degree": 8, "full_jet_bits": 2320, "nonzero_queries": 1000, "numerator_degree": 8, "p": 5, "query_count": 1000, "right_frobenius_shift": 963, "test": "large"}
+{"cubic": true, "denominator_degree": 17, "full_jet_bits": 3456, "nonzero_queries": 1000, "numerator_degree": 17, "p": 11, "query_count": 1000, "right_frobenius_shift": 963, "test": "large"}
+{"independent_rational_chart_cases": 8, "raw_nonadditivity_at": 9, "strict_chart_cases": 4, "test": "obstructions"}

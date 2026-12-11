@@ -117,3 +117,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Prior RH Tensor Law and PGA contributions retain their recorded attribution. PGA-019 independent review is pending.
 - **Claude:** Prior RH Tensor Law review and archived contributions retain their recorded attribution. PGA-019 independent review is pending.
 - **Codex:** Developed the finite representation, normalized valuation contraction, weighted orbit quotient, conditional dyadic cost-profile transfer, exact controls, benchmark and Lean arithmetic proofs.
+
+## PGA-020 — Sparse formal jet computation
+
+- **Cheng Zeta** authorized Phase II, specified the sparse formal observations and required conversion-aware classical comparison.
+- **ChatGPT** retains historical credit for the inherited Phase I work. Independent PGA-020 review is pending.
+- **Claude** retains historical credit for the reviewed Phase I baseline. Independent PGA-020 review is pending.
+- **Codex** developed the explicit-map and strict-chart proofs, implemented the sparse and reference checks, documented the classical comparison and compact-input limitations, and added Lean radix and shift support with exact regression coverage.
