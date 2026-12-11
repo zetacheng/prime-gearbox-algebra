@@ -102,3 +102,7 @@ PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion ord
 ## Multivariate arithmetic
 
 [PGA-017](explorations/pga-017-assessment.md) gives exact mixed-moment thresholds and minimal raw measurement sets, anisotropic quotient lengths, and sharp finite torsion separation on a known genus-two endomorphism lattice. [Moment reconstruction](multivariate/moment-reconstruction.md) · [Finite quotient lengths](iwasawa/anisotropic-finite-quotients.md) · [Polarized separation](applications/abelian-varieties/finite-observation-separation.md)
+
+## Arithmetic interference computing
+
+[PGA-018](explorations/pga-018-assessment.md) develops exact precision-aware group-ring evaluation and finite cyclotomic certificates for restricted quantum amplitudes. [Certified elimination](interference-computing/certified-elimination.md) · [Amplitude arithmetic](quantum-correspondence/algebraic-amplitudes.md) · [Matched classical comparisons](interference-computing/benchmark-results.md)

@@ -103,3 +103,10 @@ Cheng Zeta proposed P5, specified the arithmetic superposition priorities and re
 - **ChatGPT:** Historical contributions remain credited. Independent PGA-017 review is pending.
 - **Claude:** Historical contributions remain credited. Independent PGA-017 review is pending.
 - **Codex:** Developed the multivariate content and observation proofs, exact anisotropic models, genus-two separation application, Lean components, regression certificates and comparative benchmark.
+
+## PGA-018 — Arithmetic Interference Computing and Quantum Correspondence
+
+- **Cheng Zeta:** Authorized the round and set the exact arithmetic, quantum correspondence, and classical comparison objectives.
+- **ChatGPT:** Historical contributions remain credited. Independent PGA-018 review is pending.
+- **Claude:** Historical contributions remain credited. Independent PGA-018 review is pending.
+- **Codex:** Developed the written contextual precision and cyclotomic certificates, implemented exact evaluators and independent controls, and prepared the Lean verification and matched benchmarks.

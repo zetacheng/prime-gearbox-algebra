@@ -1,0 +1,5 @@
+# Exact evaluation engine
+
+The prototype accepts a sequence of sparsely listed factors with integral coefficients and nonnegative binary exponents, a prime, cyclic factor levels, and a positive precision. It returns sparse cyclic-group coordinates modulo \(p^k\). Its passes aggregate identical initial monomials, propagate a polynomial DP state, drop out-of-support shifts before multiplying coefficients, truncate each retained coefficient to its sufficient number of digits, then evaluate surviving columns only. The aggregate pass can erase the two input terms of a sign pair before any of their exponentially many full paths are represented. Statistics separately count the emitted terms, DP pairs, eliminated pairs, multiplications, intermediate states and decode columns.
+
+The optional observation is a coordinate marginal and can be computed by projecting input rows first. Contextual suffix budgets, general symbolic sign-involution detection and simulation of arbitrary arithmetic graphs are mathematical interfaces described separately. The prototype does not search for such structure automatically.

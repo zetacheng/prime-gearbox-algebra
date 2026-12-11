@@ -1,0 +1,5 @@
+# Orbit and sign identities
+
+Act on paths by a finite group preserving admissibility and the observed boundary. For constant weights on an orbit the orbit contribution is its size times a representative weight. Orbit size is the index of a stabilizer. Over a DVR its valuation adds that of the integer orbit size, and the orbit vanishes modulo \(\varpi^k\) only at the requisite depth. In characteristic zero, divisibility of the orbit size alone yields no exact zero. In characteristic \(p\) an orbit size divisible by \(p\) gives zero.
+
+A fixed-point-free involution with opposite paired weights gives exact cancellation over any additive group. With fixed points, isolate their contributions. For an orbit carrying a character \(\chi\) descending to its orbit quotient, \(\sum_g\chi(g)=0\) if some \(\chi(h)-1\) is a nonzero divisor. Multiplying the sum by \(\chi(h)\) permutes its summands. A zero-divisor difference invalidates the inference, as in the character with values \(1,3\) of a two-element group over \(\mathbf Z/8\), where the sum is 4. Semilinear orbit contributions generally use an actual sum of conjugates, not a cardinality multiplier.
