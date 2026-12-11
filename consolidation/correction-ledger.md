@@ -50,3 +50,7 @@ Claude withdrew the first-round identification of raw lambda-depth with least de
 - **PGA-018:** Exact phrasing of the finite residue tests has unresolved priority. Classical exact-synthesis ingredients and norm bounds are credited, with the verified implementation and its scope recorded separately. The reviewer recommends treating the packaged tests as folklore-level consequences for publication.
 
 The [Lean register](formalization-coverage.md) retains the validated L0–L4 assignments, and the [integration validation](integration-verification.md) records full-candidate verification. Priority questions govern publication claims independently of correctness and merge authorization.
+
+## Integrated result
+
+The audited integration commit is 46d46e94d04cc8aebdbec78fe005693833d18d92. The [validation record](integration-verification.md) records its parent and tree hashes, the independently reported temporary tree, the exact audit union and the 53/53 local CI replay. The final PR pins the additional evidence-only commit and its CI checks.
