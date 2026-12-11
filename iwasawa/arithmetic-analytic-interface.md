@@ -1,0 +1,7 @@
+# Exact bridge and analytic boundary
+
+The Amice identity gives an explicit bridge between finite cyclotomic coset data and a formal series whose coefficients are tested moments. At a finite character with χ(γ)=ζ of order dividing p^n, evaluation at T=ζ−1 is exactly the sum of the coset masses times ζ^a over level n. This remains valid modulo p^k in the valuation ring of the chosen character field. It follows by evaluating the group ring, and the norm-compatible coefficient sums make the value independent of later levels. The simultaneous reconstruction thresholds quantify the precision needed to recover either basis.
+
+The leading invariant of a sum of bounded measures behaves by addition of normalized moments, with the same possible deep or exact cancellation as in the power-series note. A series with positive λ can vanish at a given character or miss every finite-order character. For example T and T−p both have λ=1, while only the former vanishes at T=0. Finite-character values at a fixed layer cannot determine an arbitrary series, because they kill ω_n before any precision issue.
+
+A named p-adic L-function needs its interpolation theorem, normalization and arithmetic existence. Identifying one of these transforms with a characteristic element needs a separate main-conjecture theorem. The present exact bridge is to bounded measures and their analytic evaluations, and separate certificates use one classical interpolation rule.

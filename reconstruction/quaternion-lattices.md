@@ -1,0 +1,3 @@
+# Norm lattice in a known order
+
+**[K,V]** In an integral basis \(e_i\), \(Q(x)=\operatorname{Nrd}(\sum_i x_i e_i)=x^\top Gx\), where \(G_{ij}=\tfrac12\operatorname{Trd}(e_i\bar e_j)\). The definite real quaternion algebra gives a positive definite \(G\). The Gram may be half-integral, so work over exact rationals or clear denominators. The linear reduced trace is \(\sum x_i\operatorname{Trd}(e_i)\). The norm is the isogeny degree, with zero having degree zero. For a maximal order the trace pairing has absolute determinant \(p^2\); conjugation is an integral involution with determinant of absolute value 1. Thus \(\det G=p^2/16\) in rank four. Smaller orders multiply this determinant by the squared index.

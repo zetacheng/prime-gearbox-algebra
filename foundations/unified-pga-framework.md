@@ -1,0 +1,7 @@
+# Scope of the unified PGA framework
+
+PGA specifies a configuration space with an evaluation, a relation or equivalence, and explicit admissibility constraints. A normalization is a canonical representative only when its uniqueness is established. Ordered compositions use a monoid or typed path category; commutative cases factor through count data only if relevant observations and resources descend. Rotation is a stated group action, and assertions about orbit sums require actual invariance or a characterized action on coefficients.
+
+Resources form constraints on configurations or weighted transitions, often admitting a relaxation and a dual certificate. Superposition consists of the chosen product or sum and can create new collisions. A valuation filtration gives minima and leading residue classes, with cancellation recorded only relative to the specified expansion and observation. Exact or finite-precision local observation families then define global inverse fibers. Checking embeddings, local/global existence and arithmetic descent requires model-specific theorems; the abstract framework provides none automatically.
+
+This is a common schema for explicit proofs and algorithms, not a claim to a new algebra, category or universal arithmetic machine. The successful results are theorems of the listed concrete models and bounds. [Consolidated inventory](../explorations/pga-001-to-011-consolidated-theorem-inventory.md)

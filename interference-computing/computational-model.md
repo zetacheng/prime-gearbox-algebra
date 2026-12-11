@@ -1,0 +1,5 @@
+# Exact computational model
+
+For each layer choose a finite set \(X_j\) and a transition \(A_j:X_j\times X_{j-1}\to R\). In the commutative case this is a linear map \(R^{X_{j-1}}\to R^{X_j}\). Over an associative noncommutative ring vectors are right modules and matrix entries act on the left. Compute \((A_L\cdots A_1)v\) and then apply the prescribed observation. Nonlinear state updates can instead be encoded as permutations or deterministic transitions on a finite label set. This may incur a large encoding cost.
+
+Integers, rational numbers and finite rings admit exact arithmetic. Over a complete discretely valued field a finite result can be requested to absolute precision modulo a fractional uniformizer power. An infinite sum over a countable fiber is admitted when each bounded valuation range contains finitely many nonzero terms. Finite truncations then converge independently of enumeration. Products or additional rearrangements need their own uniform summability conditions. [Path sums](path-sum-semantics.md)

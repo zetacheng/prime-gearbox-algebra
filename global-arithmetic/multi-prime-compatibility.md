@@ -1,0 +1,7 @@
+# Simultaneous precision requirements
+
+If each local fiber is r_i mod T_i, a simultaneous positive solution exists exactly when each fiber is nonempty and gcd(T_i,T_j) divides r_i−r_j for every pair. For two classes solve T_i/g·t=(r_j−r_i)/g mod T_j/g and substitute into r_i+T_i t. This determines one class mod lcm(T_i,T_j). For a longer list, the pairwise test suffices because for every prime dividing the lcm of the periods the highest prime-power restriction agrees, upon reduction, with each lower restriction. Ordinary CRT then joins those prime-power classes. The code merges directly and needs no factorization of the periods.
+
+If consistent, the least positive representative is the exact minimum exponent for at-least depths. For exact prescribed depths one additionally excludes each class at precision k_i+1. A stationary surviving lift excludes the whole lower-precision class. Otherwise an upgraded joint period gives finitely many sub-classes, one of which can certify feasibility. A finite count uses inclusion-exclusion on forbidden classes if desired. This can have exponential dependence on the number of exact-depth constraints. No arbitrary independently prescribed exponent progression is assumed possible.
+
+For 3^n+5, r_7=2 mod 6 and r_8=1 mod 2 disagree modulo 2. Consequently every dyadic target k≥3 is incompatible with any positive 7-adic target. The same obstruction arises whenever two target primes impose mismatched shared divisors of their exponent periods.

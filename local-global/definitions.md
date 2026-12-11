@@ -1,0 +1,3 @@
+# Local-to-global models
+
+**[V]** Specify a global admissible set \(X\), local maps \(O_v:X\to Y_v\) on a list of places, and whether \(Y_v\) consists of embedded objects, finite quotients, values or isomorphism classes. The combined map is diagonal observation \(x\mapsto(O_v(x))_v\), into a product or a restricted product with specified reference objects away from finitely many places. Exact compatible reconstruction means finding a preimage; injectivity is a distinct assertion. Classifying fibers, deciding existence and estimating an invariant from incomplete data have separate output requirements. When an equivalence relation is used, all observation maps must descend to it for a comparison of abstract classes.

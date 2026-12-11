@@ -1,0 +1,5 @@
+# End-to-end compression cost
+
+For the group marginal a listed group element projects in \(O(d)\) coordinate operations; push forward a sparse row by summing equal keys. In polynomial coordinates this same pushforward sets every dropped \(T_i=0\). A \(T\)-monomial with a positive dropped exponent is thus discarded before any ring conversion. The input still must be read, and verification checks the same local projection for each row. Subsequent arithmetic uses the actually retained axes. This specializes classical pushforward and does not require computing a large quotient table.
+
+For a general finite linear system over a field the observable dual span can be found by closing the span of observation rows under right composition by each transition and checking independence. The number of strictly increasing ranks is bounded by the dimension. Matrix operations, quotients and representation conversion may dominate small inputs. Finite rings may require module algorithms rather than rank counting over a field. The information lower bound \(\lceil\log_2|M/K|\rceil\) counts distinguishable encodings and by itself provides no amortized runtime estimate.

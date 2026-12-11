@@ -1,0 +1,61 @@
+M_p(c, h) = max sum of digit sums over compositions (PGA error per (place, height, row)), p = 3:
+   h=1: 0:0 3:1 6:2 9:1 12:2 15:3 18:2 21:3 24:4 27:1
+   h=2: 0:0 3:3 6:4 9:5 12:6 15:7 18:6 21:7 24:8 27:7
+   h=3: 0:0 3:3 6:6 9:7 12:8 15:9 18:10 21:11 24:12 27:11
+   checked: M_p(c,h)/(p-1) <= h (floor(log_p c) + 1) for p = 3, 5, c < 200, h <= 3
+p=3 A=3 B=1 n'=2: rows 8; predicted 0; D_trunc 4/3; min_row S0 -1/2 (row (1, 2),(0, 1)) | S1 at that row -11/6 | S2 -47/6 | S3 -36.19; S0-S1 over rows in [5/6, 4/3]; min_row S0 - predicted = -1/2
+      PGA deduction D_pga 1/2 (pinned D_trunc 4/3); rows where S0 = v(mu!) - rho B - D_pga: 2/8; forward-only exponential: min_row -1/2, rows that change 0
+p=3 A=4 B=1 n'=2: rows 10; predicted 1/3; D_trunc 4/3; min_row S0 -5/8 (row (2, 2),(0, 1)) | S1 at that row -47/24 | S2 -179/24 | S3 -39.11; S0-S1 over rows in [5/6, 4/3]; min_row S0 - predicted = -23/24
+      PGA deduction D_pga 1/2 (pinned D_trunc 4/3); rows where S0 = v(mu!) - rho B - D_pga: 4/10; forward-only exponential: min_row -5/8, rows that change 0
+p=3 A=5 B=1 n'=2: rows 12; predicted 2/3; D_trunc 4/3; min_row S0 -1/4 (row (0, 5),(0, 1)) | S1 at that row -13/12 | S2 -85/12 | S3 -41.43; S0-S1 over rows in [5/6, 4/3]; min_row S0 - predicted = -11/12
+      PGA deduction D_pga 1/2 (pinned D_trunc 4/3); rows where S0 = v(mu!) - rho B - D_pga: 6/12; forward-only exponential: min_row -1/4, rows that change 0
+p=3 A=6 B=1 n'=2: rows 14; predicted 1; D_trunc 4/3; min_row S0 -3/8 (row (1, 5),(0, 1)) | S1 at that row -29/24 | S2 -161/24 | S3 -43.34; S0-S1 over rows in [5/6, 4/3]; min_row S0 - predicted = -11/8
+      PGA deduction D_pga 1/2 (pinned D_trunc 4/3); rows where S0 = v(mu!) - rho B - D_pga: 8/14; forward-only exponential: min_row -3/8, rows that change 0
+p=3 A=7 B=1 n'=2: rows 16; predicted 4/3; D_trunc 4/3; min_row S0 -1/2 (row (2, 5),(0, 1)) | S1 at that row -4/3 | S2 -19/3 | S3 -44.95; S0-S1 over rows in [5/6, 4/3]; min_row S0 - predicted = -11/6
+      PGA deduction D_pga 1/2 (pinned D_trunc 4/3); rows where S0 = v(mu!) - rho B - D_pga: 10/16; forward-only exponential: min_row -1/2, rows that change 0
+p=3 A=8 B=1 n'=2: rows 18; predicted 5/3; D_trunc 4/3; min_row S0 3/8 (row (0, 8),(0, 1)) | S1 at that row -11/24 | S2 -239/24 | S3 -46.33; S0-S1 over rows in [5/6, 4/3]; min_row S0 - predicted = -31/24
+      PGA deduction D_pga 1/2 (pinned D_trunc 4/3); rows where S0 = v(mu!) - rho B - D_pga: 12/18; forward-only exponential: min_row 3/8, rows that change 0
+p=3 A=6 B=2 n'=2: rows 21; predicted 0; D_trunc 8/3; min_row S0 -1/2 (row (1, 5),(0, 2)) | S1 at that row -8/3 | S2 -23/3 | S3 -46.28; S0-S1 over rows in [5/3, 8/3]; min_row S0 - predicted = -1/2
+      PGA deduction D_pga 1 (pinned D_trunc 8/3); rows where S0 = v(mu!) - rho B - D_pga: 3/21; forward-only exponential: min_row -1/2, rows that change 0
+p=3 A=9 B=2 n'=2: rows 30; predicted 1; D_trunc 8/3; min_row S0 -3/8 (row (1, 8),(0, 2)) | S1 at that row -49/24 | S2 -253/24 | S3 -49.92; S0-S1 over rows in [5/3, 8/3]; min_row S0 - predicted = -11/8
+      PGA deduction D_pga 1 (pinned D_trunc 8/3); rows where S0 = v(mu!) - rho B - D_pga: 12/30; forward-only exponential: min_row -3/8, rows that change 0
+p=3 A=10 B=2 n'=2: rows 33; predicted 4/3; D_trunc 8/3; min_row S0 -1/2 (row (2, 8),(0, 2)) | S1 at that row -13/6 | S2 -61/6 | S3 -50.86; S0-S1 over rows in [5/3, 8/3]; min_row S0 - predicted = -11/6
+      PGA deduction D_pga 1 (pinned D_trunc 8/3); rows where S0 = v(mu!) - rho B - D_pga: 15/33; forward-only exponential: min_row -1/2, rows that change 0
+p=3 A=9 B=3 n'=2: rows 40; predicted 0; D_trunc 4; min_row S0 -1/2 (row (1, 8),(1, 2)) | S1 at that row -7/2 | S2 -23/2 | S3 -52.19; S0-S1 over rows in [3/2, 4]; min_row S0 - predicted = -1/2
+      PGA deduction D_pga 5/2 (pinned D_trunc 4); rows where S0 = v(mu!) - rho B - D_pga: 2/40; forward-only exponential: min_row -1/2, rows that change 4
+p=3 A=12 B=3 n'=2: rows 52; predicted 1; D_trunc 4; min_row S0 -3/8 (row (4, 8),(1, 2)) | S1 at that row -23/8 | S2 -83/8 | S3 -54.44; S0-S1 over rows in [3/2, 4]; min_row S0 - predicted = -11/8
+      PGA deduction D_pga 5/2 (pinned D_trunc 4); rows where S0 = v(mu!) - rho B - D_pga: 8/52; forward-only exponential: min_row -3/8, rows that change 4
+p=5 A=5 B=1 n'=2: rows 12; predicted 0; D_trunc 6/5; min_row S0 -1/4 (row (1, 4),(0, 1)) | S1 at that row -29/20 | S2 -159/20 | S3 -33.81; S0-S1 over rows in [9/20, 6/5]; min_row S0 - predicted = -1/4
+      PGA deduction D_pga 3/4 (pinned D_trunc 6/5); rows where S0 = v(mu!) - rho B - D_pga: 2/12; forward-only exponential: min_row -1/4, rows that change 0
+p=5 A=7 B=1 n'=2: rows 16; predicted 2/5; D_trunc 6/5; min_row S0 -1/3 (row (3, 4),(0, 1)) | S1 at that row -23/15 | S2 -113/15 | S3 -36.27; S0-S1 over rows in [9/20, 6/5]; min_row S0 - predicted = -11/15
+      PGA deduction D_pga 3/4 (pinned D_trunc 6/5); rows where S0 = v(mu!) - rho B - D_pga: 6/16; forward-only exponential: min_row -1/3, rows that change 0
+p=5 A=10 B=1 n'=2: rows 22; predicted 1; D_trunc 6/5; min_row S0 -5/24 (row (1, 9),(0, 1)) | S1 at that row -79/120 | S2 -829/120 | S3 -38.84; S0-S1 over rows in [9/20, 6/5]; min_row S0 - predicted = -29/24
+      PGA deduction D_pga 3/4 (pinned D_trunc 6/5); rows where S0 = v(mu!) - rho B - D_pga: 12/22; forward-only exponential: min_row -5/24, rows that change 0
+p=3 A=4 B=1 n'=3: rows 45; predicted 1/3; D_trunc 4/3; min_row S0 -5/8 (row (0, 2, 2),(0, 0, 1)) | S1 at that row -47/24 | S2 -851/24 | S3 -132.78; S0-S1 over rows in [5/6, 4/3]; min_row S0 - predicted = -23/24
+      PGA deduction D_pga 1/2 (pinned D_trunc 4/3); rows where S0 = v(mu!) - rho B - D_pga: 9/45; forward-only exponential: min_row -5/8, rows that change 0
+p=3 A=6 B=1 n'=3: rows 84; predicted 1; D_trunc 4/3; min_row S0 -7/8 (row (2, 2, 2),(0, 0, 1)) | S1 at that row -53/24 | S2 -833/24 | S3 -148.65; S0-S1 over rows in [5/6, 4/3]; min_row S0 - predicted = -15/8
+      PGA deduction D_pga 1/2 (pinned D_trunc 4/3); rows where S0 = v(mu!) - rho B - D_pga: 30/84; forward-only exponential: min_row -7/8, rows that change 0
+Cases with min_row S0 < predictedDivisibility (the error term cannot be dropped there):
+   p=3 A=3 B=1 n'=2: S0 -1/2 < predicted 0
+   p=3 A=4 B=1 n'=2: S0 -5/8 < predicted 1/3
+   p=3 A=5 B=1 n'=2: S0 -1/4 < predicted 2/3
+   p=3 A=6 B=1 n'=2: S0 -3/8 < predicted 1
+   p=3 A=7 B=1 n'=2: S0 -1/2 < predicted 4/3
+   p=3 A=8 B=1 n'=2: S0 3/8 < predicted 5/3
+   p=3 A=6 B=2 n'=2: S0 -1/2 < predicted 0
+   p=3 A=9 B=2 n'=2: S0 -3/8 < predicted 1
+   p=3 A=10 B=2 n'=2: S0 -1/2 < predicted 4/3
+   p=3 A=9 B=3 n'=2: S0 -1/2 < predicted 0
+   p=3 A=12 B=3 n'=2: S0 -3/8 < predicted 1
+   p=5 A=5 B=1 n'=2: S0 -1/4 < predicted 0
+   p=5 A=7 B=1 n'=2: S0 -1/3 < predicted 2/5
+   p=5 A=10 B=1 n'=2: S0 -5/24 < predicted 1
+   p=3 A=4 B=1 n'=3: S0 -5/8 < predicted 1/3
+   p=3 A=6 B=1 n'=3: S0 -7/8 < predicted 1
+All checks passed.
+--- partner support ---
+p=3 k=1 2x1 (A=3, B=1): forward-only sum 7/2, v_min 0 | both directions sum 7/2, v_min 0 | spectra equal: True
+p=3 k=2 2x1 (A=6, B=2): forward-only sum 33/2, v_min 0 | both directions sum 33/2, v_min 0 | spectra equal: True
+p=5 k=1 2x1 (A=5, B=1): forward-only sum 33/4, v_min 0 | both directions sum 33/4, v_min 0 | spectra equal: True
+p=3 k=3 2x1 (A=9, B=3): forward-only sum 124, v_min 1 | both directions sum 239/2, v_min 1 | spectra equal: False
+p=3 k=4 2x1 (A=12, B=4): forward-only sum 217, v_min 1 | both directions sum 205, v_min 1 | spectra equal: False

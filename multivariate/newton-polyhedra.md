@@ -1,0 +1,5 @@
+# Newton polyhedra
+
+Take the closed convex hull of the points \((\alpha,v(c_\alpha))\) plus the positive orthant for a nonzero integral series. Supporting values in directions \((w,1)\) are the weighted Gauss valuations. The graded coefficient ring is a domain, and adjoining indeterminates keeps it a domain. Thus initial forms multiply without disappearing, so the supporting values add under multiplication. For addition the corresponding inequality is a minimum bound whose equality is controlled by the sum of initial forms. For composition the criterion uses full initial forms of every component, rather than support values alone.
+
+In characteristic \(p\), Frobenius multiplies exponents by \(p\), and coefficients become their \(p\)th powers. Even integral linear coordinate changes can alter anisotropic scalar polyhedra. For instance, at \(w=(2,1)\) the substitution \(T_1\mapsto T_1+T_2\) changes the value of \(T_1\) from 2 to 1. Dimension, height of a finite-height formal group and Newton slopes of a specified isocrystal are invariant under their appropriate notion of equivalence.

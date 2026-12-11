@@ -1,0 +1,40 @@
+p=3 v(a)=-1/2 (= -eps): formula n v(a) - v(n!) holds for n <= 60; leading term unique; min residue gap 2 = 1 - (p-1) v(a)
+p=3 v(a)=-1/8: formula n v(a) - v(n!) holds for n <= 60; leading term unique; min residue gap 5/4 = 1 - (p-1) v(a)
+p=3 v(a)=-7/8: formula n v(a) - v(n!) holds for n <= 60; leading term unique; min residue gap 11/4 = 1 - (p-1) v(a)
+p=3 v(a)=-11/8: formula n v(a) - v(n!) holds for n <= 60; leading term unique; min residue gap 15/4 = 1 - (p-1) v(a)
+p=3 v(a)=0: formula n v(a) - v(n!) holds for n <= 60; leading term unique; min residue gap 1 = 1 - (p-1) v(a)
+p=3 v(a)=1/8: formula n v(a) - v(n!) holds for n <= 60; leading term unique; min residue gap 3/4 = 1 - (p-1) v(a)
+p=3 v(a)=3/8: formula n v(a) - v(n!) holds for n <= 60; leading term unique; min residue gap 1/4 = 1 - (p-1) v(a)
+   boundary v(a) = 1/(p-1) (a = varpi^(p+1)): formula fails at 36 of 61 n (first: [9, 10, 11, 12]) -- outside the theorem
+p=3: n(-eps) - v(n!) = -n + s_p(n)/(p-1) checked for n <= 60
+   control a = 1 (v = 0): integral up to n=60: False (DD predicts False); formula n v(a) - v(n!) fails at 0 of 61 n (first: []); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = p (v = 1): integral up to n=60: True (DD predicts True); formula n v(a) - v(n!) fails at 58 of 61 n (first: [3, 4, 5]); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = p/(p+1) (v = 1): integral up to n=60: True (DD predicts True); formula n v(a) - v(n!) fails at 58 of 61 n (first: [3, 4, 5]); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = 1/(p+1) (v = 0): integral up to n=60: False (DD predicts False); formula n v(a) - v(n!) fails at 0 of 61 n (first: []); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+p=5 v(a)=-3/4 (= -eps): formula n v(a) - v(n!) holds for n <= 40; leading term unique; min residue gap 4 = 1 - (p-1) v(a)
+p=5 v(a)=-1/24: formula n v(a) - v(n!) holds for n <= 40; leading term unique; min residue gap 7/6 = 1 - (p-1) v(a)
+p=5 v(a)=-23/24: formula n v(a) - v(n!) holds for n <= 40; leading term unique; min residue gap 29/6 = 1 - (p-1) v(a)
+p=5 v(a)=-9/8: formula n v(a) - v(n!) holds for n <= 40; leading term unique; min residue gap 11/2 = 1 - (p-1) v(a)
+p=5 v(a)=0: formula n v(a) - v(n!) holds for n <= 40; leading term unique; min residue gap 1 = 1 - (p-1) v(a)
+p=5 v(a)=1/24: formula n v(a) - v(n!) holds for n <= 40; leading term unique; min residue gap 5/6 = 1 - (p-1) v(a)
+p=5 v(a)=5/24: formula n v(a) - v(n!) holds for n <= 40; leading term unique; min residue gap 1/6 = 1 - (p-1) v(a)
+   boundary v(a) = 1/(p-1) (a = varpi^(p+1)): formula fails at 0 of 41 n (first: []) -- outside the theorem
+p=5: n(-eps) - v(n!) = -n + s_p(n)/(p-1) checked for n <= 40
+   control a = 1 (v = 0): integral up to n=40: False (DD predicts False); formula n v(a) - v(n!) fails at 0 of 41 n (first: []); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = p (v = 1): integral up to n=40: True (DD predicts True); formula n v(a) - v(n!) fails at 36 of 41 n (first: [5, 6, 7]); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = p/(p+1) (v = 1): integral up to n=40: True (DD predicts True); formula n v(a) - v(n!) fails at 36 of 41 n (first: [5, 6, 7]); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = 1/(p+1) (v = 0): integral up to n=40: False (DD predicts False); formula n v(a) - v(n!) fails at 0 of 41 n (first: []); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+p=7 v(a)=-5/6 (= -eps): formula n v(a) - v(n!) holds for n <= 30; leading term unique; min residue gap 6 = 1 - (p-1) v(a)
+p=7 v(a)=-1/48: formula n v(a) - v(n!) holds for n <= 30; leading term unique; min residue gap 9/8 = 1 - (p-1) v(a)
+p=7 v(a)=-47/48: formula n v(a) - v(n!) holds for n <= 30; leading term unique; min residue gap 55/8 = 1 - (p-1) v(a)
+p=7 v(a)=-17/16: formula n v(a) - v(n!) holds for n <= 30; leading term unique; min residue gap 59/8 = 1 - (p-1) v(a)
+p=7 v(a)=0: formula n v(a) - v(n!) holds for n <= 30; leading term unique; min residue gap 1 = 1 - (p-1) v(a)
+p=7 v(a)=1/48: formula n v(a) - v(n!) holds for n <= 30; leading term unique; min residue gap 7/8 = 1 - (p-1) v(a)
+p=7 v(a)=7/48: formula n v(a) - v(n!) holds for n <= 30; leading term unique; min residue gap 1/8 = 1 - (p-1) v(a)
+   boundary v(a) = 1/(p-1) (a = varpi^(p+1)): formula fails at 0 of 31 n (first: []) -- outside the theorem
+p=7: n(-eps) - v(n!) = -n + s_p(n)/(p-1) checked for n <= 30
+   control a = 1 (v = 0): integral up to n=30: False (DD predicts False); formula n v(a) - v(n!) fails at 0 of 31 n (first: []); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = p (v = 1): integral up to n=30: True (DD predicts True); formula n v(a) - v(n!) fails at 24 of 31 n (first: [7, 8, 9]); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = p/(p+1) (v = 1): integral up to n=30: True (DD predicts True); formula n v(a) - v(n!) fails at 24 of 31 n (first: [7, 8, 9]); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+   control a = 1/(p+1) (v = 0): integral up to n=30: False (DD predicts False); formula n v(a) - v(n!) fails at 0 of 31 n (first: []); v(a) = 0 is covered by the theorem, v(a) = 1 is not
+All checks passed.

@@ -1,0 +1,7 @@
+# Residue-aware representations
+
+**[V] Normalized jets.** A pair $(s,r)$ records the integral order and its nonzero leading residue. It multiplies by adding orders and multiplying residues. For addition, the smaller order wins when orders differ. Equal orders require the residue sum. If that sum is zero, the pair has lost the next digit. The two pairs of summands $1,-(1+p)$ and $1,-(1+p^2)$ have identical valuations and leading residues and exact depths one and two, respectively. Replacing the second by $-1$ also permits exact zero.
+
+An integral lower bound $s$ together with $\pi^{-s}C\bmod\pi^h$ retains the truncated coefficient, including possible cancellation. To add, use the smaller bound and align powers of $\pi$. For multiplication, add lower bounds and multiply normalized residues. For either operation keep only precision justified by both inputs after shifting. When a result is zero modulo the working precision, record a stronger lower bound and obtain more input digits if exact depth is needed. Implementations must preserve the distinction between a certified lower bound and known exact order. Resource usage can be an extra monomial index, with the same convolution semantics as in PGA-002.
+
+The digit DP returns an exact *term minimum* and sum of initial residues. It certifies equality for the original coefficient when the residue is nonzero. Otherwise it supports a higher-precision stage. Full grouped terms from the inherited model require their exact univariate $f_N$ profiles whenever the P1 error can reach the requested precision.

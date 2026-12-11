@@ -1,0 +1,9 @@
+median microseconds, traced bytes, identical query
+runs 1 expanded 1 bits 1 input construction (0.47, 88) run binary (7.61, 352) signature (0.96, 48)
+runs 40 expanded 393 bits 368 input construction (2.32, 360) run binary (659.93, 588) signature (2.41, 224)
+runs 400 expanded 4173 bits 3906 input construction (23.16, 3304) run binary (5883.59, 2004) signature (20.66, 1232)
+runs 4000 expanded 41973 bits 39278 input construction (383.21, 145064) run binary (77916.58, 16152) signature (298.39, 22068)
+inverse 0 count 1 enumeration (1.97, 504) signed binomial (2.47, 1064)
+inverse 8 count 38 enumeration (6327.34, 968) signed binomial (1.87, 1064)
+inverse 12 count 472 enumeration (149136.31, 1000) signed binomial (2.25, 1064)
+identical fixed scalar run query: direct power/signature (0.16, 0) (0.77, 56)

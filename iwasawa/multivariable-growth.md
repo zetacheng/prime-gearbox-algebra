@@ -1,0 +1,5 @@
+# Multivariable growth and finite information
+
+Base-\(p\) log cardinality is exact for the [listed elementary and coupled models](anisotropic-finite-quotients.md). Coordinate-supported pieces contribute products of only the surviving levels, while a mixed relation contributes a minimum of the interacting levels. Finite comparison errors are bounded by the [presentation-free estimate](pseudo-null-information.md). Pseudo-null errors can grow and require separate analysis. In particular \(\Lambda_2/(p,T_1)\) and \(\Lambda_2/(p,T_2)\) have equal characteristic ideals and distinct anisotropic lengths.
+
+Cuoco–Monsky study asymptotics for class numbers in abelian \(p\)-adic towers and the relevant Iwasawa modules. Their global arithmetic setting and diagonal sequences supply a comparison point. The formulas here come directly from specified finite quotient rings, with independent levels and additional coefficient precision. Application to arithmetic layers such as Selmer groups requires an actual comparison map and bounds on its kernel and cokernel before any growth inference. [Cuoco–Monsky, Math. Ann. 255 (1981), 235–258](https://doi.org/10.1007/BF01450674)

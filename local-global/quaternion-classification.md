@@ -1,0 +1,3 @@
+# Algebra, genus and integral order
+
+**[K]** Over a number field the rational quaternion algebra is determined by its local invariants, each 0 (split) or \(1/2\) (division), with finite support, none at complex places, and even number of ramified places by reciprocity. This is the quaternion case of the Brauer–Hasse–Noether theorem. Hilbert symbols compute the invariants of a presentation and reduced norms have their own local/global theorems with archimedean sign restrictions. None of these classifications specifies an embedded order. Maximal orders are locally conjugate, while global type numbers can exceed one. Ideal classes and order conjugacy are different invariants. The embedded gluing theorem instead starts from actual local lattices in a fixed rational algebra.

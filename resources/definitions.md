@@ -1,0 +1,9 @@
+# Resource model
+
+**[V] Scope.** Let $p$ be prime. Let $E$ be a finite operation set and $I$ a finite resource set. Take $M\in\mathbb N^{I\times E}$, $b\in\mathbb N^I$, and require a positive entry in every column. The feasible sets are $F_b=\{q\in\mathbb N^E:Mq\le b\}$ and $P_b=\{x\in\mathbb R_{\ge0}^E:Mx\le b\}$. Both contain zero. Put $a_e=\min_{i:M_{ie}>0}b_i/M_{ie}$ and $c_e=\lfloor a_e\rfloor$. Nonnegativity of the other contributions bounds each coordinate by $a_e$ or $c_e$, respectively. These bounds are attained individually by the vector supported only at $e$. Thus $F_b$ is finite, $P_b$ compact, and all maxima below exist. Empty operations give a singleton feasible set and zero budgets.
+
+Write $w_{p,\alpha}(u)=\alpha u+v_p(u!)$, $w_p=w_{p,(p-2)/(p-1)}$, and $S(q)=\sum_e w_p(q_e)$. The joint budget is $D_p(M,b)=\max_{q\in F_b} S(q)$. The independent budget is $D_{\rm ind,p}=S(c)$. The linear benchmarks are $L=\max_{x\in P_b}\sum_e x_e$, $L_{\rm ind}=\sum_e a_e$, and the integer-throughput value $J=\max_{q\in F_b}\sum_e q_e$. In particular $\sum_e c_e$ is the integer independent throughput at scale one.
+
+An exponent matrix $A$ records a different measurement. Its exact fiber at $\mu$ is `Aq = μ`. The combined constrained fiber is $F(A,M,\mu,b)=\{q\in F_b:Aq=\mu\}$. Supports and multiplicities are retained with their labels. Distinct columns of $A$ can share resources, and equal columns need not share resources. A conclusion on the constrained sum concerns the full exponential coefficient only if every term is included or excluded terms are controlled separately. See [resource superposition](../computation/resource-superposition.md).
+
+**[V] Lean.** The finite covering list, single-coordinate bound, zero feasibility, capacity addition and score/certificate inequalities are checked in [Resources.lean](../PGA/Resources.lean). Listing each resource and operation once gives the matrix specialization.

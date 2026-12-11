@@ -1,0 +1,5 @@
+# Adaptive precision and exact zero
+
+Given a finite valuation floor \(m\) and an oracle providing the normalized sum modulo \(\varpi^s\), double \(s\) until a nonzero residue appears or an output precision cap is met. In the former case the valuation of that residue is exact below \(s\). In the latter case report a lower bound. A nonzero result of finite cancellation depth \(\kappa\) is detected in at most \(1+\lceil\log_2(\kappa+1)\rceil\) queries at last precision less than \(2(\kappa+1)\). If each exact evaluation costs \(C(s)\), the total cost is the sum of \(C\) over the doubling sequence, with one extra capped query if the cap is between powers of two. For polynomially growing \(C\) of positive degree the sum is within a constant factor of the last scale.
+
+No universal terminating exact-zero decision follows from a residue oracle. On a zero input a terminating algorithm issued only finitely many queries through some precision \(s\). An input differing by \(\varpi^s\) has the same transcript and a different exact result. Exact identities or an independent height or norm bound can change this conclusion.

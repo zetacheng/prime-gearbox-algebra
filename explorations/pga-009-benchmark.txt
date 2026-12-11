@@ -1,0 +1,7 @@
+Cold curve-to-cubic jet preprocessing, median microseconds, traced bytes: (164.32, 2008)
+p,k,H 5 3 8 same query; compose/closed (15.52, 900) (0.32, 96) nonzero columns 3 compositions 3 modulus bits 19
+p,k,H 5 50 8 same query; compose/closed (25.61, 924) (0.3, 96) nonzero columns 3 compositions 8 modulus bits 19
+p,k,H 5 50 101 same query; compose/closed (46.11, 1464) (0.75, 344) nonzero columns 3 compositions 8 modulus bits 235
+p,k,H 5 1000 2001 same query; compose/closed (1895.82, 14464) (31.15, 6308) nonzero columns 3 compositions 15 modulus bits 4647
+Equivalent query at k=50,H=8: divisibility/closed (0.12, 0) (0.31, 96)
+degree-one power baseline versus extra cubic processing (different output): (4.91, 1296) (31.22, 6308)

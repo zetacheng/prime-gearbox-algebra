@@ -1,0 +1,7 @@
+# Defensive and future interfaces
+
+The exact arithmetic reproduces standard public scalar operations. An optimization of a forward kernel does not establish improvement in inverse problems. The benchmark uses transparent synthetic points and variable-time Python. For a defensive protocol, compare suitable constant-time library implementations and established curve models. The results give no changed elliptic discrete logarithm cost or cryptographic security conclusion.
+
+PGA-007 can use the forward maps $n\mapsto[n]$, $n\mapsto[n]P$, $\mathbb Z[X]\to\mathbb Z[\pi]$, and exact jet truncation with the modulus stated. In characteristic zero the derivative recovers a scalar from the full formal endomorphism. Finite jets, torsion evaluation, and digit normalization discard different kinds of input. Torsion evaluation identifies classes modulo point order and the Frobenius polynomial has a separate representation kernel. These are algebraic interfaces for checking witnesses, not reductions of integer factoring to elliptic discrete logarithms.
+
+The PGA-008 interface retains $K_{r,p}(a)=v_r((p^{a+1}-1)/(p-1))$. For coprime prime-power factors, divisor sums multiply and target-prime valuations add. Elliptic local computations offer an example of attaching labeled local data to a global object; they provide no identification of formal-group dynamics with aliquot dynamics or a cycle existence result.

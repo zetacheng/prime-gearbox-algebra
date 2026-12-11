@@ -1,0 +1,281 @@
+'PGA.aliquotFrom' does not depend on any axioms
+'PGA.amicable_sigma_iff' depends on axioms: [propext, Quot.sound]
+'PGA.perfect_sigma_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.geometricJoin' does not depend on any axioms
+'PGA.geometric_join_assoc' depends on axioms: [propext]
+'PGA.geometric_join_left' depends on axioms: [propext]
+'PGA.geometric_join_right' depends on axioms: [propext]
+'PGA.valuationPathChange' does not depend on any axioms
+'PGA.valuation_path_telescopes' depends on axioms: [propext, Quot.sound]
+'PGA.valuation_cycle_telescopes' depends on axioms: [propext, Quot.sound]
+'PGA.valuation_gain_loss_step' depends on axioms: [propext, Quot.sound]
+'PGA.shifted_product_equation' depends on axioms: [propext, Quot.sound]
+'PGA.weight' does not depend on any axioms
+'PGA.mass' does not depend on any axioms
+'PGA.Step' does not depend on any axioms
+'PGA.step_weight' depends on axioms: [propext, Quot.sound]
+'PGA.potential' does not depend on any axioms
+'PGA.step_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.carry_wellFounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.Canonical' does not depend on any axioms
+'PGA.canonical_iff_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.canonical_weight_zero' depends on axioms: [propext, Quot.sound]
+'PGA.cons_mod' depends on axioms: [propext]
+'PGA.cons_div' depends on axioms: [propext, Quot.sound]
+'PGA.canonical_unique' depends on axioms: [propext, Quot.sound]
+'PGA.digits' depends on axioms: [propext]
+'PGA.digits_spec' depends on axioms: [propext, Quot.sound]
+'PGA.normalize' depends on axioms: [propext]
+'PGA.Reaches' does not depend on any axioms
+'PGA.reaches_weight' depends on axioms: [propext, Quot.sound]
+'PGA.reaches_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.confluence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.common_reduct_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.add' does not depend on any axioms
+'PGA.mul' does not depend on any axioms
+'PGA.weight_add' depends on axioms: [propext, Quot.sound]
+'PGA.weight_scale' depends on axioms: [propext]
+'PGA.weight_mul' depends on axioms: [propext, Quot.sound]
+'PGA.normalize_add' depends on axioms: [propext, Quot.sound]
+'PGA.normalize_mul' depends on axioms: [propext, Quot.sound]
+'PGA.factN' does not depend on any axioms
+'PGA.restrictedFact' does not depend on any axioms
+'PGA.factorial_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.factorialUnit' depends on axioms: [propext]
+'PGA.factorialUnit_eq' depends on axioms: [propext]
+'PGA.factorial_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.factorialUnit_mod' depends on axioms: [propext]
+'PGA.normalized_scalar_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.jet_degree_budget' depends on axioms: [propext, Quot.sound]
+'PGA.jet_no_small_slots' does not depend on any axioms
+'PGA.jet_one_small_slot_strict' depends on axioms: [propext, Quot.sound]
+'PGA.jet_two_small_slots' depends on axioms: [propext, Quot.sound]
+'PGA.globalPrimitiveSum' depends on axioms: [propext]
+'PGA.global_primitive_sum_exact' depends on axioms: [propext]
+'PGA.global_primitive_sum_scale' depends on axioms: [propext]
+'PGA.global_primitive_height_budget' depends on axioms: [propext, Quot.sound]
+'PGA.global_signed_height_budget' depends on axioms: [propext, Quot.sound]
+'PGA.global_unequal_normalized_residue' depends on axioms: [propext, Quot.sound]
+'PGA.global_crt_overlap' depends on axioms: [propext, Quot.sound]
+'PGA.global_return_cost' depends on axioms: [propext]
+'PGA.global_three_pow_even_mod_eight' depends on axioms: [propext, Quot.sound]
+'PGA.global_three_pow_six_mod_seven' depends on axioms: [propext, Quot.sound]
+'PGA.global_three_odd_of_depth_three' depends on axioms: [propext, Quot.sound]
+'PGA.global_three_seven_requires_two' depends on axioms: [propext, Quot.sound]
+'PGA.global_three_joint_incompatibility' depends on axioms: [propext, Quot.sound]
+'PGA.global_lcm_least_exact' depends on axioms: [propext]
+'PGA.global_square_difference' depends on axioms: [propext, Quot.sound]
+'PGA.fiberCondition' does not depend on any axioms
+'PGA.constrainedFiber' depends on axioms: [propext]
+'PGA.mem_constrainedFiber' depends on axioms: [propext, Quot.sound]
+'PGA.maximumScore' does not depend on any axioms
+'PGA.score_le_maximum' depends on axioms: [propext]
+'PGA.minimumConfigurations' does not depend on any axioms
+'PGA.mem_minimumConfigurations' depends on axioms: [propext]
+'PGA.prune_preserves_minimum' depends on axioms: [propext]
+'PGA.scaled_score_difference' depends on axioms: [propext, Quot.sound]
+'PGA.sum_mod_reduce' depends on axioms: [propext]
+'PGA.orbit_multiple_vanishes' depends on axioms: [propext]
+'PGA.fixed_sum_reduction' depends on axioms: [propext]
+'PGA.modular_depth_certificate' depends on axioms: [propext]
+'PGA.layerSum' does not depend on any axioms
+'PGA.layer_sum_append' depends on axioms: [propext, Quot.sound]
+'PGA.paired_paths_cancel' depends on axioms: [propext]
+'PGA.modular_context_elimination' depends on axioms: [propext, Quot.sound]
+'PGA.modular_shift_precision' depends on axioms: [propext, Quot.sound]
+'PGA.same_observation_after_word' does not depend on any axioms
+'PGA.reconstruction_coordinate_unique' depends on axioms: [propext, Quot.sound]
+'PGA.layer_sum_mul_right' depends on axioms: [propext]
+'PGA.ordered_context_quotient' does not depend on any axioms
+'PGA.hadamardNumerator' does not depend on any axioms
+'PGA.hadamard_numerator_squared' depends on axioms: [propext, Quot.sound]
+'PGA.inInverseFiber' does not depend on any axioms
+'PGA.inverse_refinement' depends on axioms: [propext]
+'PGA.inverse_pair_separation' does not depend on any axioms
+'PGA.mixed_radix_pair_injective' depends on axioms: [propext, Quot.sound]
+'PGA.modular_bounded_recovery' depends on axioms: [propext]
+'PGA.resource_slack_excludes' depends on axioms: [propext]
+'PGA.affine_digit_transition' depends on axioms: [propext]
+'PGA.evaluatePowerBasis' does not depend on any axioms
+'PGA.evaluate_power_basis_nil' depends on axioms: [propext]
+'PGA.evaluate_power_basis_add' depends on axioms: [propext]
+'PGA.affine_resource_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.towerCompatible' does not depend on any axioms
+'PGA.tower_observation_compatible' does not depend on any axioms
+'PGA.towerObservationDown' depends on axioms: [Quot.sound]
+'PGA.tower_observation_down_agrees' depends on axioms: [Quot.sound]
+'PGA.tower_separates_if_some_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.tower_weight_cutoff' depends on axioms: [propext, Quot.sound]
+'PGA.tower_moment_last_weight' depends on axioms: [propext, Quot.sound]
+'PGA.tower_pivot_slope' depends on axioms: [propext, Quot.sound]
+'PGA.tower_len_difference' depends on axioms: [propext, Quot.sound]
+'PGA.torsionLength' does not depend on any axioms
+'PGA.torsion_length_step' depends on axioms: [propext, Quot.sound]
+'PGA.localObservation' does not depend on any axioms
+'PGA.local_observation_fiber' depends on axioms: [Quot.sound]
+'PGA.bounded_rational_cross_product' depends on axioms: [propext, Quot.sound]
+'PGA.bounded_jet_budget' depends on axioms: [propext]
+'PGA.combined_observations_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.positive_height_divisor' depends on axioms: [propext]
+'PGA.mixedCost' does not depend on any axioms
+'PGA.budgetUsed' does not depend on any axioms
+'PGA.mixed_cost_le' depends on axioms: [propext]
+'PGA.mixed_degree_bound' depends on axioms: [propext]
+'PGA.mixed_degree_witness' does not depend on any axioms
+'PGA.resource_coordinate_cost' depends on axioms: [propext, Quot.sound]
+'PGA.resource_cap_min' depends on axioms: [propext, Quot.sound]
+'PGA.mixed_difference' depends on axioms: [propext, Quot.sound]
+'PGA.mixed_observation_diag' does not depend on any axioms
+'PGA.evalOrdered' does not depend on any axioms
+'PGA.eval_ordered_append' depends on axioms: [propext]
+'PGA.orderedCount' does not depend on any axioms
+'PGA.ordered_count_append' depends on axioms: [propext]
+'PGA.wordInversions' does not depend on any axioms
+'PGA.word_inversions_append' depends on axioms: [propext]
+'PGA.quaternionBasisTerm' does not depend on any axioms
+'PGA.quaternion_reverse_letters' depends on axioms: [propext]
+'PGA.rotated_word_conjugacy' does not depend on any axioms
+'PGA.central_term_cancels' depends on axioms: [propext, Quot.sound]
+'PGA.digitSum' depends on axioms: [propext]
+'PGA.legendre' depends on axioms: [propext]
+'PGA.legendre_eq' depends on axioms: [propext]
+'PGA.digit_legendre' depends on axioms: [propext, Quot.sound]
+'PGA.primeScore' depends on axioms: [propext]
+'PGA.primeScore_eq' depends on axioms: [propext, Quot.sound]
+'PGA.primeScore_le' depends on axioms: [propext, Quot.sound]
+'PGA.legendre_mono' depends on axioms: [propext, Quot.sound]
+'PGA.primeScore_mono' depends on axioms: [propext, Quot.sound]
+'PGA.primeScore_strict_mono' depends on axioms: [propext, Quot.sound]
+'PGA.binary_score_plateau' depends on axioms: [propext, Quot.sound]
+'PGA.floor_add_le' depends on axioms: [propext, Quot.sound]
+'PGA.legendre_superadd' depends on axioms: [propext, Quot.sound]
+'PGA.primeScore_superadd' depends on axioms: [propext, Quot.sound]
+'PGA.score_carry_identity' depends on axioms: [propext, Quot.sound]
+'PGA.runUpdates' does not depend on any axioms
+'PGA.sameFuture' does not depend on any axioms
+'PGA.same_future_equivalence' does not depend on any axioms
+'PGA.same_future_stable' does not depend on any axioms
+'PGA.same_future_observe' does not depend on any axioms
+'PGA.same_future_coarsest' does not depend on any axioms
+'PGA.futureStep' depends on axioms: [Quot.sound]
+'PGA.futureObservation' does not depend on any axioms
+'PGA.future_step_agrees' depends on axioms: [Quot.sound]
+'PGA.future_observation_agrees' does not depend on any axioms
+'PGA.two_observation_separation' does not depend on any axioms
+'PGA.quaternion_coordinate_count' depends on axioms: [propext, Quot.sound]
+'PGA.quaternion_center_exponent' depends on axioms: [propext, Quot.sound]
+'PGA.precision_swap_context' does not depend on any axioms
+'PGA.observation_translate' depends on axioms: [propext, Quot.sound]
+'PGA.minimum_norm_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.midpoint_max_identity' depends on axioms: [propext, Quot.sound]
+'PGA.verified_feasible_unique' does not depend on any axioms
+'PGA.total' does not depend on any axioms
+'PGA.total_mono' depends on axioms: [propext]
+'PGA.term_le_total' depends on axioms: [propext, Quot.sound]
+'PGA.total_add' depends on axioms: [propext, Quot.sound]
+'PGA.total_factor' depends on axioms: [propext]
+'PGA.total_comm' depends on axioms: [propext, Quot.sound]
+'PGA.feasible' does not depend on any axioms
+'PGA.zero_feasible' does not depend on any axioms
+'PGA.feasible_coordinate_bound' depends on axioms: [propext, Quot.sound]
+'PGA.feasible_add' depends on axioms: [propext, Quot.sound]
+'PGA.joint_score_le' depends on axioms: [propext, Quot.sound]
+'PGA.total_eq_iff' depends on axioms: [propext, Quot.sound]
+'PGA.joint_score_eq_iff' depends on axioms: [propext, Quot.sound]
+'PGA.total_score_digit_identity' depends on axioms: [propext, Quot.sound]
+'PGA.score_from_rounding' depends on axioms: [propext, Quot.sound]
+'PGA.price_certificate' depends on axioms: [propext, Quot.sound]
+'PGA.capacityBox' depends on axioms: [propext]
+'PGA.mem_capacityBox' depends on axioms: [propext, Quot.sound]
+'PGA.feasible_mem_box' depends on axioms: [propext, Quot.sound]
+'PGA.transport_feasible' depends on axioms: [Quot.sound]
+'PGA.transport_score' depends on axioms: [propext]
+'PGA.exponent_transport' depends on axioms: [Quot.sound]
+'PGA.fixed_target_transport' depends on axioms: [Quot.sound]
+'PGA.nat_orbit_sum' depends on axioms: [propext]
+'PGA.orbit_layer_exact' depends on axioms: [propext]
+'PGA.no_adjacent_negative' depends on axioms: [propext, Quot.sound]
+'PGA.digitSum_step' depends on axioms: [propext]
+'PGA.digit_complement' depends on axioms: [propext, Quot.sound]
+'PGA.ternary_loss_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PGA.orbit_factor_dvd' does not depend on any axioms
+'PGA.orbit_reindex_sum' does not depend on any axioms
+'PGA.jointKill' does not depend on any axioms
+'PGA.joint_kill_iff_observe' depends on axioms: [Quot.sound]
+'PGA.finiteObservationKernel' does not depend on any axioms
+'PGA.finite_observation_kernel_monotone' does not depend on any axioms
+'PGA.finite_observation_kernel_stabilizes' depends on axioms: [propext, Quot.sound]
+'PGA.future_identity_from_kernels' does not depend on any axioms
+'PGA.descendedPairing' depends on axioms: [Quot.sound]
+'PGA.descended_pairing_agrees' depends on axioms: [Quot.sound]
+'PGA.repeated_pairing_invisible' depends on axioms: [propext]
+'PGA.binaryPairing' does not depend on any axioms
+'PGA.binary_pairing_nondegenerate' depends on axioms: [propext, Quot.sound]
+'PGA.reichardt_numeric_spot_check' does not depend on any axioms
+'PGA.cassels_dyadic_numeric_spot_checks' does not depend on any axioms
+'PGA.reichardt_square_root_control' does not depend on any axioms
+'PGA.cassels_dyadic_controls' does not depend on any axioms
+'PGA.SuperMonoid' does not depend on any axioms
+'PGA.SuperEnd' does not depend on any axioms
+'PGA.superIdentity' does not depend on any axioms
+'PGA.superCompose' depends on axioms: [propext]
+'PGA.twistedAction' does not depend on any axioms
+'PGA.twisted_compose' depends on axioms: [propext]
+'PGA.twisted_identity' does not depend on any axioms
+'PGA.superEnd_ext' depends on axioms: [Quot.sound]
+'PGA.superCompose_assoc' depends on axioms: [propext, Quot.sound]
+'PGA.multiplier_assoc' depends on axioms: [propext]
+'PGA.chainCost' does not depend on any axioms
+'PGA.shiftedCost' does not depend on any axioms
+'PGA.CompatibleGauges' does not depend on any axioms
+'PGA.gauge_telescoping' depends on axioms: [propext, Quot.sound]
+'PGA.sum_layer_bounds' depends on axioms: [propext, Quot.sound]
+'PGA.mod_add_transport' depends on axioms: [propext]
+'PGA.mod_mul_transport' depends on axioms: [propext]
+'PGA.prefix_order' depends on axioms: [propext, Quot.sound]
+'PGA.toothColumn' does not depend on any axioms
+'PGA.Column' does not depend on any axioms
+'PGA.Configuration' does not depend on any axioms
+'PGA.exponent' does not depend on any axioms
+'PGA.exponent_append' depends on axioms: [propext]
+'PGA.collision' does not depend on any axioms
+'PGA.collision_iff_equal' depends on axioms: [Quot.sound]
+'PGA.collision_append' depends on axioms: [propext]
+'PGA.evalMonomial' does not depend on any axioms
+'PGA.evalMonomial_add' depends on axioms: [propext]
+'PGA.evaluate' does not depend on any axioms
+'PGA.evaluate_append' depends on axioms: [propext, Quot.sound]
+'PGA.evaluate_of_collision' depends on axioms: [Quot.sound]
+'PGA.rotate' does not depend on any axioms
+'PGA.scale' does not depend on any axioms
+'PGA.scale_rotate' does not depend on any axioms
+'PGA.scale_comp' depends on axioms: [propext, Quot.sound]
+'PGA.twisted' does not depend on any axioms
+'PGA.iterate' does not depend on any axioms
+'PGA.twisted_iterate' does not depend on any axioms
+'PGA.first_band_one_small' depends on axioms: [propext, Quot.sound]
+'PGA.cubic_minimum_layer' depends on axioms: [propext, Quot.sound]
+'PGA.cubic_unit_factor' depends on axioms: [propext, Quot.sound]
+'PGA.cubic_grouped_composition' depends on axioms: [propext, Quot.sound]
+'PGA.normalized_precision_gap' depends on axioms: [propext, Quot.sound]
+PASS tests/Aliquot.lean
+PASS tests/Digits.lean
+PASS tests/FormalGroupArithmetic.lean
+PASS tests/GlobalInterference.lean
+PASS tests/Interference.lean
+PASS tests/InterferenceComputing.lean
+PASS tests/Inverse.lean
+PASS tests/IwasawaTowers.lean
+PASS tests/LocalGlobal.lean
+PASS tests/Multivariate.lean
+PASS tests/Ordered.lean
+PASS tests/PrimeScore.lean
+PASS tests/QuotientDynamics.lean
+PASS tests/Reconstruction.lean
+PASS tests/Resources.lean
+PASS tests/RotationResources.lean
+PASS tests/SelmerObservations.lean
+PASS tests/Superposition.lean
+PASS tests/Teeth.lean
+PASS tests/ValuationSpectrum.lean
+260 declarations audited and 20 isolated Lean files passed

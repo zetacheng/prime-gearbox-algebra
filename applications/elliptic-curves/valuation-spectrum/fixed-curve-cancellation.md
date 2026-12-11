@@ -1,0 +1,13 @@
+# Unbounded finite cancellation in a fixed elliptic parameter
+
+**[V]** Fix \(E:y^2=x^3-x\) over \(\mathbb Z_p\) for any chosen odd prime \(p\). Let \(z=-x/y\) and choose once and for all the parameter \(T\) by \(z=T+T^2\); the strict integral inverse is obtained recursively in \(\mathbb Z[[z]]\). The normalized logarithm in \(z\) has no quadratic or cubic term, by the invariant differential calculation. Hence \(L(T)=T+T^2+O(T^4)\) and \(E_L(U)=U-U^2+2U^3+O(U^4)\). The first three coefficients of a scalar \([x]\) are exactly \(x,\ x-x^2,\ 2x^2(x-1)\).
+
+Set \(x=p^{k-1},y=p\), \(k\ge2\). In the specified grouped expansion of \([x]\circ[y]\), degree 3 has exactly three nonzero contributions:
+\[
+2xy^2(y-1),\qquad 2(x-x^2)y(y-y^2),\qquad 2x^2(x-1)y^3.
+\]
+The middle coefficient contains the multinomial 2. The first two valuations are \(k+1\) and the third is \(2k+1\), since \(p\) is odd. The exact output is \(2p^{2k}(p^k-1)\), with valuation \(2k\). Therefore \(M=k+1\) and \(\Delta=k-1\). All target coefficients are nonzero. The proof fixes curve, local ring, odd prime, coordinate, degree and expansion convention. Only the iteration depth grows. It works at ordinary and supersingular good primes and requires no unit tuning after fixing the chart.
+
+The chart is deliberate. In \(z\) the cubic vanishes by symmetry and the grouped fiber is empty, so the same cancellation statistic is absent there. This does not settle fixed \(k\) with growing degree, or the unbounded finite-depth question in the original CM-equivariant chart. It is not the exponential multiplication in PGA-005 or an LTE identity from the aliquot map. Lean proves the underlying grouped cubic polynomial cancellation; the elliptic chart identification and valuation proof are written mathematics.
+
+**[V] Scope beyond this example.** For every elliptic curve with good reduction over a mixed-characteristic DVR of residue characteristic \(p\ge5\), the normalized integral invariant differential integrates through degree three over the original ring, because 2 and 3 are units. For any initial integral parameter \(z\), let \(\psi(T)\) be the degree-three truncation of \(L_z^{-1}(T+T^2)\). Its coefficients are integral and its derivative is one, so \(z=\psi(T)\) defines a strict integral chart with integral inverse. Then \(L_T=T+T^2+O(T^4)\), and the identical cubic proof gives \(V=2k,\ M=k+1,\ \Delta=k-1\) in that fixed chart, independently of height and ramification. This proves existence of such a chart for every model in the stated class, not a conclusion about each chart. The original explicit curve also works at \(p=3\). The exact test gives the selected chart on non-CM and CM input equations at several good primes.

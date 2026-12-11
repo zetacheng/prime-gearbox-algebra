@@ -1,0 +1,6 @@
+name = "prime_gearbox_algebra"
+version = "0.1.0"
+defaultTargets = ["PGA"]
+
+[[lean_lib]]
+name = "PGA"

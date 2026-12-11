@@ -1,0 +1,3 @@
+# Valuations and units
+
+**[K]** For \(x\in\mathbb Q^\times\), the finite valuation vector determines \(|x|\) by prime factorization, with sign supplied separately. Over a number field the finite prime-ideal valuations determine the principal fractional ideal of \(x\), hence \(x\) only up to a global unit. A given ideal-valuation vector can define a nonprincipal ideal and thus fail to have a global generator. Infinite-place absolute values record additional unit data; they are still not full embeddings or phases. Zero has to be recorded separately. Reduced norm valuations concern the norm, and in split quaternion places their halves are not division valuations.

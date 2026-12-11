@@ -1,0 +1,4 @@
+{"ablation_modes": 4, "cases": 81, "certified_support_removals": 354, "test": "group_ring"}
+{"after_exact_division_depth": 2, "matrix_depth": 3, "optimal_digit_columns": 22, "test": "context"}
+{"checked": 1104, "circuits": 69, "equal_depth_hth_control": true, "sharp_dyadic_cases": 16, "test": "amplitudes"}
+{"finite_unbounded_depth_controls": 87, "quaternion_primes": [3, 5, 7, 11], "test": "cancellation"}

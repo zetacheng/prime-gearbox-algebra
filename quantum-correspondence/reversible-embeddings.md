@@ -1,0 +1,3 @@
+# Reversible embeddings
+
+For functions on finite labels with an abelian modular output register, map \((x,y)\mapsto(x,y+f(x))\). Its inverse subtracts \(f(x)\), so its basis matrix is a permutation and unitary. Bennett's compute-copy-uncompute construction clears garbage when a reversible evaluation and inverse are available, keeping the input and copied output. A many-to-one quotient cannot in general erase the original input reversibly. The number of retained ancillary bits, input preparation, output readout and reversible gate count depend on the implementation. A permutation-matrix embedding states a semantics and does not establish a faster quantum implementation. [Bennett, Logical Reversibility of Computation](https://doi.org/10.1147/rd.176.0525)

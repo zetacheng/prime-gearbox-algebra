@@ -1,0 +1,5 @@
+# Multiplication and extension towers in descent
+
+At fixed K the map E[p^(m+1)]→E[p^m] is multiplication by p on coefficients. Its Kummer diagram is reduction E(K)/p^(m+1)→E(K)/p^m on points and multiplication by p on Sha[p^(m+1)]→Sha[p^m]. These maps carry local Kummer images to local images. In the other direction E[p^m]↪E[p^(m+1)] induces P↦pP on point classes and inclusion on torsors. Taking the direct limit with those upward maps identifies Sel_(p∞) with the usual p-primary Selmer group. The inverse limit along downward maps is a different object.
+
+In a cyclotomic field tower K_n⊂K∞, use restriction on Sel_(p∞) for the field direct limit and corestriction as the downward transfer between finite fields. Local conditions and transfer are those of the specified field extensions. Define X as the continuous Pontryagin dual of discrete Sel_(p∞)(E/K∞). Its action is contragredient and the duals of Γ_n invariants are the ω_n coinvariants. The multiplication level p^m does not indicate a field layer.

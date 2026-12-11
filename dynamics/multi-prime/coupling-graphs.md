@@ -1,0 +1,7 @@
+# Coupling graphs and support
+
+**[V]** At a fixed configuration the active finite graph has edges \(p\to r\) for \(K_{r,p}(a_p)>0\). Its nonisolated vertices lie in the union of input and divisor-sum supports. No self-loop exists since \(S_p(a)\equiv1\bmod p\). A directed cycle is possible: \(N=6\) gives \(2\to3\) and \(3\to2\), so those vertices form one strongly connected component. For \(4\), the divisor-sum support is \(\{7\}\) and the aliquot output is 3. For \(14\), \(\sigma(14)=24\) and \(s(14)=10\), so 5 emerges outside both original supports and 7 is lost. The coupling graph is recomputed after every step and its components describe the chosen state, with no fixed permutation acting on the primes.
+
+For odd \(r\ne p\) with \(r\nmid p-1\) the activation condition is \(a_p\equiv-1\bmod\operatorname{ord}_r(p)\), and when \(r\mid p-1\) it is \(a_p\equiv-1\bmod r\). For \(r=2\), odd source \(p\) activates at odd \(a_p\). These are periodic sets in the exponent, so an active edge may disappear upon incrementing the exponent.
+
+A cycle certificate needs successor information. An edge arriving at a prime absent from \(N\) excludes that prime from \(s(N)\), rather than introducing it. For a prime already in \(N\) the row sum bounds its successor except in the tie where residues govern. For odd perfect numbers, filling in mandatory prime factors of \(\sigma(p^a)\) is the classical factor-chain method; this graph records the dependencies and does not improve those bounds by itself.

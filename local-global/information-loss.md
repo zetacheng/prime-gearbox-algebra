@@ -1,0 +1,3 @@
+# What an observation forgets
+
+A prime-adic embedding of rational numbers is injective on exact values; its valuation or a finite truncation is much coarser. Localized integral lattices forget indices and orientations at other primes. Abstract isomorphism can forget a specific embedding and all gluing data. Trace/norm do not distinguish the equal-degree pair in the finite-jet theorem, nor their short initial jets. A full finite inverse fiber measures these losses once an admissible universe or height bound has been fixed. Comparing a single module index recovers only a cardinality, not the quotient module or its embedding.

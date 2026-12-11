@@ -1,0 +1,3 @@
+# Embedded endomorphism lattices
+
+The geometric endomorphisms form a torsion-free finite-rank lattice. Computation here takes an explicit lattice and basis with a corresponding evaluation model. A sublattice requires its own observation kernel. In particular observation on full prime-to-characteristic \(m\)-torsion of the ambient variety has kernel \(m\,\mathrm{End}(A)\), and its restriction to \(L\) has kernel \(L\cap m\,\mathrm{End}(A)\). If \(L\) is \(m\)-saturated this intersection equals \(mL\). Direct computation can also establish the intersection. On a product of pairwise isogenous factors the homomorphism matrix description retains off-diagonal directions.

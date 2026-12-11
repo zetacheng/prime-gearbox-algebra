@@ -1,0 +1,5 @@
+# First descent, higher descent and height
+
+A first Selmer test certifies local solvability of the covering. The obstruction is the zero or nonzero torsor image in Sha[m]. A higher descent supplies a typed map between Selmer spaces of different torsion levels. Its image in the first space contains the global rational point classes. In the Cassels 2-descent setting the radical equals the Sel4 image. On Sha this residual layer is exactly 2Sha[4]. A nonzero pairing therefore certifies nonrealizability. A zero pairing can leave every nonzero obstruction in the feasible fiber, as E₃₃₇ demonstrates.
+
+A bounded-height search can separately certify no point below its bound, when complete. The true rational point (−4,6) on E₅ belongs to a nontrivial pure class. No non-torsion point in that class has multiplicative x-height ≤3, as the small enumerated box shows. This does not produce an obstruction in Sha. Finite-level tests detect particular layers and may miss elements divisible further in Sha. Conclusions about the full group require further input.

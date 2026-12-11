@@ -1,0 +1,5 @@
+Archived Git blobs match their pinned source IDs
+T1.14 archived output reproduced byte-for-byte
+T1.15 archived output reproduced byte-for-byte
+T1.16 archived output reproduced byte-for-byte
+T1.17 archived output reproduced byte-for-byte

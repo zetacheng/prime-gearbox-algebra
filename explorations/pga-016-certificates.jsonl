@@ -1,0 +1,10 @@
+{"cases": 36, "test": "augmentation_and_binomial"}
+{"finite_block_length": 2, "infinite_coinvariants": ["Lambda", "Lambda/(T)"], "proved_cone_cases": 38, "test": "elementary_modules"}
+{"measure_projections": 9, "obstruction_profiles": [[2, 4, 4, 4], [2, 4, 6, 6]], "test": "compatible_towers"}
+{"after_swap": [162, 10, 2], "before": [81, 5, 1], "reduced_target_loss_length": 81, "test": "observable_growth"}
+{"extension": "Q_3(sqrt(3))", "test": "formal_norm", "trace_and_norm": [[54, 540, 3], [18, -144, 2], [0, -243, 5]]}
+{"elliptic_prime": 3, "lubin_tate_iterate": [2, 1, 0], "ordinary_multiplicative_breakpoints": [1, 3], "supersingular_breakpoint": 9, "test": "formal_height"}
+{"kubota_leopoldt_p5": [{"m": 4, "mod125": 99, "scaled_value": "-31/6"}, {"m": 8, "mod125": 112, "scaled_value": "-19531/12"}], "ordinary_unit_root_mod125": 113, "test": "analytic_controls"}
+{"finite_cancellation_controls": 21, "test": "interference", "zero_jet_controls": 84}
+{"case": "cassels", "dyadic_odd_part_mod4": 3, "dyadic_roots_mod64": [15, 7], "gram": [[0, 1], [1, 0]], "n": 17, "tunnell": [4, 16]}
+{"case": "cassels", "dyadic_odd_part_mod4": 1, "dyadic_roots_mod64": [17, 7], "gram": [[0, 0], [0, 0]], "n": 337, "tunnell": [24, 32]}

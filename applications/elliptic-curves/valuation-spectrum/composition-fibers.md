@@ -1,0 +1,5 @@
+# Composition fibers and resource rows
+
+**[K,V]** For \(f(g(T))\), fix the outer degree \(m\). The resource system in nonnegative integers is \(\sum_jq_j=m,\ \sum_jj q_j=n\). For every finite feasible multiset the contribution is \(a_m\binom{m}{q}\prod b_j^{q_j}\), by the multinomial theorem. Columns with zero \(b_j\), and rows with zero \(a_m\), are excluded. Distinct feasible multisets may collide at degree \(n\). The nonzero-term fiber is finite since every active inner degree is positive and at most \(n\). Its rank-independent feasibility is a bounded integer system. For \(f_k\) the outer series is \(f_{k-1}\) and inner is \(f\).
+
+With a uniformizer \(\pi\), normalize a contribution at its own integral valuation and reduce its unit. The basic ultrametric bound is \(V\ge M\). The exact residue is the sum of the units over minimizing multisets, after scaling the whole coefficient by \(\pi^{-eM}\). A nonzero sum gives equality; a zero sum requires checking more digits. Equal observed degree, equal minimum valuation and actual cancellation are distinct statements.

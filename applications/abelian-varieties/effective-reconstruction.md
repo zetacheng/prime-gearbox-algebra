@@ -1,0 +1,5 @@
+# Effective reconstruction in a known lattice
+
+Given basis actions, flatten the images into modular linear equations and compute inconsistency or an affine lattice of solutions by Smith or Hermite normal form. Test the exact rational Rosati quadratic constraint by fixed-dimensional closest-vector methods when rank is fixed, or by finite coordinate enumeration with bounds from the inverse Gram matrix. A successful certificate verifies the observations and norm on the reported basis coordinates. Uniqueness can use a shortest-kernel lower bound. The input includes the endomorphism lattice and its observation map. Passing from coordinates to rational functions or discovering the full endomorphism ring is a separate computation.
+
+For the genus-two example, invert the map \((a,b)\mapsto(a+b,a-b)\) modulo odd \(m\) and choose the balanced representatives. This minimizes both absolute coordinate values independently and so decides bounded feasibility. Below the sharp threshold the feasible output, when it exists, is unique.

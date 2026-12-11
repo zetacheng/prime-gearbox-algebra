@@ -1,0 +1,3 @@
+# Product formula and balance
+
+**[K]** Use finite absolute values \(|x|_{\mathfrak p}=N\mathfrak p^{-v_{\mathfrak p}(x)}\), ordinary modulus at real embeddings and squared modulus at one representative of each complex pair. Then \(\prod_v|x|_v=1\) for \(x\ne0\): the finite norm of the principal ideal equals the absolute field norm, and the archimedean factors multiply to that same norm. With absolute-height normalization divide all logarithmic sums by \([K:\mathbb Q]\). This accounts for global multiplicative balance. It does not specify a sum's local leading units or its archimedean size in isolation.

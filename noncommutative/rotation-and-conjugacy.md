@@ -1,0 +1,5 @@
+# Cyclic word rotation
+
+**[K,V]** Rotate \(AB\) to \(BA\), with \(A\) the initial factor. If \(A\) is invertible then \(BA=A^{-1}(AB)A\). This preserves reduced norm, reduced trace and characteristic polynomial in a central simple algebra, and every conjugacy-invariant valuation. Even without invertibility, matrices over a commutative field satisfy equal traces and determinants for \(AB,BA\), and equal characteristic polynomials by the identity \(\det(1-XY)=\det(1-YX)\) (block determinant). Singular products may fail to be similar, e.g. \(E_{11}E_{12}=E_{12}\), \(E_{12}E_{11}=0\).
+
+A rotation orbit of equal evaluated summands reduces to its multiplicity as in PGA-004. Conjugate terms may differ and their associated graded classes must be summed. For quaternion letters \(ij,ji\), equality of trace and norm accompanies an exactly zero sum; a conjugacy proof alone does not predict it. For a twisted coefficient action one retains the actual orbit sum or field trace with its domain. This rotation is a word operation and is separate from the PGA tooth permutation.

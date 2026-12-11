@@ -1,0 +1,9 @@
+Time median microseconds / peak traced Python bytes
+bounded cycles 1000 4 sum sieve (581.64, 142352) SPF sigma (596.2, 142352)
+bounded cycles 20000 13 sum sieve (19987.32, 5324816) SPF sigma (17320.03, 5324816)
+bounded cycles 100000 18 sum sieve (137295.65, 25173720) SPF sigma (97964.95, 25173720)
+core 4 solutions 1 shift choices/resources 2 (9.59, 1232) scan choices/resources 3 (12.28, 920)
+core 256 solutions 1 shift choices/resources 8 (135.5, 1888) scan choices/resources 255 (348.23, 1504)
+core 1024 solutions 0 shift choices/resources 10 (64.32, 3696) scan choices/resources 1023 (1117.6, 1456)
+core 16384 solutions 0 shift choices/resources 14 (605.01, 4016) scan choices/resources 16383 (33532.75, 1488)
+one step 9363584 input factor (5.37, 224) sigma (0.69, 544) coupling only (6.52, 696) local certificates incl coupling (19.34, 656) output factor (7.41, 256) output {2: 7, 73727: 1}

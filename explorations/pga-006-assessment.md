@@ -1,0 +1,43 @@
+# PGA-006 assessment
+
+Base is PGA-005 at 858aa5cfdb493b0dff460803a107e2bb853ea19e. At inspection PGA PRs #1–4, #7–9 were open and unmerged with no recorded submitted GitHub reviews. The stated review targets match their heads. PR #1 is the initialization round despite its old title. The independently reviewed RH source scopes and pins are in the [source register](../archive/rh-elliptic/README.md). Written proofs, executable tests, Lean verification and independent review are separate. PGA-006 independent review is pending.
+
+| Task | Decision | Strongest result and proof | Lean and exact verification |
+| --- | --- | --- | --- |
+| A. Formal groups | A | [K,V] Integral completion and scalar correspondence, characteristic-zero formal linearization, local analytic domain, and invariant jet filtration. | Lean transport of the normalized integer weight. Exact group jets and strict coordinate change. |
+| B. Height | A | [K,V] Height, iterated coefficient bounds and exact residues at all breakpoints, for p-series with the stated mod-p divisibility (all good elliptic models over unramified DVRs). | Lean degree/slot inequalities. Exact samples and pinned CM(-7) replay. Mixed-characteristic ramified control isolates the extra hypothesis. |
+| C. Frobenius and CM | B | [K,V] Relative twists, monic characteristic equation and scope of chart-dependent transport. A faithful periodic permutation of a formal coordinate cannot model relative Frobenius. | Written geometry, exact extension-point identities and CM controls. No new geometric Lean statement. |
+| D. Endomorphisms | B | [K,V] Faithful weighted substitution in the commutative coefficient algebra, including noncommuting substitutions. Actual geometric quaternionic obstruction. | Inherited Lean action and exact noncommuting F9 witness. |
+| E. Compression | B | [K,V] Fixed-precision digit algorithm on a genuine j=1728 log coefficient, binary input bound relative to full integer expansion. | Written correctness and bit estimate, exact comparisons and resource measurements. No improvement over optimized equivalent classical modular methods. |
+| F. Interference | B | [K,V] Sharp breakpoint residues, exact ramified obstruction, genuine torsion cancellation and full convolution threshold. | Exact torsion jet and inherited regression; full field-valued arguments are written proofs. Neither full theta transfer nor the fixed-unit single-layer question is resolved. |
+| G. Interfaces | B | [V] Algebraic kernel distinctions, defensive comparison and scoped inverse and multi-prime interfaces. | Public exact examples. No security or inverse-complexity result. |
+
+## Questions and answers
+
+1. **Natural correspondence.** The exact map from normalized integer scalars to formal endomorphisms is intrinsic, and formal substitution transports the appropriate PGA operators. A full equivalence preserving arbitrary labels, rotation, collisions and resource structures does not follow.
+2. **Intrinsic operations.** Scalar addition, multiplication, composition, height, degree filtration and honest isogeny transport.
+3. **Coordinate dependence.** Chart coefficients, the log and exponent series, residue profiles of individual terms, and provenance-based depth depend on the chosen parameter or expansion. The first reduced degree and its coefficient under strict change, whole-jet ideals and the stated breakpoints remain stable.
+4. **Height.** It sets $d=p^h$ and determines where the proved divisibility staircase has sharp breakpoints in the unramified case. It gives no rotation period.
+5. **Frobenius.** The relative map changes a twist and has zero derivative. Finite permutations arise from unit actions or semilinear transport on specified labels. They model different operations.
+6. **CM.** The original translated and projected recursion, split/inert chart selection and unit transport require source CM hypotheses. General scalar identities, the height classification and the breakpoint law do not.
+7. **Noncommutativity.** The full geometric supersingular endomorphism ring requires ordered composition. The existing exponential pair action already accommodates noncommuting substitutions over commutative coefficients.
+8. **Valuation theorem.** The breakpoint congruence gives every normalized first digit for an actual elliptic family with good unramified reduction. It is proved here as an elementary coefficient refinement; independent novelty is unestablished.
+9. **Structural cancellation.** Yes for genuine local point evaluation at the torsion tie, with certified derivative and perturbation depth at a fixed model. A genuine elliptic chart conjugation also gives the exact quadratic cancellation $3+6-9=0$ across two valuation layers. These are sharply different from the original ternary minimizing orbit.
+10. **Unbounded cancellation.** The inherited fixed-composite result is reproduced. No transfer to an intrinsic sequence of elliptic coefficients at growing degree is known. Elliptic point evaluation at varying distance from a torsion point does give unbounded valuation gain.
+11. **Computational advantage.** The fixed-precision coefficient algorithm improves on full binomial evaluation asymptotically, and small cases can lose. It uses classical unit-factorial machinery and provides no advantage over appropriate existing modular algorithms or optimized scalar multiplication.
+12. **Reverse application.** Height and mixed-characteristic torsion clarify which normalization laws are admissible. The ramified example refutes deriving mod-p support from height alone. The existing fixed-coefficient single-layer problem remains open.
+13. **Classical material.** Formal addition and logarithms, height, CM classification, trace/Frobenius relation, standard scalar decomposition, Kummer and Hensel. Their provenance and the project-specific refinements are listed in the literature audit.
+14. **PGA-007.** Forward maps, distinct kernels for normalization and torsion evaluation, polynomial relations, modular jet witnesses and exact precision labels. These interfaces contain neither a factorization nor an inverse complexity improvement.
+15. **Open.** The original theta remainder at the improved order, unbounded single-layer depth at fixed coefficients, asymptotic coefficient depth for intrinsic elliptic expansions, efficient general fixed-precision elliptic jet extraction, and a complete Lean geometric formalization.
+
+## Inventories
+
+**Theorems.** [K] Formal logarithm and scalar composition, reduction heights, trace relation, CM endomorphism structure, analytic Hensel. [V] Iterated divisibility and sharp scaled residues, exact ramified threshold obstruction, genuine elliptic torsion residue certificate, fixed-precision digit unit at j=1728, and necessary/sufficient convolution survival. [H] Unbounded fixed-parameter intrinsic elliptic coefficient depth and general efficient high-degree queries. Potential novelty of the breakpoint residue refinement needs further reading and independent review. No priority claim.
+
+**Controls.** Singular reductions; valid generalized models at 2 and 3; nonintegral rational j excluding CM; strict changes alter a coefficient; a ramified deformation fails mod-p divisibility below the height-two degree; twists have different point sets; CM and Frobenius can fail to commute geometrically; precision cannot certify exact zero by itself; an integral factor weakens inherited cancellation; public forward schedules do not establish an inverse shortcut.
+
+**Complexity.** Fixed-window scalar algorithms remain classical. Fixed p,h normalized logarithm query is polynomial in binary degree, with a cold table exponential in variable h. Full rational output can require linear bits in degree. General composition uses classical series methods. Cost profiles including extra precomputation are [benchmarked](../applications/elliptic-curves/benchmark-results.md), with no claims about optimized implementation security.
+
+**Verification.** Lean 4.19.0 checks the finite slot arithmetic and a carry-action consequence, and inherits the PGA-005 formal operator laws. The source theta and elliptic constructions, full coefficient theorem and valuation proofs are written. Exact code covers seven rational curves, elementary twists and endomorphisms, iteration jets, a certified torsion lift, and 1,302 normalized log checks; inherited exact witnesses are checked with the older executables. See the [source replay](pga-006-rh-reproduction.txt), [elliptic output](pga-006-exact-output.txt) and [Lean audit](pga-006-lean-audit.txt).
+
+Proceed to PGA-007 with the forward and quotient interfaces. Preserve the approved PGA-008 scope and keep elliptic arithmetic and inverse complexity claims separate.

@@ -1,0 +1,5 @@
+# Valuation spectrum
+
+**[V]** Work over a mixed-characteristic complete DVR, its fraction field, and an integral parameter at the identity. Normalize \(v(p)=1\); in ramification index \(e\) the integral valuation is \(e v\). Write \(f=[p]\), \(f_0=T\), \(f_k=f_{k-1}\circ f\), and \(c(k,n)=[T^n]f_k\), \(V(k,n)=v(c(k,n))\), with \(v(0)=+\infty\). A geometric input uses good reduction unless explicitly stated. General-series assertions specify only their own hypotheses.
+
+Use a *grouped last-step convention* throughout: use exact outer coefficients of \(f_{k-1}\), and one term for each outer degree and multiset of positive inner degrees of \(f\), with its multinomial. Let \(M\) be their minimum valuation, and set \(\Delta=V-M\) when \(M\) is finite, with \(\Delta=+\infty\) for an exactly cancelled coefficient. If the fiber of nonzero labelled terms is empty, \(V=+\infty\) and \(\Delta\) is undefined. Changing order or expanding earlier cancellations changes this statistic. Every experiment records which convention it used.

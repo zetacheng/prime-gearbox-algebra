@@ -1,0 +1,5 @@
+# Exact amplitude implementation and independent controls
+
+The sparse-state evaluator stores four integer numerator coordinates for each reached basis state. A Hadamard branches to two outputs and records the sign when both local bits are one. Phase gates apply signed coordinate permutations. Reversible classical gates act on basis labels. A second oracle enumerates Hadamard outcomes with a modulo-eight phase histogram, then subtracts opposite bins. The exact tests include 69 circuits and 1,104 endpoint computations, compare both implementations, recover using CRT and check the strength of the dyadic bound on iterated \(HH\).
+
+For \(H,H\) the exact output is the input on a basis state, with all off-diagonal amplitude canceling. For \(H\) followed by CNOT on \(|00\rangle\), the only nonzero amplitudes are \(|00\rangle,|11\rangle\), both \(1/\sqrt2\). Selected Clifford+T and Toffoli examples provide non-Clifford controls. The representation supports modular coefficients directly; a standalone high-performance stabilizer, contraction, or stabilizer-rank simulator was outside the implementation scope.

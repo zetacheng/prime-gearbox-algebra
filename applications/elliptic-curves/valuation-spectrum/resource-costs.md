@@ -1,0 +1,5 @@
+# Multinomial costs and residue layers
+
+**[K]** For a term with counts \(q\), use \(W=v(a_m)+\sum q_jv(b_j)+v_p(m!)-\sum v_p(q_j!)\). Legendre converts the final part to \((\sum s_p(q_j)-s_p(m))/(p-1)\), a carry cost with multiplicity in simultaneous base-\(p\) addition. The case \(p=d=2,n=3\) in the first band genuinely needs this multinomial factor. In general the valuation cost records only a minimum; coefficient and factorial units determine the leading residue. The cubic counterexample cancels two minimizing terms even though their costs have been computed exactly.
+
+A restricted fixed-precision query can sum classes after scaling all terms by their common minimum. At normalized precision \(H\) omit terms with integral valuation at least \(eM+H\), and reduce the sum of the others modulo \(\pi^H\). This determines exact valuation if its residue is nonzero; otherwise it only supplies a lower bound. Exact rational arithmetic or an identity can settle zero separately. No minimum survives a regrouping automatically.

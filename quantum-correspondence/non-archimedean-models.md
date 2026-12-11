@@ -1,0 +1,3 @@
+# Non-Archimedean models
+
+Non-Archimedean models of mathematical physics use alternative scalar fields and may formulate their own continuous group actions, wave functions or bilinear forms. Their norms and measure theories differ from the complex Hilbert-space model. This round specifies an exact cyclotomic coefficient calculation and ideal divisibility, with standard Born probabilities obtained only under the complex embedding. No experimental interpretation, equivalence of physical models or p-adic quantum device is inferred. [Vladimirov, Volovich and Zelenov, p-Adic Analysis and Mathematical Physics](https://doi.org/10.1142/1581)
