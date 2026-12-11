@@ -24,8 +24,8 @@ Main mathematics is proved in the new notes from finite definitions without an a
 | II. Digit transfer | [V] weighted automaton interpretation | Yes | Integer transfer, scaling and sum regrouping | 22 explicit carry networks, plus inherited exact regressions |
 | III. Anchored residue semiring | [V] project-specific synthesis | Yes | Integer residue certificate and divisibility lemmas | 432 precision checks plus deep and ramified controls |
 | IV. Orbit-mass transfer | [V] classical lumping specialization | Yes | Constant-weight finite orbit sums | 36 seeded cases and independent full assignment check |
-| V. Exchangeable-strand polynomial contraction | [V] scoped exact operation bound | Yes | General finite transfer lemmas; bound and kernel formula written only | Matched benchmarks with slower controls |
-| VI. Two-polynomial dyadic interface | [V] algebraic lift; [N?] priority open; [H] any application beyond the assumptions | Conditional asymptotic consequence proved from external D.1 | External theorem and transfer unformalized | 60 instances via ordinary elimination |
+| V. Exchangeable-strand polynomial contraction | [K/V] classical symmetric power and weighted lumping, scoped operation bound | Yes | General finite transfer lemmas; bound and kernel formula written only | Matched benchmarks with slower controls |
+| VI. Two-polynomial dyadic interface | [V] algebraic lift; [H] correctness of external contractor and applicability to a specific encoding | Conditional asymptotic consequence proved from external D.1 | External theorem and transfer unformalized | 60 instances via ordinary elimination |
 | Two-row RH jets | [V] finite-boundary specialization of historical source | Yes | Original source already formalized in its own project | Source pin inspected |
 
 Independent review of this round remains pending. The full PGA build and project-wide axiom audit cover only the named Lean developments. The experiments exercise independent algorithms and do not constitute a separate external review.
@@ -50,7 +50,7 @@ Independent review of this round remains pending. The full PGA build and project
 | 14 | D.1 directly covers its binary-edge dyadic-ring interface. |
 | 15 | A bounded cost profile admits an exact conditional transfer. Other coefficient domains need a valid separate reduction. |
 | 16 | Subdivision doubles edges. Nonbinary ports, precision, cost arrays and decision witness extraction incur the explicit additional costs. |
-| 17 | The exchangeable explicit-fence family is polynomial unconditionally. The narrow linear-size Boolean-edge transfer is conditionally subexponential. |
+| 17 | The exchangeable explicit-fence family is polynomial unconditionally. The narrow linear-size Boolean-edge transfer is asymptotic and conditional on correctness of the external preprint. The cited #CNF crossover estimates do not generally transfer to PGA encodings. |
 | 18 | Small inputs can favor classical bitwise transfer, and independent strands favor one-strand power. Sparse encoding can hide an enormous cost range. |
 | 19 | Ordered products contract consistently with order preservation or through a faithful regular representation. |
 | 20 | There is exact shared finite matrix-index summation for complex circuits. Physical realization needs additional hypotheses. |
@@ -76,3 +76,5 @@ Independent review of this round remains pending. The full PGA build and project
 ## Independent review instructions
 
 At the exact PR head, ChatGPT should check the minimum anchor convention for a canceled bucket, the carry telescoping including terminal slacks, the uniform entry interface and polynomial-degree cap in Theorem VI, and the scope of the RH charged adapter. Claude should independently rederive the quotient matrix and incoming mass normalization, check the bit and graph-size accounting, replay the Lean audit and exact certificates, and compare the benchmark against a symmetric-power or polynomial baseline. Both should report the specific checked head and keep written proof, formal verification, source inspection and benchmark results distinct.
+
+The [external evidence audit](../tensor-networks/external-complexity-review.md) separates the verified algebraic lift, the conditional time claim, the proof-bound crossovers and the measured classical comparisons. The source claim remains subject to independent verification. The external complexity consequence and the full profile lift are written-only (L0 at those stated scopes); Lean contains finite transfer and residue ingredients (L2).

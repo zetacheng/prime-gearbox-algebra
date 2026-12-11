@@ -1,5 +1,10 @@
 import Std.Tactic
 
+/-!
+Finite sums, modular arithmetic and transfer identities. The exchangeable kernel derivation,
+full cost-profile lift and external contraction complexity are separate written results.
+-/
+
 namespace PGA
 
 def tensorSum {α : Type} (xs : List α) (f : α → Int) : Int :=
