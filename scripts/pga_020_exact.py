@@ -69,6 +69,18 @@ def controls():
     double=Sections(model.ratio(model.integer(2,model.identity)),model.P).trajectory(3)
     assert double==[(2,0),ZERO,(2,0)]  # [2]=[-1]+[3] with [3]=-pi²
     assert Sections(model.ratio(model.identity),model.P).trajectory(3)==[ONE,ZERO,ZERO]
+    # The leading units of [p]-[1] and [1] cancel. Recover the first
+    # surviving coefficient from actual generic point arithmetic.
+    for p,cubic in ((3,False),(5,True)):
+        curve=CM(p,cubic)
+        almost_negative=curve.integer(p-1,curve.identity)
+        summed=curve.plus(curve.identity,almost_negative)
+        shifted=curve.compose(curve.frobenius(),curve.frobenius())
+        assert summed==(shifted[0],-shifted[1])
+        observed=Sections(curve.ratio(summed),curve.P).trajectory(3)
+        assert observed==[ZERO,ZERO,(p-1,0)]
+        before=Sections(curve.ratio(almost_negative),curve.P).trajectory(1)
+        assert before==[(p-1,0)]
     # Explicit strict charts and independent truncated conjugation at the first affected term.
     for p,cubic in ((3,False),(7,False),(5,True),(11,True)):
         model=CM(p,cubic)
@@ -99,7 +111,7 @@ def controls():
             old = dense.evaluate((1,1,1,0),dense.basis())
             actual = dense.compose(chart,dense.compose(old,dense.inv(chart)))
             assert [dense.field.add((a,0),dense.field.mul((b,0),dense.root)) for a,b in coeffs] == [actual[1],actual[p]]
-    emit("obstructions", raw_nonadditivity_at=9, strict_chart_cases=4,
+    emit("obstructions", raw_nonadditivity_at=9, strict_chart_cases=4, cancelling_leading_unit_cases=2,
          independent_rational_chart_cases=8)
 
 
