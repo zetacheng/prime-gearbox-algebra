@@ -2,6 +2,8 @@
 
 Let \(\zeta=e^{2\pi i/8}\) and \(O=\mathbf Z[\zeta]\) with basis \(1,\zeta,\zeta^2,\zeta^3\) and \(\zeta^4=-1\). Allow \(H,T,S,Z,X,\mathrm{CNOT},\mathrm{Toffoli}\), in their standard computational basis. All gates except \(H\) have matrix entries zero or powers of \(\zeta\), and each nonzero \(H\)-entry is \(\pm1/\sqrt2\). With \(h\) Hadamards, the amplitude is \(a/(\sqrt2)^h\) for \(a\in O\), and \(\sqrt2=\zeta-\zeta^3\). Multiplying by a gate phase permutes and changes signs of the four integral coordinates.
 
+The coefficient ring, conjugation/norm machinery and denominator exponent framework are classical [K]. The specific finite-residue packaging is a verified application with formulation priority unresolved and no novelty claim. See the [source audit](../explorations/pga-018-literature-review.md).
+
 ## Simultaneous archimedean bounds
 
 Each embedding \(\sigma_j:\zeta\mapsto\zeta^j\) with \(j=1,3,5,7\) maps every gate to a unitary gate. For \(H\) the denominator may change sign. Thus \(|\sigma_j(a)|\le2^{h/2}\). Orthogonality of the four columns \((\zeta^{ji})_j\) for \(i=0,\ldots,3\) gives \(\sum_j|\sigma_j(a)|^2=4\sum_i a_i^2\). Indeed for distinct \(i,i'\) the sum of \(\zeta^{j(i-i')}\) over odd \(j\) is a zero geometric sum. It follows that \(\sum_i a_i^2\le2^h\), improving the generic bound \(2^h\) on each coefficient from counting paths. Equality is attained by \((HH)^r\) on input and output zero, with \(h=2r\), since its numerator is \(2^r\).

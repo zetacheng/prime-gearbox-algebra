@@ -1,5 +1,9 @@
 import PGA.SelmerObservations
 
+/-!
+Tower bookkeeping and integer/list estimates. tower_separates_if_some_level assumes a separating level in h. Theorem III, the Iwasawa length law, and the measure window theorems are written, without formalized Iwasawa invariants, control, or Lambda modules.
+-/
+
 namespace PGA
 
 def towerCompatible {A : Nat → Type}

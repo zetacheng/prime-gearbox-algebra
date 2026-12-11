@@ -1,6 +1,10 @@
 import PGA.FormalGroupArithmetic
 import Std.Tactic
 
+/-!
+Band arithmetic and grouped cubic identities. The spectrum and weighted formal-group composition are written results.
+-/
+
 namespace PGA
 
 /-- First band: in degrees below 2d, a tuple with one small slot

@@ -1,5 +1,9 @@
 import PGA.Multivariate
 
+/-!
+Finite sums, modular/context interfaces, bounded coordinate uniqueness and the unnormalized 2 by 2 integer Hadamard identity. Cyclotomic embeddings, ramification, the exact amplitude bounds and their certificates are written separately.
+-/
+
 namespace PGA
 
 def layerSum (weights : List Int) : Int := weights.sum

@@ -26,7 +26,7 @@ PGA-003–005 supply cancellation and valuation antecedents. PGA-010 and PGA-014
 | IV. Stable compression | [K/V] All-future kernel and minimal cyclic marginal | Written proofs, Lean stability component, exact projection comparisons |
 | V. Multivariate support | [V] Exact heterogeneous precision ideal (finite cyclic rings) | Independent content proof, Lean arithmetic of shifting precision, exact regression and ablation |
 | VI. Quantum correspondence | [K/V] Exact cyclotomic amplitude sum for declared gate family | Written proof, Lean double-H numerator identity, exact independent circuit checks |
-| VII. Amplitude certification | [V/N?] Simultaneous coefficient and norm bounds, sharp dyadic zero certificate, probability-one certification | Written proof, Lean coordinate uniqueness component, exact ramified/CRT controls |
+| VII. Amplitude certification | [K] Cyclotomic bounds and denominator theory; [V] sharp finite-precision certificates and implementation, exact formulation priority unresolved | Written proof, Lean coordinate uniqueness component, exact ramified/CRT controls |
 | VIII. Noncommutative reduction | [K/V] Safe contextual reordering and explicit initial detectable depth | Written proof, Lean quotient context identity, exact quaternion/matrix experiments |
 | IX. Integrated algorithm | [V] Factored polynomial evaluation with three independently ablated passes | Written invariant, exact script and benchmark |
 | X. Tensor interface | [V] Smaller state wires and translation kernels in projected convolution encodings | Written proof and exact slot count; no external algorithm needed |
@@ -72,7 +72,7 @@ PGA-003–005 supply cancellation and valuation antecedents. PGA-010 and PGA-014
 | 33 | No quantum advantage established. |
 | 34 | Exact consequences concern finite group-ring precision, arithmetic observability and cyclotomic certificates. No new BSD or RH implication. |
 | 35 | Lean covers finite sums, paired elimination, modular contexts, monotone support precision, future observations, bounded reconstruction uniqueness and the double-H integer identity. |
-| 36 | The integrated precision certificate and Hadamard-count ramified threshold merit independent priority review. |
+| 36 | Classical synthesis ingredients are [K]. The precise finite residue packaging is [V] with priority unresolved and no originality claim. |
 | 37 | Efficient future-column certification, compact support bottlenecks, strong classical comparisons and valid coefficient-aware graph transfer. |
 | 38 | After authorization, test contextual precision certificates on compact instances with genuine expensive classical evaluation, and audit any dyadic tensor integration independently. |
 

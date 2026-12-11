@@ -1,5 +1,8 @@
 # Asymptotic prime resource law
 
+**Lean coverage L2.** The finite rounding and score estimates have supporting lemmas. The real-polytope and floor interface, LP duality and the asymptotic law are supplied by the written proof.
+
+
 **[V] Theorem.** For fixed $p,M,b$ as in the [bounded model](definitions.md), let $x^*$ attain $L=L(M,b)$. Let $J^*=\{e:x_e^*>0\}$, $r=|J^*|$, and $C_0=2r+\sum_{e\in J^*}\log_p\max(1,x_e^*)$. For every integer $n\ge1$,
 
 $$

@@ -1,6 +1,10 @@
 import PGA.Inverse
 import Std.Tactic
 
+/-!
+Functional observation and integer divisibility lemmas. In combined_observations_separate the hypothesis h supplies positivity, joint jet/torsion divisibility and the degree bound. No elliptic torsion, jet, order gluing or descent model is represented.
+-/
+
 namespace PGA
 
 /-- Indexed observations retain exactly the data in their separate components. -/

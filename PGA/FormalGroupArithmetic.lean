@@ -1,6 +1,10 @@
 import PGA.Digits
 import Std.Tactic
 
+/-!
+Scalar action interface and combinatorial degree bounds. The formal group, elliptic model and geometric coefficient laws are written mathematics.
+-/
+
 namespace PGA
 
 /-- Carry and scalar interpretation agree for any action indexed by the natural value. -/

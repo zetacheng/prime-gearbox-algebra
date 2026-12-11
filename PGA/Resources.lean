@@ -1,5 +1,9 @@
 import PGA.PrimeScore
 
+/-!
+List-indexed resource inequalities and additive feasibility. Real relaxation, strong LP duality, the asymptotic envelope and the geometric determinant transfer are written results.
+-/
+
 namespace PGA
 
 /-- Sum over an explicitly listed index set. -/

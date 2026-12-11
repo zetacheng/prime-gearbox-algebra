@@ -106,3 +106,7 @@ PGA-012 reconstructs bounded endomorphism coordinates in supplied quaternion ord
 ## Arithmetic interference computing
 
 [PGA-018](explorations/pga-018-assessment.md) develops exact precision-aware group-ring evaluation and finite cyclotomic certificates for restricted quantum amplitudes. [Certified elimination](interference-computing/certified-elimination.md) · [Amplitude arithmetic](quantum-correspondence/algebraic-amplitudes.md) · [Matched classical comparisons](interference-computing/benchmark-results.md)
+
+## Independent review consolidation
+
+The [correction ledger](consolidation/correction-ledger.md) records the exact reviewed heads and open findings. The [theorem inventory](consolidation/theorem-inventory.md) and [Lean coverage register](consolidation/formalization-coverage.md) distinguish full finite-model proofs, formal interfaces, tested arithmetic and written proofs. See the [dependency and conflict plan](consolidation/merge-plan.md) before integration.

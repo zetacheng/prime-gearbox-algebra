@@ -1,5 +1,9 @@
 import PGA.IwasawaTowers
 
+/-!
+Integer charge and resource comparisons. Group-ring content, exact moment windows, anisotropic Iwasawa lengths and Rosati separation are written results.
+-/
+
 namespace PGA
 
 /-- Each pair is a directional slope and the amount charged in that direction. -/

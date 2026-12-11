@@ -1,6 +1,10 @@
 import PGA.QuotientDynamics
 import PGA.LocalGlobal
 
+/-!
+Abstract set and function interfaces plus finite numeral spot checks. No Selmer group, Cassels–Tate pairing, Reichardt–Lind curve, or Sha is defined. Difference compatibility, adjacent stability and pairing compatibility are supplied where used.
+-/
+
 namespace PGA
 
 def jointKill {V I Y : Type} (observe : I → V → Y) (zero : Y) (x : V) : Prop :=
@@ -91,12 +95,16 @@ theorem binary_pairing_nondegenerate (x : Bool × Bool)
   have h₂ := h (false,true)
   cases a <;> cases b <;> simp [binaryPairing] at *
 
-theorem reichardt_square_root_control :
+theorem reichardt_numeric_spot_check :
     (6 : Nat)^2 % 17 = 2 ∧ (6 : Nat)^8 % 17 = 16 ∧ (2 : Nat)^8 % 17 = 1 := by
   decide
 
-theorem cassels_dyadic_controls :
+theorem cassels_dyadic_numeric_spot_checks :
     (17 - 6*15 + 7 : Int) * (4 - 15) % 8 = 6 ∧
     (337 - 26*17 + 7 : Int) * (4 - 17) % 8 = 2 := by decide
+
+-- Compatibility names for historical imports. Each refers only to the numeral check above.
+abbrev reichardt_square_root_control := reichardt_numeric_spot_check
+abbrev cassels_dyadic_controls := cassels_dyadic_numeric_spot_checks
 
 end PGA

@@ -1,5 +1,9 @@
 import PGA.Ordered
 
+/-!
+The behavioral set quotient is proved in the stated set model. Quaternion ring structure, arithmetic quotient sizes and classification of admissible symmetries are written; the arithmetic observation premises remain supplied to the interface.
+-/
+
 namespace PGA
 
 def runUpdates {X G : Type} (step : G → X → X) (x : X) (word : List G) : X :=

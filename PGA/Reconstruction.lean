@@ -1,6 +1,10 @@
 import PGA.LocalGlobal
 import Std.Tactic
 
+/-!
+Interface lemmas for integer fibers and comparison. In minimum_norm_separation the hypothesis model supplies the metric inequality. In verified_feasible_unique the hypothesis sep supplies uniqueness. The arithmetic geometry and the reconstruction algorithm are written results.
+-/
+
 namespace PGA
 
 /-- A nonempty affine modular fiber equals its translate by the homogeneous fiber. -/

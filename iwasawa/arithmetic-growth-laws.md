@@ -1,5 +1,8 @@
 # Cyclotomic and simultaneous finite growth
 
+**Lean coverage L0 for the Iwasawa length theorem.** The written module argument supplies the invariant and control estimates. Tower bookkeeping and elementary integer bounds are separate L2 components.
+
+
 **Theorem III, simultaneous size formula.** For Q finitely generated torsion over Λ and A its elementary model, choose a pseudo-isomorphism Q→A with finite kernel H and cokernel C. Put a_max=max a over its p-power blocks (zero if absent), and choose n₀ with p^n₀ at least the largest degree of its distinguished blocks (one if absent). Then for k≥a_max and n≥n₀+k−1,
 ```text
 length Q/(p^k,ω_n)Q = μ(Q)p^n + λ(Q)k + error,

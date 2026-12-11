@@ -1,5 +1,9 @@
 import Std
 
+/-!
+Finite carry relation, termination, confluence, canonical representatives and normalized operations are kernel-checked. The completed p-adic model and the semiring isomorphism as a bundled object are separate written statements.
+-/
+
 namespace PGA
 
 /-- Least significant coefficient first. -/
